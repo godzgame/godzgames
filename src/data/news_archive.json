@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-11-28T07:13:27.925Z",
+  "lastUpdated": "2026-11-28T19:47:46.835Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "6a3c70ea0a6df90a394922f2ca23695c",
+      "tag": "NEWS",
+      "slug": "ofertas-de-black-friday-para-juegos-incluyen-auriculares-raton-y-accesorios",
+      "url": "https://www.godzgames.com/noticias/ofertas-de-black-friday-para-juegos-incluyen-auriculares-raton-y-accesorios/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795849998763_522.jpg",
+      "link": "https://www.wired.com/story/black-friday-gaming-deals-11-27-2026/",
+      "en": {
+        "title": "Black Friday Gaming Deals Feature Headsets, Mouse and Accessories",
+        "description": "During the period surrounding the anticipated release of Grand Theft Auto VI and the current peak of the cozy‑game season, a selection of discounts...",
+        "fullContent": "During the period surrounding the anticipated release of Grand Theft Auto VI and the current peak of the cozy‑game season, a selection of discounts on gaming accessories and titles has been identified. Among the offers is a headset described as attractive, simple and lightweight, equipped with a detachable microphone and compatibility across PC, mobile devices, PlayStation and Xbox depending on the version. The device provides up to 40 hours of battery life and supports a fast‑charge capability that delivers nine hours of use after a fifteen‑minute charge.\n\nAnother headset is highlighted for its extended battery performance, reporting a charge capacity of 300 hours, wireless operation and comfort features. According to the source, this model received a perfect score from the reviewer. Additionally, a Razer headset in a pink (Quartz) finish is noted, featuring RGB‑lit cat‑ear panels, compatible with multiple platforms, and containing a retractable clear microphone, balanced sound output and earcup comfort, though it may become heavier during prolonged sessions.\n\nA gaming mouse is also listed, priced six dollars above the lowest‑priced mouse identified in the roundup. The mouse is characterized by an ultra‑lightweight design, RGB lighting, wireless charging capability and a polling rate limited to 1,000 Hz."
+      },
+      "es": {
+        "title": "Ofertas de Black Friday para Juegos Incluyen Auriculares, Ratón y Accesorios",
+        "description": "En el intervalo entre el anuncio de Grand Theft Auto VI y la actual temporada alta de juegos acogedores, se han encontrado descuentos en accesorios...",
+        "fullContent": "En el intervalo entre el anuncio de Grand Theft Auto VI y la actual temporada alta de juegos acogedores, se han encontrado descuentos en accesorios y videojuegos. Entre las ofertas se encuentra un auricular descrito como atractivo, sencillo y ligero, con micrófono desmontable y compatibilidad con PC, dispositivos móviles, PlayStation o Xbox según la versión. El dispositivo ofrece hasta 40 horas de autonomía y permite una carga rápida que brinda nueve horas de uso tras quince minutos de carga.\n\nOtro auricular se destaca por su duración de batería, alcanzando 300 horas por carga, funcionamiento inalámbrico y características de comodidad. Según la fuente, este modelo obtuvo una puntuación perfecta del revisor. Asimismo, se menciona un auricular de Razer en acabado rosa (Quartz) con paneles RGB en forma de orejas de gato, compatible con diversas plataformas, que incorpora un micrófono retráctil transparente, sonido equilibrado y comodidad en las copas, aunque puede resultar más pesado tras sesiones prolongadas.\n\nTambién se incluye un ratón para juegos, cuyo precio supera en seis dólares al mejor precio encontrado para un ratón dentro del mismo análisis. El ratón se caracteriza por su diseño ultraligero, iluminación RGB, carga inalámbrica y una tasa de sondeo limitada a 1.000 Hz."
+      }
+    },
+    {
+      "id": "7c13d2550fab76c02d7f59ef89268dc9",
+      "tag": "NEWS",
+      "slug": "los-mejores-regalos-para-gamers-en-2026-consolas-auriculares-y-lanzamientos-destacados",
+      "url": "https://www.godzgames.com/noticias/los-mejores-regalos-para-gamers-en-2026-consolas-auriculares-y-lanzamientos-destacados/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795850004789_337.jpg",
+      "link": "https://variety.com/2026/shopping/news/best-gifts-for-gamers-video-games-consoles-2026-1236953773/",
+      "en": {
+        "title": "Top Gaming Gifts for 2026: Consoles, Headsets and New Releases",
+        "description": "Variety has compiled a list of gaming products recommended for the 2026 holiday season, including consoles, headsets and portable accessories. The ...",
+        "fullContent": "Variety has compiled a list of gaming products recommended for the 2026 holiday season, including consoles, headsets and portable accessories. The Nintendo Switch 2 is described as a modular system that can be used on a television or in handheld mode, featuring a larger and higher‑resolution screen than the original Switch. It supports new titles that are exclusive to the hardware while maintaining compatibility with existing Switch games.\n\nThe Xbox Series S is highlighted as an all‑digital, compact console that can run major releases such as Grand Theft Auto VI and Call of Duty: Modern Warfare 4. The article notes that a Game Pass subscription provides access to a large library of games. The PlayStation 5 is presented as a platform for large‑scale releases, with Grand Theft Auto VI receiving near‑perfect reviews on the system and being the only console offering Marvel’s Wolverine. The console’s controllers and its library are mentioned as covering a range from family‑friendly to mature titles.\n\nA remake of a classic Zelda game for the Switch 2 is referenced, noting enhanced graphics, updated controls, and the ability to interact with the console’s microphone for in‑game music features."
+      },
+      "es": {
+        "title": "Los Mejores Regalos para Gamers en 2026: Consolas, Auriculares y Lanzamientos Destacados",
+        "description": "Variety ha elaborado una lista de productos de videojuegos recomendados para la temporada navideña de 2026, que incluye consolas, auriculares y acc...",
+        "fullContent": "Variety ha elaborado una lista de productos de videojuegos recomendados para la temporada navideña de 2026, que incluye consolas, auriculares y accesorios portátiles. La Nintendo Switch 2 se describe como un sistema modular que puede usarse conectado a un televisor o en modo portátil, con una pantalla más grande y de mayor resolución que la Switch original. Es compatible con títulos nuevos exclusivos y con los juegos de la generación anterior.\n\nSe menciona la Xbox Series S como una consola compacta y totalmente digital que ejecuta lanzamientos importantes como Grand Theft Auto VI y Call of Duty: Modern Warfare 4. El artículo indica que una suscripción a Game Pass brinda acceso a una amplia biblioteca de juegos. La PlayStation 5 se presenta como una plataforma para grandes lanzamientos, con Grand Theft Auto VI recibiendo críticas casi perfectas y siendo la única consola que ofrece Marvel’s Wolverine. También se señala que los controladores y la biblioteca abarcan títulos familiares y de contenido adulto.\n\nSe hace referencia a una nueva versión de un juego clásico de Zelda para la Switch 2, destacando gráficos mejorados, controles actualizados y la posibilidad de utilizar el micrófono de la consola para reproducir canciones dentro del juego."
+      }
+    },
+    {
+      "id": "af09a57581476d53658494cfa2214df7",
+      "tag": "NEWS",
+      "slug": "cinco-videojuegos-que-se-pueden-completar-en-un-fin-de-semana",
+      "url": "https://www.godzgames.com/noticias/cinco-videojuegos-que-se-pueden-completar-en-un-fin-de-semana/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795850007852_405.jpg",
+      "link": "https://www.svg.com/2325242/best-video-games-beat-one-weekend-ranked/",
+      "en": {
+        "title": "Five Video Games That Can Be Completed in a Weekend",
+        "description": "The source indicates that while many video games require dozens or even hundreds of hours to finish, there are titles designed to be completed with...",
+        "fullContent": "The source indicates that while many video games require dozens or even hundreds of hours to finish, there are titles designed to be completed within a weekend. It notes that shorter games avoid extended repetitive content and can provide a complete experience without excessive length.\n\nThe article lists five titles that can be played from Friday night to Sunday morning, stating that they are not necessarily brief but are shorter than multi‑hundred‑hour epics. It mentions that players may choose to replay these games for enjoyment rather than for progression or gear farming.\n\nAmong the titles discussed is the 2009 release \"Batman: Arkham Asylum.\" The article describes the setting as the halls of the titular mental hospital, with a premise in which the Joker has taken control and Batman must confront characters such as Bane, Killer Croc, and Poison Ivy. The game is mentioned alongside \"Arkham City\" and \"Arkham Knight\" and is compared to Christopher Nolan's \"Dark Knight Trilogy\" in terms of its cultural presence."
+      },
+      "es": {
+        "title": "Cinco videojuegos que se pueden completar en un fin de semana",
+        "description": "La fuente indica que, aunque muchos videojuegos requieren decenas o incluso cientos de horas para terminar, existen títulos diseñados para ser comp...",
+        "fullContent": "La fuente indica que, aunque muchos videojuegos requieren decenas o incluso cientos de horas para terminar, existen títulos diseñados para ser completados en un fin de semana. Señala que los juegos más cortos evitan contenido repetitivo prolongado y pueden ofrecer una experiencia completa sin una extensión excesiva.\n\nEl artículo enumera cinco títulos que pueden jugarse desde la noche del viernes hasta la mañana del domingo, afirmando que no son necesariamente breves, pero son más cortos que los épicos de varias cientos de horas. Menciona que los jugadores pueden volver a jugar estos juegos por placer, sin que sea necesario para subir de nivel o conseguir equipamiento.\n\nEntre los títulos mencionados se encuentra el lanzamiento de 2009 \"Batman: Arkham Asylum\". El artículo describe el escenario como los pasillos del hospital mental homónimo, con la premisa de que el Joker ha tomado el control y Batman debe enfrentarse a personajes como Bane, Killer Croc y Poison Ivy. El juego se menciona junto a \"Arkham City\" y \"Arkham Knight\" y se compara con la \"Trilogía de Dark Knight\" de Christopher Nolan en cuanto a su presencia cultural."
+      }
+    },
     {
       "id": "e8d9b909b3582e96a7f969762b10bc53",
       "tag": "NEWS",
