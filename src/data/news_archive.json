@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-11-28T19:47:46.835Z",
+  "lastUpdated": "2026-11-29T06:47:04.746Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "7b93ee96af37f5356b7407ac47dd4c2f",
+      "tag": "NEWS",
+      "slug": "herramientas-de-ia-empleadas-para-crear-una-version-no-oficial-de-gta-6-para-pc-poco-despues-de-su-lanzamiento",
+      "url": "https://www.godzgames.com/noticias/herramientas-de-ia-empleadas-para-crear-una-version-no-oficial-de-gta-6-para-pc-poco-despues-de-su-lanzamiento/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795895251790_395.jpg",
+      "link": "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
+      "en": {
+        "title": "AI tools used to create unofficial PC version of GTA 6 shortly after launch",
+        "description": "Rockstar Games has not yet confirmed a PC release for Grand Theft Auto VI, which debuted on consoles with record sales. Following the launch, devel...",
+        "fullContent": "Rockstar Games has not yet confirmed a PC release for Grand Theft Auto VI, which debuted on consoles with record sales. Following the launch, developers and gamers have begun using artificial‑intelligence coding platforms to produce a playable PC adaptation of the title. The effort coincides with reports of a leak involving files from an Xbox development build of the game.\n\nWithin a week of the console release, several projects aiming to deliver an unofficial PC version have emerged, and at least some of them have received takedown notices from the game's publisher. The rapid development of AI‑driven tools is cited as a factor that could affect the timeline traditionally observed for official PC ports, which for previous entries, such as GTA V, occurred 19 months after the console debut."
+      },
+      "es": {
+        "title": "Herramientas de IA empleadas para crear una versión no oficial de GTA 6 para PC poco después de su lanzamiento",
+        "description": "Rockstar Games aún no ha anunciado una versión para PC de Grand Theft Auto VI, que se lanzó en consolas con cifras de venta récord. Tras el lanzami...",
+        "fullContent": "Rockstar Games aún no ha anunciado una versión para PC de Grand Theft Auto VI, que se lanzó en consolas con cifras de venta récord. Tras el lanzamiento, programadores y jugadores han comenzado a utilizar plataformas de codificación basadas en inteligencia artificial para generar una adaptación jugable del título para PC. Este trabajo se produce en paralelo a la filtración de archivos de una versión de desarrollo para Xbox.\n\nEn el transcurso de la primera semana posterior al estreno en consola, surgieron varios proyectos que pretenden ofrecer una versión no oficial para PC, y al menos algunos de ellos han recibido avisos de eliminación por parte del editor del juego. La rapidez con la que avanzan las herramientas de IA se menciona como un elemento que podría influir en el calendario habitual de los lanzamientos oficiales para PC, que en entregas anteriores, como GTA V, se produjo 19 meses después del debut en consolas."
+      }
+    },
+    {
+      "id": "d96ec0dffde8d7de3bd9f81dce42c42e",
+      "tag": "NEWS",
+      "slug": "precarga-de-grand-theft-auto-vi-rompe-records-de-datos-en-uk-partido-de-nba-con-tematica-de-vice-city",
+      "url": "https://www.godzgames.com/noticias/precarga-de-grand-theft-auto-vi-rompe-records-de-datos-en-uk-partido-de-nba-con-tematica-de-vice-city/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795895255218_135.jpg",
+      "link": "https://theconversation.com/grand-theft-auto-vi-is-a-huge-cultural-moment-its-time-to-stop-asking-if-video-games-are-art-297437",
+      "en": {
+        "title": "Grand Theft Auto VI pre‑load breaks UK data records; NBA game themed after Vice City",
+        "description": "On 10 November 2026, PlayStation and Xbox users in the United Kingdom began downloading a 212 GB pre‑load for Grand Theft Auto VI. Although the off...",
+        "fullContent": "On 10 November 2026, PlayStation and Xbox users in the United Kingdom began downloading a 212 GB pre‑load for Grand Theft Auto VI. Although the official launch is scheduled for 19 November, the pre‑load generated the highest peak traffic and daily data volume recorded by Virgin Media O2.\n\nThe first trailer for GTA VI, released in December 2023, received more than 93 million views within 24 hours, setting a YouTube record for a non‑music video. A second trailer released in May 2025 reached 475 million views in a single day.\n\nOn 18 November, the night before the game's release, the Miami Heat hosted the Milwaukee Bucks in an NBA regular‑season game promoted as “A Night in Vice City”. The event featured Vice City‑styled uniforms for the Heat and concession stands offering the game’s fictional fast‑food brands Burger Shot and Cluckin’ Bell."
+      },
+      "es": {
+        "title": "Pre‑carga de Grand Theft Auto VI rompe récords de datos en UK; partido de NBA con temática de Vice City",
+        "description": "El 10 de noviembre de 2026, usuarios de PlayStation y Xbox en el Reino Unido iniciaron la descarga de una pre‑carga de 212 GB para Grand Theft Auto...",
+        "fullContent": "El 10 de noviembre de 2026, usuarios de PlayStation y Xbox en el Reino Unido iniciaron la descarga de una pre‑carga de 212 GB para Grand Theft Auto VI. Aunque el lanzamiento oficial está previsto para el 19 de noviembre, la pre‑carga generó el mayor pico de tráfico y el mayor volumen diario de datos registrados por Virgin Media O2.\n\nEl primer tráiler de GTA VI, publicado en diciembre de 2023, superó los 93 millones de visualizaciones en 24 horas, estableciendo un récord de YouTube para videos que no son musicales. Un segundo tráiler lanzado en mayo de 2025 alcanzó 475 millones de visualizaciones en un día.\n\nEl 18 de noviembre, la noche anterior al lanzamiento del juego, el Miami Heat recibió a los Milwaukee Bucks en un partido de la NBA promocionado como “A Night in Vice City”. El evento incluyó uniformes del Heat inspirados en Vice City y puestos de comida que ofrecían las cadenas ficticias Burger Shot y Cluckin’ Bell."
+      }
+    },
+    {
+      "id": "4793b43430da4cb0ce11aff0759b8779",
+      "tag": "NEWS",
+      "slug": "los-25-mejores-descuentos-de-videojuegos-encontrados-hasta-ahora-para-black-friday",
+      "url": "https://www.godzgames.com/noticias/los-25-mejores-descuentos-de-videojuegos-encontrados-hasta-ahora-para-black-friday/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795895261175_630.jpg",
+      "link": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
+      "en": {
+        "title": "25 Black Friday Gaming Deals Identified So Far",
+        "description": "The article presents a list of twenty‑five gaming deals that have been located for the Black Friday period. It notes that posts related to this top...",
+        "fullContent": "The article presents a list of twenty‑five gaming deals that have been located for the Black Friday period. It notes that posts related to this topic will be incorporated into the daily email digest and the homepage feed for readers.\n\nAccording to the source, the compilation does not include discounts on most consoles or on the upcoming title GTA VI, but it highlights a selection of other offers that are described as notable deals."
+      },
+      "es": {
+        "title": "Los 25 mejores descuentos de videojuegos encontrados hasta ahora para Black Friday",
+        "description": "El artículo presenta una lista de veinticinco ofertas de videojuegos que se han identificado para el período de Black Friday. Señala que las public...",
+        "fullContent": "El artículo presenta una lista de veinticinco ofertas de videojuegos que se han identificado para el período de Black Friday. Señala que las publicaciones relacionadas con este tema se añadirán al resumen diario por correo electrónico y al feed de la página principal.\n\nSegún la fuente, la recopilación no incluye descuentos en la mayoría de las consolas ni en el próximo título GTA VI, pero destaca una selección de otras ofertas que se describen como oportunidades relevantes."
+      }
+    },
+    {
+      "id": "84948aab942c4ee419c2d642ed7f92bc",
+      "tag": "NEWS",
+      "slug": "desarrollador-veterano-y-su-hijo-lanzan-el-simulador-de-resort-de-esqui-powder-park-en-medio-de-la-recesion-del-sector",
+      "url": "https://www.godzgames.com/noticias/desarrollador-veterano-y-su-hijo-lanzan-el-simulador-de-resort-de-esqui-powder-park-en-medio-de-la-recesion-del-sector/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795895263194_893.jpg",
+      "link": "https://www.geekwire.com/2026/defying-the-industry-slump-a-video-game-veteran-and-his-son-launch-ski-resort-sim-powder-park/",
+      "en": {
+        "title": "Veteran developer and son release ski resort builder \"Powder Park\" amid industry downturn",
+        "description": "The video‑game sector in 2026 has experienced a series of studio closures, project cancellations, reduced funding and several rounds of layoffs, ev...",
+        "fullContent": "The video‑game sector in 2026 has experienced a series of studio closures, project cancellations, reduced funding and several rounds of layoffs, even as Grand Theft Auto VI achieved commercial success. In this context, the title \"Powder Park: Ski Resort Builder\" was launched.\n\nPowder Park was developed in Woodinville, Washington, as a collaboration between retired game developer Patrick Wilkinson and his son Maverick Wilkinson. Built with Unreal Engine, the game allows players to design and manage a ski resort and its surrounding terrain, create custom ski runs, and ski or snowboard on them. The title supports single‑player mode and cooperative multiplayer via Steam, including downhill races and joint resort construction.\n\nPatrick Wilkinson retired in 2025 after nearly three decades as co‑founder and studio head of Cat Daddy Games, a studio based in Kirkland, Washington. The new project marks his return to development together with his son."
+      },
+      "es": {
+        "title": "Desarrollador veterano y su hijo lanzan el simulador de resort de esquí \"Powder Park\" en medio de la recesión del sector",
+        "description": "El sector de los videojuegos en 2026 ha registrado una serie de cierres de estudios, cancelaciones de proyectos, disminución de financiación y vari...",
+        "fullContent": "El sector de los videojuegos en 2026 ha registrado una serie de cierres de estudios, cancelaciones de proyectos, disminución de financiación y varias rondas de despidos, aun cuando Grand Theft Auto VI alcanzó éxito comercial. En este contexto se lanzó el título \"Powder Park: Ski Resort Builder\".\n\nPowder Park fue desarrollado en Woodinville, Washington, como una colaboración entre el desarrollador retirado Patrick Wilkinson y su hijo Maverick Wilkinson. Utilizando Unreal Engine, el juego permite a los jugadores diseñar y gestionar un resort de esquí y el terreno circundante, crear pistas personalizadas y practicar esquí o snowboard en ellas. El título incluye modo individual y multijugador cooperativo a través de Steam, con carreras de descenso y construcción conjunta del resort.\n\nPatrick Wilkinson se retiró en 2025 tras casi treinta años como cofundador y director de estudio de Cat Daddy Games, una compañía con sede en Kirkland, Washington. Este nuevo proyecto representa su regreso al desarrollo junto a su hijo."
+      }
+    },
     {
       "id": "6a3c70ea0a6df90a394922f2ca23695c",
       "tag": "NEWS",
