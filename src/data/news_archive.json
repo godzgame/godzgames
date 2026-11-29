@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-11-29T06:47:04.746Z",
+  "lastUpdated": "2026-11-29T20:14:44.451Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "da799e31db8f0529e3dfcb84092d8fdf",
+      "tag": "NEWS",
+      "slug": "ginuwine-lanza-juego-web-generado-por-ia-para-recuperar-sus-master-tapes",
+      "url": "https://www.godzgames.com/noticias/ginuwine-lanza-juego-web-generado-por-ia-para-recuperar-sus-master-tapes/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795934810866_865.jpg",
+      "link": "https://consequence.net/2026/11/ginuwine-ai-video-game/",
+      "en": {
+        "title": "Ginuwine launches AI‑generated web game to retrieve his master tapes",
+        "description": "R&B artist Ginuwine has released a web‑based video game titled My Ride: The Ginuwine Story Game. The game, described as AI‑generated, places the pl...",
+        "fullContent": "R&B artist Ginuwine has released a web‑based video game titled My Ride: The Ginuwine Story Game. The game, described as AI‑generated, places the player in control of the singer as he attempts to recover his master recordings from an executive at Sony Music, infiltrate a studio, broadcast new tracks, and perform for a large audience. The title includes appearances by members of the 1990s collective Supafriendz, as well as Timbaland, Missy Elliott, Tank and a representation of Aaliyah.\n\nThe game was developed by LMG Games, a studio that has previously produced AI‑generated titles based on films such as Friday and Don’t Be a Menace, and that also offers instructional courses on creating AI video games. Ginuwine acknowledged the studio’s founder Anderson Westfield on social media, thanking him for the project. In a separate post, the artist invited fans to play the game over the weekend, noting that the premise reflects his effort to regain ownership of his master recordings after more than three decades."
+      },
+      "es": {
+        "title": "Ginuwine lanza juego web generado por IA para recuperar sus master tapes",
+        "description": "El cantante de R&B Ginuwine ha puesto a disposición un juego web llamado My Ride: The Ginuwine Story Game. El título, descrito como generado por IA...",
+        "fullContent": "El cantante de R&B Ginuwine ha puesto a disposición un juego web llamado My Ride: The Ginuwine Story Game. El título, descrito como generado por IA, permite al jugador controlar al artista mientras intenta recuperar sus master tapes de un ejecutivo de Sony Music, entrar a un estudio, difundir nuevas canciones y presentarse ante una gran multitud. El juego incluye apariciones de miembros del colectivo Supafriendz de los años 90, así como de Timbaland, Missy Elliott, Tank y una representación de Aaliyah.\n\nEl desarrollo estuvo a cargo de LMG Games, estudio que anteriormente creó juegos generados por IA basados en películas como Friday y Don’t Be a Menace, y que también ofrece cursos sobre la creación de videojuegos con IA. Ginuwine agradeció al fundador de la compañía, Anderson Westfield, en sus redes sociales, y en otra publicación invitó a sus seguidores a jugar durante el fin de semana, señalando que la trama refleja su intención de recuperar la propiedad de sus master tapes después de más de treinta años."
+      }
+    },
+    {
+      "id": "d2264424f7d4d1babe2d6082c129d69e",
+      "tag": "NEWS",
+      "slug": "pc-gamer-revisa-queens-domain-nuevo-titulo-metroidvania",
+      "url": "https://www.godzgames.com/noticias/pc-gamer-revisa-queens-domain-nuevo-titulo-metroidvania/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795934817635_604.jpg",
+      "link": "https://www.pcgamer.com/games/rpg/queens-domain-review/",
+      "en": {
+        "title": "PC Gamer reviews Queen's Domain, a new metroidvania title",
+        "description": "PC Gamer notes that its review team dedicates many hours to each evaluation in order to assess games and hardware thoroughly. The outlet defines th...",
+        "fullContent": "PC Gamer notes that its review team dedicates many hours to each evaluation in order to assess games and hardware thoroughly. The outlet defines the metroidvania genre as a Metroid‑type game combined with platforming in an open‑ended, vertically oriented world, where progress is gated by movement‑centric power‑ups that unlock new pathways. The Japanese term for the genre is \"search‑action,\" and most titles are 2D, though Metroid Prime is cited as a 3D example and Dark Souls 1 is mentioned for its dense vertical world without the movement mechanics.\n\nThe review describes Queen's Domain as a new entry in this style. According to the article, the game can take around 50 hours to complete, offers four different endings, includes 52 achievements, and features extensive collectible hunting. Statistics from Steam at the time of writing show that just over 10 % of players have reached the third ending and approximately 8 % have reached the fourth ending. The article also reports that the game contains narrative elements presented through a \"show, don't tell\" approach, that some members of the review team found the lack of guidance and the retro‑style first‑person melee combat not to all tastes, and that the first 30 to 60 minutes of gameplay were described as enticing."
+      },
+      "es": {
+        "title": "PC Gamer revisa Queen's Domain, nuevo título metroidvania",
+        "description": "PC Gamer indica que su equipo de reseñas dedica muchas horas a cada evaluación para analizar juegos y hardware de forma exhaustiva. El medio define...",
+        "fullContent": "PC Gamer indica que su equipo de reseñas dedica muchas horas a cada evaluación para analizar juegos y hardware de forma exhaustiva. El medio define el género metroidvania como un juego tipo Metroid combinado con plataformas en un mundo abierto y verticalmente orientado, donde el progreso depende de mejoras de movimiento que desbloquean nuevas rutas. En Japón se le llama \"search‑action\" y la mayoría de los títulos son 2D, aunque se menciona a Metroid Prime como ejemplo en 3D y a Dark Souls 1 por su mundo vertical denso sin las mecánicas de movimiento.\n\nLa reseña describe a Queen's Domain como una nueva incorporación a este estilo. Según el artículo, el juego requiere alrededor de 50 horas para completarse, ofrece cuatro finales diferentes, incluye 52 logros y presenta una extensa caza de coleccionables. Las estadísticas de Steam en el momento de la redacción indican que poco más del 10 % de los jugadores han alcanzado el tercer final y aproximadamente el 8 % el cuarto final. El texto también informa que el juego contiene elementos narrativos presentados mediante un enfoque de \"mostrar, no contar\", que algunos miembros del equipo de reseña consideraron que la falta de guía y el combate cuerpo a cuerpo en primera persona de estilo retro no fueron del agrado de todos, y que los primeros 30 a 60 minutos de juego fueron descritos como atractivos."
+      }
+    },
+    {
+      "id": "1e404bfd8e09c77028ed1bb622175e59",
+      "tag": "NEWS",
+      "slug": "descuentos-de-50-en-paquetes-de-nintendo-switch-2-para-black-friday",
+      "url": "https://www.godzgames.com/noticias/descuentos-de-50-en-paquetes-de-nintendo-switch-2-para-black-friday/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795934820222_953.jpg",
+      "link": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-28-2026/",
+      "en": {
+        "title": "Nintendo Switch 2 Bundles Discounted by $50 for Black Friday",
+        "description": "Nintendo confirmed that, unlike many other publishers, it rarely reduces the price of its first‑party titles, but several Black Friday promotions h...",
+        "fullContent": "Nintendo confirmed that, unlike many other publishers, it rarely reduces the price of its first‑party titles, but several Black Friday promotions have appeared for official Nintendo Switch 2 bundles, Switch 2 games, and original Switch games. The offers are available on the official Nintendo Store and are expected to be found at major retailers as well. The list does not include The Legend of Zelda: Ocarina of Time, and it will be updated as new deals emerge.\n\nAn update posted on November 28 added additional third‑party games, Switch 2 accessories, and verified the prices of the deals. The primary bundle highlighted combines a Nintendo Switch 2 console, a full download of Mario Kart World, and a 90‑day Nintendo Switch Online Individual Membership, priced at $500, which reflects a $50 discount. Mario Kart World is described as an open‑world racing title with split‑screen and online multiplayer for up to 23 players.\n\nA second bundle on sale pairs a Nintendo Switch 2 system and the same three‑month online membership with the game Nintendo Switch Sports Resort."
+      },
+      "es": {
+        "title": "Descuentos de $50 en paquetes de Nintendo Switch 2 para Black Friday",
+        "description": "Nintendo ha señalado que, a diferencia de muchos otros editores, rara vez rebaja sus títulos de primera parte, pero se han detectado varias ofertas...",
+        "fullContent": "Nintendo ha señalado que, a diferencia de muchos otros editores, rara vez rebaja sus títulos de primera parte, pero se han detectado varias ofertas de Black Friday para paquetes oficiales de Nintendo Switch 2, juegos para Switch 2 y juegos originales de Switch. Las promociones están activas en la tienda oficial de Nintendo y se espera que también estén disponibles en los principales minoristas. La lista no incluye The Legend of Zelda: Ocarina of Time y se actualizará conforme aparezcan nuevas ofertas.\n\nUna actualización del 28 de noviembre incorporó más juegos de terceros, accesorios para Switch 2 y verificó los precios de todas las ofertas. El paquete principal combina una consola Nintendo Switch 2, la descarga completa de Mario Kart World y una suscripción individual de Nintendo Switch Online de 90 días, con un precio de $500, lo que representa un ahorro de $50. Mario Kart World se describe como un juego de carreras de mundo abierto con modo multijugador local y en línea para hasta 23 jugadores.\n\nOtro paquete en oferta incluye una consola Nintendo Switch 2 y la misma suscripción de tres meses, junto con el juego Nintendo Switch Sports Resort."
+      }
+    },
+    {
+      "id": "d915ae0edebfaf06bee264d876105ca7",
+      "tag": "NEWS",
+      "slug": "creative-assembly-publica-nuevo-video-con-detalles-de-alien-isolation-2",
+      "url": "https://www.godzgames.com/noticias/creative-assembly-publica-nuevo-video-con-detalles-de-alien-isolation-2/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795934824712_996.jpg",
+      "link": "https://www.darkhorizons.com/new-details-about-alien-isolation-2/",
+      "en": {
+        "title": "Creative Assembly releases new video revealing details of Alien: Isolation 2",
+        "description": "Creative Assembly, the studio behind the upcoming sequel to SEGA's \"Alien: Isolation,\" has published a new video that includes additional informati...",
+        "fullContent": "Creative Assembly, the studio behind the upcoming sequel to SEGA's \"Alien: Isolation,\" has published a new video that includes additional information about the title. The clip, recorded at Gamescom, features Art Director Ana Sopikova and Lead UI Artist Laura Mauterer.\n\nThe footage shows that the sequel will move away from the confined corridors of the Sevastopol space station seen in the first game, opting instead for the open environment of a distant colonial planet. According to the video, this shift brings changes to the game's survival mechanics, including dynamic weather that influences player movement speed and visibility, as well as an updated xenomorph AI described as more intelligent and adaptive.\n"
+      },
+      "es": {
+        "title": "Creative Assembly publica nuevo video con detalles de Alien: Isolation 2",
+        "description": "Creative Assembly, el estudio responsable de la próxima secuela de \"Alien: Isolation\" de SEGA, ha publicado un nuevo video que contiene información...",
+        "fullContent": "Creative Assembly, el estudio responsable de la próxima secuela de \"Alien: Isolation\" de SEGA, ha publicado un nuevo video que contiene información adicional sobre el título. El clip, grabado en Gamescom, muestra a la directora de arte Ana Sopikova y a la artista principal de UI Laura Mauterer.\n\nEn la grabación se observa que el juego dejará atrás los pasillos estrechos de la estación espacial Sevastopol, presentes en la primera entrega, para situarse en el amplio entorno de un planeta colonial distante. El cambio implica una reconfiguración de las mecánicas de supervivencia, con condiciones climáticas dinámicas que afectan la velocidad de movimiento y la visibilidad del jugador, y una inteligencia artificial del xenomorfo descrita como más inteligente y adaptable."
+      }
+    },
     {
       "id": "7b93ee96af37f5356b7407ac47dd4c2f",
       "tag": "NEWS",
