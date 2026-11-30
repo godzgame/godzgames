@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-11-29T20:14:44.451Z",
+  "lastUpdated": "2026-11-30T07:29:24.221Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "0134dd35b5522ee9f8fc7ae8fcfacfbe",
+      "tag": "NEWS",
+      "slug": "empleados-de-rockstar-games-rechazan-el-reconocimiento-sindical",
+      "url": "https://www.godzgames.com/noticias/empleados-de-rockstar-games-rechazan-el-reconocimiento-sindical/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795983267907_888.jpg",
+      "link": "https://fox8.com/news/employees-at-gta-6-developer-rockstar-games-reject-union/",
+      "en": {
+        "title": "Rockstar Games employees vote against union recognition",
+        "description": "In a vote held on Thursday, 75.3% of Rockstar Games staff, representing 1,163 employees, voted against recognizing the Rockstar Game Workers Union ...",
+        "fullContent": "In a vote held on Thursday, 75.3% of Rockstar Games staff, representing 1,163 employees, voted against recognizing the Rockstar Game Workers Union affiliated with the Independent Workers of Great Britain (IWGB). A total of 381 employees, or 24.7%, voted in favor, and the turnout among Rockstar staff was reported at 93.2%.\n\nThe result means the company is not obligated to acknowledge the union or engage in collective bargaining negotiations. The IWGB issued a statement saying the organization will continue efforts to build understanding and gain the trust of more colleagues, noting that many workers supported the union.\n\nJennifer Kolbe, Rockstar Games' head of publishing, told The Hill that the company is \"extraordinarily proud of our team, the culture we’ve built together and the launch of ‘Grand Theft Auto VI.’\""
+      },
+      "es": {
+        "title": "Empleados de Rockstar Games rechazan el reconocimiento sindical",
+        "description": "En una votación realizada el jueves, el 75,3 % del personal de Rockstar Games, equivalente a 1 163 empleados, votó en contra del reconocimiento del...",
+        "fullContent": "En una votación realizada el jueves, el 75,3 % del personal de Rockstar Games, equivalente a 1 163 empleados, votó en contra del reconocimiento del Rockstar Game Workers Union, afiliado a Independent Workers of Great Britain (IWGB). Un total de 381 empleados, o el 24,7 %, votó a favor, y la participación entre los empleados de Rockstar se situó en el 93,2 %.\n\nEl resultado implica que la empresa no está obligada a reconocer al sindicato ni a iniciar negociaciones de negociación colectiva. El IWGB emitió un comunicado en el que manifestó que continuará trabajando para generar comprensión y ganar la confianza de más colegas, señalando que muchos trabajadores apoyaron al sindicato.\n\nJennifer Kolbe, directora de publicación de Rockstar Games, declaró a The Hill que la compañía está \"extraordinariamente orgullosa de nuestro equipo, la cultura que hemos construido juntos y el lanzamiento de ‘Grand Theft Auto VI’\"."
+      }
+    },
+    {
+      "id": "467d6ce7631246478e42cc345205b625",
+      "tag": "NEWS",
+      "slug": "lista-de-juegos-de-mundo-abierto-recientes-incluye-grand-theft-auto-vi",
+      "url": "https://www.godzgames.com/noticias/lista-de-juegos-de-mundo-abierto-recientes-incluye-grand-theft-auto-vi/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795983270550_624.jpg",
+      "link": "https://gameinformer.com/2026/11/26/the-top-10-open-world-games",
+      "en": {
+        "title": "List of Recent Open World Games Includes Grand Theft Auto VI",
+        "description": "The article describes how video games have transitioned from primarily linear designs to expansive open worlds that feature numerous quests, charac...",
+        "fullContent": "The article describes how video games have transitioned from primarily linear designs to expansive open worlds that feature numerous quests, characters, and extensive environments. It notes that modern titles can require dozens or hundreds of hours to complete, prompting the creation of a list of ten recent open‑world games to help players decide where to invest their time.\n\nThe list is organized in order of release date and is presented as a continuously updated selection of titles released in recent years, rather than a definitive ranking of the greatest games of all time.\n\nGrand Theft Auto VI is highlighted as the sixth installment in the Grand Theft Auto series. The game includes protagonists named Jason and Lucia, a storyline involving their relationship, and a map referred to as Leonida that offers a large, densely populated environment with various characters, locations, vehicles, and weapons, as well as the option for players to engage in activities such as birdwatching."
+      },
+      "es": {
+        "title": "Lista de Juegos de Mundo Abierto Recientes Incluye Grand Theft Auto VI",
+        "description": "El artículo explica cómo los videojuegos han pasado de diseños mayormente lineales a mundos abiertos extensos que incluyen numerosas misiones, pers...",
+        "fullContent": "El artículo explica cómo los videojuegos han pasado de diseños mayormente lineales a mundos abiertos extensos que incluyen numerosas misiones, personajes y entornos amplios. Señala que los títulos modernos pueden requerir decenas o cientos de horas para completarse, lo que motivó la elaboración de una lista de diez juegos de mundo abierto recientes para ayudar a los jugadores a decidir en qué invertir su tiempo.\n\nLa lista se organiza según la fecha de lanzamiento y se presenta como una selección que se actualizará continuamente con títulos de los últimos años, sin pretender ser una clasificación definitiva de los mejores juegos de todos los tiempos.\n\nGrand Theft Auto VI se menciona como la sexta entrega de la serie Grand Theft Auto. El juego presenta a los protagonistas Jason y Lucia, una historia que incluye su relación, y un mapa llamado Leonida que ofrece un entorno amplio y densamente poblado con diversos personajes, lugares, vehículos y armas, además de permitir a los jugadores realizar actividades como la observación de aves."
+      }
+    },
+    {
+      "id": "e54a32ed3bea5bfd9b9aa90e8def5d00",
+      "tag": "NEWS",
+      "slug": "netflix-afirma-que-su-division-de-videojuegos-ha-madurado-y-define-nuevas-areas-de-enfoque",
+      "url": "https://www.godzgames.com/noticias/netflix-afirma-que-su-division-de-videojuegos-ha-madurado-y-define-nuevas-areas-de-enfoque/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795983281464_106.jpg",
+      "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "en": {
+        "title": "Netflix states its gaming division has matured and outlines new focus areas",
+        "description": "In a shareholder letter from January 2019, Netflix noted that it competes with, and loses to, Fortnite more often than it does with HBO. Nielsen re...",
+        "fullContent": "In a shareholder letter from January 2019, Netflix noted that it competes with, and loses to, Fortnite more often than it does with HBO. Nielsen reported that, in 2026, Americans collectively spent over 2 billion minutes per day playing video games on their televisions. Take‑Two's Grand Theft Auto VI, released on November 19, logged more than 40 billion minutes of play on PlayStation 5 consoles during its first weekend and generated $3.79 billion in retail sales in a single day.\n\nNetflix introduced five original mobile games in November 2021 and has since added more than 100 titles. Co‑CEO Greg Peters, who previously served as chief operating officer and chief product officer, described the initial approach as testing multiple strategies to achieve success in the gaming market. During the company's July earnings call, Peters said the gaming division has matured, citing a $150 billion estimate for consumer spending in the industry, excluding China and Russia. The company now concentrates on four categories—narrative titles linked to existing franchises, mainstream games, children's games, and party games—and is extending its offerings beyond mobile to include games playable on living‑room televisions."
+      },
+      "es": {
+        "title": "Netflix afirma que su división de videojuegos ha madurado y define nuevas áreas de enfoque",
+        "description": "En una carta a los accionistas de enero de 2019, Netflix señaló que compite con, y pierde contra, Fortnite más frecuentemente que contra HBO. Niels...",
+        "fullContent": "En una carta a los accionistas de enero de 2019, Netflix señaló que compite con, y pierde contra, Fortnite más frecuentemente que contra HBO. Nielsen informó que, en 2026, los estadounidenses dedicaron colectivamente más de 2 mil millones de minutos al día a jugar videojuegos en sus televisores. Grand Theft Auto VI, de Take‑Two, lanzado el 19 de noviembre, acumuló más de 40 mil millones de minutos de juego en consolas PlayStation 5 durante su primer fin de semana y generó $3,79 mil millones en ventas minoristas en un solo día.\n\nNetflix lanzó cinco videojuegos originales para dispositivos móviles en noviembre de 2021 y, desde entonces, ha añadido más de 100 títulos. El co‑CEO Greg Peters, quien antes ocupó los cargos de director de operaciones y director de producto, describió la estrategia inicial como la prueba de varios enfoques para lograr éxito en el sector de los videojuegos. En la llamada de resultados de julio, Peters indicó que la división de videojuegos ha madurado, citando una estimación de $150 mil millones en gasto de los consumidores en la industria, excluyendo a China y Rusia. La compañía ha concentrado su atención en cuatro categorías: títulos narrativos basados en franquicias existentes, juegos convencionales, juegos infantiles y juegos de fiesta, y está ampliando su oferta más allá de los dispositivos móviles para incluir juegos que se puedan jugar en televisores de salón."
+      }
+    },
+    {
+      "id": "6c0c8a18a2ca05ebed98af279dc9fd7c",
+      "tag": "NEWS",
+      "slug": "organizacion-mundial-de-la-salud-define-el-trastorno-por-videojuegos-y-la-investigacion-identifica-varios-factores-contribuyentes",
+      "url": "https://www.godzgames.com/noticias/organizacion-mundial-de-la-salud-define-el-trastorno-por-videojuegos-y-la-investigacion-identifica-varios-factores-contribuyentes/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1795983284373_695.jpg",
+      "link": "https://theconversation.com/how-to-recognise-when-video-gaming-becomes-an-addiction-297203",
+      "en": {
+        "title": "World Health Organization Defines Gaming Disorder and Researchers Identify Multiple Contributing Factors",
+        "description": "Most individuals who play video games can spend many hours on them without apparent issues, while a small minority experience negative effects on r...",
+        "fullContent": "Most individuals who play video games can spend many hours on them without apparent issues, while a small minority experience negative effects on relationships, education, or work. In 2019, the World Health Organization (WHO) formally included gaming disorder in its International Classification of Diseases, describing it as a persistent pattern in which a person loses control over gaming, prioritizes it over other activities, and continues despite harmful consequences. A diagnosis requires that the behavior significantly interferes with daily life for a period of at least twelve months.\n\nThe inclusion of the disorder has prompted discussion within the scientific community. The American Psychiatric Association listed \"internet gaming disorder\" in its 2013 diagnostic manual as a condition requiring further study, and the WHO later adopted its own diagnostic criteria for gaming disorder. Researchers employ terms such as \"excessive gaming,\" \"problematic gaming,\" and \"gaming addiction,\" sometimes interchangeably, and consider addiction to represent the extreme end of a spectrum of gaming-related difficulties, focusing on loss of control and associated harm.\n\nA recent review of the literature examined potential contributors to the development of gaming disorder and concluded that no single factor accounts for it. Personality traits, motivations for playing, mental health status, biological differences, and game design elements have all been identified as possible influences."
+      },
+      "es": {
+        "title": "Organización Mundial de la Salud define el trastorno por videojuegos y la investigación identifica varios factores contribuyentes",
+        "description": "La mayoría de las personas que juegan videojuegos pueden pasar muchas horas en ellos sin presentar problemas aparentes, mientras que una pequeña mi...",
+        "fullContent": "La mayoría de las personas que juegan videojuegos pueden pasar muchas horas en ellos sin presentar problemas aparentes, mientras que una pequeña minoría experimenta efectos negativos en sus relaciones, educación o trabajo. En 2019, la Organización Mundial de la Salud (OMS) incluyó formalmente el trastorno por videojuegos en su Clasificación Internacional de Enfermedades, describiéndolo como un patrón persistente en el que la persona pierde el control sobre el juego, le da prioridad sobre otras actividades y continúa a pesar de consecuencias nocivas. Para un diagnóstico, el comportamiento debe interferir de manera significativa con la vida cotidiana durante al menos doce meses.\n\nLa inclusión del trastorno ha generado debate en la comunidad científica. La Asociación Americana de Psiquiatría incluyó el \"trastorno de juego por internet\" en su manual diagnóstico de 2013 como una condición que requiere mayor estudio, y la OMS adoptó posteriormente sus propios criterios diagnósticos para el trastorno por videojuegos. Los investigadores utilizan términos como \"juego excesivo\", \"juego problemático\" y \"adicción al juego\", a veces de forma intercambiable, y consideran la adicción como el extremo de un espectro de dificultades relacionadas con el juego, centrado en la pérdida de control y el daño asociado.\n\nUna revisión reciente de la literatura analizó los posibles factores que contribuyen al desarrollo del trastorno por videojuegos y concluyó que no existe un único factor explicativo. Se han identificado rasgos de personalidad, motivaciones para jugar, estado de salud mental, diferencias biológicas y elementos de diseño de los juegos como posibles influencias."
+      }
+    },
     {
       "id": "da799e31db8f0529e3dfcb84092d8fdf",
       "tag": "NEWS",
