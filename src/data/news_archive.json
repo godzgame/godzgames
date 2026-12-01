@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-11-30T07:29:24.221Z",
+  "lastUpdated": "2026-12-01T01:35:54.307Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "c915e834a94f0d313b0dd14ac632f6d7",
+      "tag": "NEWS",
+      "slug": "banda-sonora-de-gta-vi-debuto-en-el-numero-1-del-billboard-200",
+      "url": "https://www.godzgames.com/noticias/banda-sonora-de-gta-vi-debuto-en-el-numero-1-del-billboard-200/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796023754368_417.jpg",
+      "link": "https://www.rollingstone.com/music/music-news/gta-vi-soundtrack-number-one-billboard-200-chart-1235663951/",
+      "en": {
+        "title": "GTA VI Soundtrack Debuts at No. 1 on Billboard 200",
+        "description": "Grand Theft Auto VI: The Album entered the Billboard 200 chart at the top position, marking the first video game soundtrack to achieve a debut at n...",
+        "fullContent": "Grand Theft Auto VI: The Album entered the Billboard 200 chart at the top position, marking the first video game soundtrack to achieve a debut at number one. The release moved 165,000 units in its first week and was made available on November 20 alongside the video game.\n\nThe 34‑track collection includes original contributions from artists such as Travis Scott, Lana Del Rey, Dua Lipa, Zara Larsson, Jennie, Arca, Morgan Wallen, Keith Richards, Ca7riel & Paco Amoroso, Rauw Alejandro, among others. The game's theme song, \"Flower In a Hurricane,\" featuring Justice, Tame Impala, SZA and King Gizzard & the Lizard Wizard, reached the top of the Global Spotify chart with five million streams and gave King Gizzard its first entry on the Hot 100.\n\nAdditional music content includes several in‑game radio stations hosted by performers like Bad Bunny, Lana Del Rey and Burna Boy. Following its inclusion in the game, Carly Rae Jepsen’s 2012 track \"Run Away With Me\" recorded a 288 percent increase in streams. A deluxe edition of the album, containing 23 new original songs, is scheduled for release on December 11."
+      },
+      "es": {
+        "title": "Banda sonora de GTA VI debutó en el número 1 del Billboard 200",
+        "description": "Grand Theft Auto VI: The Album ingresó en la primera posición del Billboard 200, convirtiéndose en la primera banda sonora de un videojuego en debu...",
+        "fullContent": "Grand Theft Auto VI: The Album ingresó en la primera posición del Billboard 200, convirtiéndose en la primera banda sonora de un videojuego en debutar en el número uno. El lanzamiento registró 165 000 unidades en su primera semana y estuvo disponible el 20 de noviembre junto con el videojuego.\n\nEl álbum, que cuenta con 34 pistas, incluye canciones originales de artistas como Travis Scott, Lana Del Rey, Dua Lipa, Zara Larsson, Jennie, Arca, Morgan Wallen, Keith Richards, Ca7riel & Paco Amoroso, Rauw Alejandro, entre otros. La canción tema del juego, \"Flower In a Hurricane\", con Justice, Tame Impala, SZA y King Gizzard & the Lizard Wizard, alcanzó la primera posición en el ranking global de Spotify con cinco millones de reproducciones y supuso la primera entrada de King Gizzard en el Hot 100.\n\nEl juego también incorpora varias emisoras de radio internas presentadas por artistas como Bad Bunny, Lana Del Rey y Burna Boy. Tras su uso en el juego, la canción de Carly Rae Jepsen \"Run Away With Me\" (2012) experimentó un aumento del 288 por ciento en reproducciones. Una edición deluxe del álbum, que incluye 23 nuevas canciones originales, está prevista para su lanzamiento el 11 de diciembre."
+      }
+    },
+    {
+      "id": "fbfbb5a2c2972b79db8b77466666bc37",
+      "tag": "NEWS",
+      "slug": "new-radical-games-confirma-la-cancelacion-de-proyecto-no-anunciado-rumor-de-remake-de-the-simpsons-hit-run",
+      "url": "https://www.godzgames.com/noticias/new-radical-games-confirma-la-cancelacion-de-proyecto-no-anunciado-rumor-de-remake-de-the-simpsons-hit-run/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796023758557_502.jpg",
+      "link": "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-may-have-been-cancelled-as-developer-drops-hints-they-were-working-on-it/",
+      "en": {
+        "title": "New Radical Games confirms cancellation of unannounced project rumored to be The Simpsons: Hit & Run remake",
+        "description": "Speculation about a remake of The Simpsons: Hit & Run intensified after creator Matt Groening mentioned the possibility of the game returning durin...",
+        "fullContent": "Speculation about a remake of The Simpsons: Hit & Run intensified after creator Matt Groening mentioned the possibility of the game returning during the D23 conference in August. The discussion was further fueled when Radical Entertainment re‑emerged this year under the name New Radical Games and displayed artwork related to Hit & Run on its homepage that differed from the original game's visuals.\n\nIn a LinkedIn post, senior game designer Darren Evenson announced that the studio's unannounced project had been cancelled. He noted that the project was part of a broader set of cancellations at New Radical Games and indicated that he is now looking for new employment opportunities."
+      },
+      "es": {
+        "title": "New Radical Games confirma la cancelación de proyecto no anunciado, rumor de remake de The Simpsons: Hit & Run",
+        "description": "La especulación sobre un posible remake de The Simpsons: Hit & Run aumentó después de que el creador Matt Groening mencionara la posibilidad de que...",
+        "fullContent": "La especulación sobre un posible remake de The Simpsons: Hit & Run aumentó después de que el creador Matt Groening mencionara la posibilidad de que el juego regresara durante la conferencia D23 en agosto. El tema se reforzó cuando Radical Entertainment volvió a presentarse este año bajo el nombre de New Radical Games y mostró en su página web un arte relacionado con Hit & Run que difiere del original.\n\nEn una publicación de LinkedIn, el diseñador senior de juegos Darren Evenson informó que el proyecto no anunciado de la compañía había sido cancelado. Señaló que dicho proyecto formaba parte de un conjunto más amplio de cancelaciones en New Radical Games y añadió que está buscando nuevas oportunidades laborales."
+      }
+    },
     {
       "id": "0134dd35b5522ee9f8fc7ae8fcfacfbe",
       "tag": "NEWS",
