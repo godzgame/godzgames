@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-01T01:35:54.307Z",
+  "lastUpdated": "2026-12-02T01:50:24.779Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "19a9f972229d4812f0262da4c746bc75",
+      "tag": "NEWS",
+      "slug": "banda-sonora-de-gta-vi-alcanza-el-numero-1-en-billboard-200-primera-de-un-videojuego-en-lograrlo",
+      "url": "https://www.godzgames.com/noticias/banda-sonora-de-gta-vi-alcanza-el-numero-1-en-billboard-200-primera-de-un-videojuego-en-lograrlo/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796088932961_422.jpg",
+      "link": "https://pitchfork.com/story/gta-vi-becomes-first-video-game-soundtrack-to-hit-no-1-on-billboard-chart/",
+      "en": {
+        "title": "GTA VI Soundtrack Reaches No. 1 on Billboard 200, First Video Game Album to Do So",
+        "description": "The album accompanying Grand Theft Auto VI has become the first video game soundtrack to debut at the top of the Billboard 200 chart. According to ...",
+        "fullContent": "The album accompanying Grand Theft Auto VI has become the first video game soundtrack to debut at the top of the Billboard 200 chart. According to Luminate data, the release moved 165,000 equivalent album units in the United States, representing the largest weekly total for a multi‑artist soundtrack since the 2018 release of A Star Is Born.\n\nThe performance also sets records within the video‑game soundtrack category, registering the highest weekly figures for units, pure album sales and streams. Prior to this, only three video‑game soundtracks have entered the top‑50 of the Billboard 200: Clair Obscure: Expedition 33 (No. 29, February 2026), BTS World (No. 26, 2019) and Halo 4 (No. 50, 2012). The GTA VI album logged the strongest vinyl sales week for a multi‑artist soundtrack since Luminate began electronic tracking in 1991, with 57,000 of its 85,000 total weekly sales coming from vinyl.\n\nThe soundtrack was first released to streaming services on November 20 and made available on CD and vinyl, followed three days later by a deluxe edition that adds 23 new tracks from artists such as Slayyyter, the Dare and 21 Savage. Rockstar also confirmed contributions from Bad Bunny, PinkPantheress and Robyn for in‑game radio stations, while the French electronic duo Justice provided the original score, which is scheduled for a separate release on December 11 through Because Music and Ed Banger."
+      },
+      "es": {
+        "title": "Banda sonora de GTA VI alcanza el número 1 en Billboard 200, primera de un videojuego en lograrlo",
+        "description": "El álbum asociado a Grand Theft Auto VI se ha convertido en la primera banda sonora de un videojuego en debutar en la posición más alta de la lista...",
+        "fullContent": "El álbum asociado a Grand Theft Auto VI se ha convertido en la primera banda sonora de un videojuego en debutar en la posición más alta de la lista Billboard 200. Según datos de Luminate, el lanzamiento acumuló 165 000 unidades equivalentes de álbum en Estados Unidos, lo que constituye la mayor cifra semanal para una banda sonora multi‑artista desde el álbum A Star Is Born de 2018.\n\nEl resultado también establece récords dentro de la categoría de bandas sonoras de videojuegos, al registrar los números más altos de unidades, ventas de álbumes y reproducciones en streaming en una semana. Hasta la fecha, solo tres bandas sonoras de videojuegos habían ingresado en el top‑50 del Billboard 200: Clair Obscure: Expedition 33 (núm. 29, febrero 2026), BTS World (núm. 26, 2019) y Halo 4 (núm. 50, 2012). La publicación de GTA VI mostró la mejor semana de ventas de vinilo para una banda sonora multi‑artista desde que Luminate empezó a registrar electrónicamente en 1991, con 57 000 unidades de vinilo dentro de las 85 000 ventas totales de la semana.\n\nLa banda sonora se lanzó inicialmente en servicios de streaming el 20 de noviembre y estuvo disponible en CD y vinilo; tres días después se añadió una edición deluxe con 23 pistas nuevas de artistas como Slayyyter, the Dare y 21 Savage. Rockstar también confirmó la participación de Bad Bunny, PinkPantheress y Robyn en sus estaciones de radio dentro del juego, mientras que el dúo electrónico francés Justice compuso la partitura original, la cual será lanzada por separado el 11 de diciembre a través de Because Music y Ed Banger."
+      }
+    },
+    {
+      "id": "b693fbf1531dbb40328784caf2fcd800",
+      "tag": "NEWS",
+      "slug": "echo-weaver-se-lanzo-el-8-de-octubre-mientras-los-lanzamientos-de-noviembre-incluyen-ocarina-of-time-remake-y-gta-vi",
+      "url": "https://www.godzgames.com/noticias/echo-weaver-se-lanzo-el-8-de-octubre-mientras-los-lanzamientos-de-noviembre-incluyen-ocarina-of-time-remake-y-gta-vi/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796088939653_432.jpg",
+      "link": "https://kotaku.com/theres-still-time-to-play-one-of-2026s-most-overlooked-and-clever-metroidvanias-2001000381",
+      "en": {
+        "title": "Echo Weaver Released October 8 as November Launches Include Ocarina of Time Remake and GTA VI",
+        "description": "The November 2026 release schedule features major titles such as Nintendo's Ocarina of Time remake and Rockstar's GTA VI, which have attracted sign...",
+        "fullContent": "The November 2026 release schedule features major titles such as Nintendo's Ocarina of Time remake and Rockstar's GTA VI, which have attracted significant player attention. This concentration of high‑profile releases has limited visibility for other games released in the same period, including titles launched in October.\n\nEcho Weaver, a Metroidvania developed by Moonlight Kids, was released on October 8. The game employs a time‑loop mechanic in which each run begins with a single minute. Players can obtain additional minutes through collectibles scattered throughout the game world, extending the available time to a maximum of twelve minutes, with the possibility of unlocking a thirteenth minute.\n\nIn Echo Weaver, minutes function as a consumable resource: they can be spent to restore health, bypass obstacles, or acquire maps from an in‑game spider character. The remaining time is displayed on the HUD as a decreasing indicator, replacing a conventional numeric countdown."
+      },
+      "es": {
+        "title": "Echo Weaver se lanzó el 8 de octubre mientras los lanzamientos de noviembre incluyen Ocarina of Time Remake y GTA VI",
+        "description": "El calendario de lanzamientos de noviembre de 2026 incluye títulos destacados como el remake de Ocarina of Time de Nintendo y GTA VI de Rockstar, l...",
+        "fullContent": "El calendario de lanzamientos de noviembre de 2026 incluye títulos destacados como el remake de Ocarina of Time de Nintendo y GTA VI de Rockstar, los cuales han captado una gran atención por parte de los jugadores. Esta concentración de lanzamientos de alto perfil ha reducido la visibilidad de otros juegos publicados en el mismo periodo, incluidos los lanzados en octubre.\n\nEcho Weaver, un Metroidvania desarrollado por Moonlight Kids, se lanzó el 8 de octubre. El juego utiliza una mecánica de bucle temporal en la que cada intento comienza con un minuto. Los jugadores pueden obtener minutos adicionales mediante objetos coleccionables distribuidos por el extenso escenario del juego, aumentando el tiempo disponible hasta un máximo de doce minutos, con la posibilidad de desbloquear un décimo tercer minuto.\n\nEn Echo Weaver, los minutos actúan como un recurso consumible: pueden usarse para recuperar salud, superar obstáculos o adquirir mapas de un personaje araña dentro del juego. El tiempo restante se muestra en la interfaz como un indicador decreciente, sustituyendo a un cronómetro numérico tradicional."
+      }
+    },
+    {
+      "id": "a31f84e9275ca6592d7d757658774135",
+      "tag": "NEWS",
+      "slug": "rockstar-lanza-segundo-parche-importante-para-gta-6-el-30-de-noviembre",
+      "url": "https://www.godzgames.com/noticias/rockstar-lanza-segundo-parche-importante-para-gta-6-el-30-de-noviembre/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796088951482_402.jpg",
+      "link": "https://mashable.com/entertainment/gta-6-november-30-update-patch-notes",
+      "en": {
+        "title": "Rockstar releases second major patch for GTA 6 on November 30",
+        "description": "Rockstar Games released a second major update for Grand Theft Auto VI on Monday, November 30, a week after the first patch was made available. The ...",
+        "fullContent": "Rockstar Games released a second major update for Grand Theft Auto VI on Monday, November 30, a week after the first patch was made available. The update targets the PlayStation 5 and Xbox Series S/X versions of the game.\nAccording to the patch notes, the update contains dozens of minor changes, with a section labeled \"headline fixes\" that summarizes the most significant adjustments. The article does not enumerate those fixes.\nThe page also displays product advertisements, including a Samsung Galaxy Tab A11+ 128 GB Wi‑Fi tablet priced at $199.99 (list price $299.99), a Ring 2K Battery Doorbell (2026 release) priced at $38.99 (list price $99.99), and a Blink Outdoor 4‑camera kit with Sync Module Core and Doorbell priced at $65.99 (list price $259.98)."
+      },
+      "es": {
+        "title": "Rockstar lanza segundo parche importante para GTA 6 el 30 de noviembre",
+        "description": "Rockstar Games lanzó un segundo parche importante para Grand Theft Auto VI el lunes 30 de noviembre, una semana después de que el primer parche est...",
+        "fullContent": "Rockstar Games lanzó un segundo parche importante para Grand Theft Auto VI el lunes 30 de noviembre, una semana después de que el primer parche estuviera disponible. La actualización está dirigida a las versiones para PlayStation 5 y Xbox Series S/X del juego.\nSegún las notas del parche, la actualización contiene decenas de cambios menores, con una sección titulada \"headline fixes\" que resume los ajustes más relevantes. El artículo no detalla esas correcciones.\nLa página también muestra anuncios de productos, entre ellos una tablet Samsung Galaxy Tab A11+ de 128 GB Wi‑Fi con un precio de $199.99 (precio de lista $299.99), un timbre Ring 2K Battery Doorbell (edición 2026) por $38.99 (precio de lista $99.99) y un kit Blink Outdoor 4‑cámaras con Sync Module Core y timbre por $65.99 (precio de lista $259.98)."
+      }
+    },
+    {
+      "id": "5623518299c3f55679e5646010d3a4a4",
+      "tag": "NEWS",
+      "slug": "nintendo-lanza-remake-de-the-legend-of-zelda-ocarina-of-time-para-switch-2",
+      "url": "https://www.godzgames.com/noticias/nintendo-lanza-remake-de-the-legend-of-zelda-ocarina-of-time-para-switch-2/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796088954222_127.jpg",
+      "link": "https://www.newyorker.com/culture/infinite-scroll/the-legend-of-zeldas-eternal-return",
+      "en": {
+        "title": "Nintendo releases remake of The Legend of Zelda: Ocarina of Time for Switch 2",
+        "description": "The Legend of Zelda: Ocarina of Time, the fifth installment in the series, originally launched on the Nintendo 64 in 1998 and is frequently cited a...",
+        "fullContent": "The Legend of Zelda: Ocarina of Time, the fifth installment in the series, originally launched on the Nintendo 64 in 1998 and is frequently cited as one of the most acclaimed video games ever created. Nintendo has announced a remake for its upcoming console, the Switch 2, featuring upgraded graphics, an expanded script, and a redesigned world intended for both new players and those who experienced the original title.\n\nIn parallel, Rockstar Games released Grand Theft Auto VI in November, generating billions of dollars in immediate sales and offering an open‑world environment with a high degree of player freedom. The Ocarina of Time remake follows a linear narrative with a single protagonist and a single ending, contrasting with the open‑world design of GTA VI, yet it has achieved a comparable level of popularity according to early reports."
+      },
+      "es": {
+        "title": "Nintendo lanza remake de The Legend of Zelda: Ocarina of Time para Switch 2",
+        "description": "The Legend of Zelda: Ocarina of Time, el quinto juego de la serie, se estrenó en 1998 para la Nintendo 64 y suele considerarse uno de los videojueg...",
+        "fullContent": "The Legend of Zelda: Ocarina of Time, el quinto juego de la serie, se estrenó en 1998 para la Nintendo 64 y suele considerarse uno de los videojuegos más aclamados de la historia. Nintendo ha anunciado un remake para su próxima consola, la Switch 2, que incluye mejoras gráficas, una expansión del guion y una remodelación del mundo, dirigida tanto a nuevos jugadores como a quienes disfrutaron la versión original.\n\nEn el mismo periodo, Rockstar Games lanzó Grand Theft Auto VI en noviembre, alcanzando miles de millones de dólares en ventas inmediatas y ofreciendo un entorno de mundo abierto con gran libertad de acción. El remake de Ocarina of Time presenta una narrativa lineal con un único protagonista y un solo final, lo que difiere del diseño abierto de GTA VI, aunque los primeros indicadores señalan una popularidad similar."
+      }
+    },
     {
       "id": "c915e834a94f0d313b0dd14ac632f6d7",
       "tag": "NEWS",
