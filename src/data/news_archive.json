@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-02T01:50:24.779Z",
+  "lastUpdated": "2026-12-03T06:45:52.817Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "55cc250ad9bef3fd0cccb88774b94890",
+      "tag": "NEWS",
+      "slug": "amazon-y-best-buy-lanzan-promociones-de-compra-de-dos-y-obten-uno-gratis-en-videojuegos",
+      "url": "https://www.godzgames.com/noticias/amazon-y-best-buy-lanzan-promociones-de-compra-de-dos-y-obten-uno-gratis-en-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796176208902_907.jpg",
+      "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+      "en": {
+        "title": "Amazon and Best Buy launch buy‑two‑get‑one‑free video game promotions",
+        "description": "Amazon and Best Buy have announced buy‑two‑get‑one‑free offers on video games. The promotions cover titles for Sony, Microsoft and Nintendo console...",
+        "fullContent": "Amazon and Best Buy have announced buy‑two‑get‑one‑free offers on video games. The promotions cover titles for Sony, Microsoft and Nintendo consoles. The offers do not include Grand Theft Auto VI.\n\nThe announcement is part of a topic that will be included in the daily email digest and on the homepage feed for subscribers."
+      },
+      "es": {
+        "title": "Amazon y Best Buy lanzan promociones de compra de dos y obtén uno gratis en videojuegos",
+        "description": "Amazon y Best Buy han anunciado ofertas de compra de dos y obtén uno gratis en videojuegos. Las promociones abarcan títulos para consolas de Sony, ...",
+        "fullContent": "Amazon y Best Buy han anunciado ofertas de compra de dos y obtén uno gratis en videojuegos. Las promociones abarcan títulos para consolas de Sony, Microsoft y Nintendo. Las ofertas no incluyen Grand Theft Auto VI.\n\nEl anuncio forma parte de un tema que se añadirá al resumen diario por correo electrónico y al feed de la página principal para los suscriptores."
+      }
+    },
+    {
+      "id": "7f73fa9ea008d70ba04c7f89b03fd6b2",
+      "tag": "NEWS",
+      "slug": "grand-theft-auto-vi-the-album-lidera-el-billboard-200",
+      "url": "https://www.godzgames.com/noticias/grand-theft-auto-vi-the-album-lidera-el-billboard-200/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796176213969_596.jpg",
+      "link": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/",
+      "en": {
+        "title": "Grand Theft Auto VI: The Album Debuts at No. 1 on Billboard 200",
+        "description": "The soundtrack for Grand Theft Auto VI entered the Billboard 200 chart at the top position for the week dated December 5, 2026, according to data f...",
+        "fullContent": "The soundtrack for Grand Theft Auto VI entered the Billboard 200 chart at the top position for the week dated December 5, 2026, according to data from Luminate. The album recorded 165,000 equivalent album units in the United States for the tracking week that ended on November 26, making it the first video‑game soundtrack to reach number one on the chart.\n\nThe release consists of previously unreleased tracks that appear in the game and features artists such as Lana Del Rey, Dua Lipa, Future, Travis Scott, SZA and Morgan Wallen. The standard edition, containing 34 tracks, was made available on November 20 through streaming platforms, digital download, CD and vinyl. A deluxe edition with 23 additional songs was issued on November 23, and an iTunes exclusive version released on November 24 includes the 57 tracks from the deluxe set plus four extra songs.\n\nIn the same chart, South Korean group TOMORROW X TOGETHER debuted at number 3 with the album PERFECT STORM, while Bing Crosby’s Ultimate Christmas moved to 21‑8 and Michael Bublé’s Christmas album rose to 17‑9. The Billboard 200 ranks albums based on multi‑metric consumption, combining album sales, track‑equivalent albums and streaming‑equivalent albums, with each unit representing one album sale, ten track sales, or 2,500 ad‑supported or 1,000 paid/subscription streams. The full chart will be posted on Billboard’s website on December 1."
+      },
+      "es": {
+        "title": "‘Grand Theft Auto VI: The Album’ lidera el Billboard 200",
+        "description": "La banda sonora de Grand Theft Auto VI se ubicó en el primer puesto del Billboard 200 para la semana fechada el 5 de diciembre de 2026, según los d...",
+        "fullContent": "La banda sonora de Grand Theft Auto VI se ubicó en el primer puesto del Billboard 200 para la semana fechada el 5 de diciembre de 2026, según los datos de Luminate. El álbum acumuló 165,000 unidades equivalentes en Estados Unidos durante la semana de seguimiento que finalizó el 26 de noviembre, convirtiéndose en la primera banda sonora de un videojuego en alcanzar la posición número uno en la lista.\n\nEl conjunto incluye música inédita que se escucha en el juego y cuenta con la participación de artistas como Lana Del Rey, Dua Lipa, Future, Travis Scott, SZA y Morgan Wallen. La edición estándar, de 34 pistas, estuvo disponible a partir del 20 de noviembre en plataformas de streaming, descarga digital, CD y vinilo. El 23 de noviembre se lanzó una edición deluxe con 23 canciones adicionales, y el 24 de noviembre la tienda iTunes ofreció una variante exclusiva que reúne las 57 pistas de la edición deluxe más cuatro temas extra.\n\nEn la misma clasificación, el grupo surcoreano TOMORROW X TOGETHER debutó en el número 3 con PERFECT STORM, mientras que Ultimate Christmas de Bing Crosby subió a la posición 21‑8 y el álbum navideño de Michael Bublé ascendió a 17‑9. El Billboard 200 clasifica los álbumes según el consumo multimetric, que combina ventas de álbumes, equivalentes de pista y equivalentes de streaming; cada unidad equivale a una venta de álbum, diez ventas de pistas o 2,500 reproducciones gratuitas o 1,000 reproducciones de suscriptores pagados. La lista completa se publicará en el sitio web de Billboard el 1 de diciembre."
+      }
+    },
+    {
+      "id": "8cc0c4888bd7327db51fbf5e5822e78b",
+      "tag": "NEWS",
+      "slug": "confirman-el-entierro-de-cartuchos-de-atari-de-1983-tras-excavacion-en-nuevo-mexico-en-2014",
+      "url": "https://www.godzgames.com/noticias/confirman-el-entierro-de-cartuchos-de-atari-de-1983-tras-excavacion-en-nuevo-mexico-en-2014/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796176224674_951.jpg",
+      "link": "https://www.futura-sciences.com/en/in-1983-atari-trucked-unsold-video-games-to-a-new-mexico-landfill-and-buried-them-when-diggers-opened-the-site-in-2014-the-cartridges-were-still-there_903564/",
+      "en": {
+        "title": "Atari’s 1983 Game Cartridge Burial Confirmed After 2014 Excavation in New Mexico",
+        "description": "Documentary filmmakers examined a long‑standing story that Atari had buried unsold video‑game cartridges in the desert near Alamogordo, New Mexico....",
+        "fullContent": "Documentary filmmakers examined a long‑standing story that Atari had buried unsold video‑game cartridges in the desert near Alamogordo, New Mexico. The excavation, carried out on April 26, 2014, uncovered approximately 1,300 cartridges, many of them copies of the 1982 title E.T. the Extra‑Terrestrial.\n\nThe city of Alamogordo reported that 881 of the recovered cartridges were sold, 100 were given to the documentary team, and 23 were donated to museums. The sales, conducted primarily through eBay, generated roughly $108,000, according to a city‑council summary published in The Alamogordo News. As of August 2015, 297 cartridges remained in municipal storage, with no public decision announced regarding their disposition.\n\nOne of the recovered E.T. cartridges is now part of the Smithsonian Institution’s National Museum of American History collection, accompanied by a certification confirming its origin from the 2014 dig."
+      },
+      "es": {
+        "title": "Confirman el entierro de cartuchos de Atari de 1983 tras excavación en Nuevo México en 2014",
+        "description": "Un equipo de documentalistas investigó la historia de que Atari enterró cartuchos de videojuegos sin vender en el desierto cerca de Alamogordo, Nue...",
+        "fullContent": "Un equipo de documentalistas investigó la historia de que Atari enterró cartuchos de videojuegos sin vender en el desierto cerca de Alamogordo, Nuevo México. La excavación, realizada el 26 de abril de 2014, reveló alrededor de 1.300 cartuchos, entre los que se encontraban numerosas copias del título de 1982, E.T. el Extraterrestre.\n\nSegún informó la ciudad de Alamogordo, 881 cartuchos recuperados fueron vendidos, 100 se entregaron al equipo documental y 23 se donaron a museos. Las ventas, mayormente a través de eBay, generaron aproximadamente 108.000 dólares, según un resumen del consejo municipal publicado en The Alamogordo News. En agosto de 2015, 297 cartuchos permanecían en el almacén municipal sin que se anunciara una decisión definitiva sobre su destino.\n\nUno de los cartuchos de E.T. recuperados forma parte de la colección del Museo Nacional de Historia Estadounidense del Smithsonian, acompañado de una certificación que acredita su procedencia de la excavación de 2014."
+      }
+    },
     {
       "id": "19a9f972229d4812f0262da4c746bc75",
       "tag": "NEWS",
