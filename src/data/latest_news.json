@@ -1,94 +1,94 @@
 {
-  "updatedAt": 1796370023615,
+  "updatedAt": 1796416485525,
   "articles": [
     {
-      "id": "d342494ecb3169a0b56cc178cf5be9b3",
+      "id": "b7d760fed79b7c88fcb0bbf4fd1a6517",
       "tag": "NEWS",
-      "slug": "ea-publica-trailer-de-marvels-iron-man-con-ambientacion-en-chicago",
-      "url": "https://www.godzgames.com/noticias/ea-publica-trailer-de-marvels-iron-man-con-ambientacion-en-chicago/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796369999877_38.jpg",
-      "link": "https://abc7chicago.com/post/iron-man-game-electronic-arts-unveils-trailer-marvels-video-set-chicago-marvel-games/20114959/",
+      "slug": "la-industria-de-los-videojuegos-tiene-pocos-aliados-en-el-enfrentamiento-con-la-ue-segun-experto-en-politica",
+      "url": "https://www.godzgames.com/noticias/la-industria-de-los-videojuegos-tiene-pocos-aliados-en-el-enfrentamiento-con-la-ue-segun-experto-en-politica/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796416475879_33.jpg",
+      "link": "https://www.thegamebusiness.com/p/the-video-game-industry-doesnt-have",
       "en": {
-        "title": "EA releases trailer for 'Marvel's Iron Man' game set in Chicago",
-        "description": "Electronic Arts has released a trailer for a new video game titled \"Marvel's Iron Man\" that takes place in Chicago. The preview shows the character...",
-        "fullContent": "Electronic Arts has released a trailer for a new video game titled \"Marvel's Iron Man\" that takes place in Chicago. The preview shows the character flying along State Street in the downtown Loop.\nThe game will allow players to control Tony Stark, customize his armor and engage in combat against enemies. Development is being handled by Motive Studio in collaboration with Marvel Games, while EA will publish the title.\n\"Marvel's Iron Man\" is scheduled for release in 2027 on PlayStation, Xbox and PC platforms."
+        "title": "Video game industry has few allies in EU dispute, says policy expert",
+        "description": "The current series has five editions remaining for the year, with eight editions available to paid subscribers who receive an additional release ea...",
+        "fullContent": "The current series has five editions remaining for the year, with eight editions available to paid subscribers who receive an additional release each Monday. A subscription costs $80 or £60 per year, representing a 25% discount and roughly the price of twenty Starbucks coffees.\n\nThis week’s edition includes console sales data, a discussion with games policy expert George E. Osborn about the Digital Fairness Act, and a bonus interview with the nostalgia‑focused publisher Dotemu. The episode can be streamed in full or accessed through selected highlights. The headline quote states that the video game industry \"doesn't have many friends\" in its confrontation with the EU, according to the policy expert."
       },
       "es": {
-        "title": "EA publica tráiler de 'Marvel's Iron Man' con ambientación en Chicago",
-        "description": "Electronic Arts ha publicado un tráiler de un nuevo videojuego llamado \"Marvel's Iron Man\" que se sitúa en Chicago. En la vista previa, el personaj...",
-        "fullContent": "Electronic Arts ha publicado un tráiler de un nuevo videojuego llamado \"Marvel's Iron Man\" que se sitúa en Chicago. En la vista previa, el personaje sobrevuela State Street, en el centro del Loop.\nEl juego permitirá a los jugadores controlar a Tony Stark, personalizar su armadura y enfrentarse a enemigos. El desarrollo está a cargo de Motive Studio en colaboración con Marvel Games, y EA será el editor.\n\"Marvel's Iron Man\" tiene previsto su lanzamiento en 2027 para PlayStation, Xbox y PC."
+        "title": "La industria de los videojuegos tiene pocos aliados en el enfrentamiento con la UE, según experto en política",
+        "description": "La serie actual cuenta con cinco ediciones restantes para el año, mientras que los suscriptores pagos disponen de ocho ediciones, recibiendo una pu...",
+        "fullContent": "La serie actual cuenta con cinco ediciones restantes para el año, mientras que los suscriptores pagos disponen de ocho ediciones, recibiendo una publicación extra cada lunes. La suscripción tiene un precio de 80 $ o 60 £ al año, lo que equivale a un descuento del 25 % y aproximadamente veinte cafés de Starbucks.\n\nLa edición de esta semana presenta datos de ventas de consolas, una conversación con el experto en política de videojuegos George E. Osborn sobre la Digital Fairness Act, y una entrevista adicional con la editorial especializada en nostalgia, Dotemu. El episodio está disponible en su totalidad o mediante los fragmentos destacados. La cita principal indica que la industria de los videojuegos \"no tiene muchos amigos\" en su enfrentamiento con la UE, según el experto citado."
       }
     },
     {
-      "id": "017d76b240d7ac10cb932bb64a01d877",
+      "id": "f93dc78f1575bcac56e90d328e8fc1f2",
       "tag": "NEWS",
-      "slug": "ea-y-marvel-publican-el-primer-trailer-del-juego-iron-man-previsto-para-2027",
-      "url": "https://www.godzgames.com/noticias/ea-y-marvel-publican-el-primer-trailer-del-juego-iron-man-previsto-para-2027/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796370002665_704.jpg",
-      "link": "https://variety.com/2026/gaming/news/iron-man-game-trailer-release-date-1236963431/",
+      "slug": "cofundador-de-ea-bing-gordon-habla-de-su-carrera-y-del-efecto-calmante-de-los-videojuegos-en-odd-lots",
+      "url": "https://www.godzgames.com/noticias/cofundador-de-ea-bing-gordon-habla-de-su-carrera-y-del-efecto-calmante-de-los-videojuegos-en-odd-lots/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796416478660_292.jpg",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/electronic-arts-co-founder-on-the-zen-of-video-games-video",
       "en": {
-        "title": "EA and Marvel Release First Trailer for Iron Man Game, Set for 2027 Launch",
-        "description": "Electronic Arts and Marvel have released the initial trailer for the upcoming \"Iron Man\" video game, confirming a release window in 2027 for PlaySt...",
-        "fullContent": "Electronic Arts and Marvel have released the initial trailer for the upcoming \"Iron Man\" video game, confirming a release window in 2027 for PlayStation 5, Xbox Series X|S and PC. The announcement comes from EA's Motive Studio, which describes the title as a new AAA experience featuring Tony Stark in an original storyline.\n\nThe trailer showcases a narrative that places Stark in Chicago, allowing players to pilot the armored hero, employ a range of high‑tech weaponry and build customized suits. According to the game's description, the story draws on more than six decades of Iron Man comics, focusing on an early phase of Stark's transformation from inventor to superhero.\n\nDevelopment of the title has been ongoing for several years and continued after EA completed a $55 billion go‑private transaction in August 2026. Following that transaction, EA announced layoffs and a restructuring of its portfolio, with \"Marvel's Iron Man\" identified as a key upcoming release."
+        "title": "EA Co‑Founder Bing Gordon Discusses Career and Gaming's Calming Effects on Odd Lots",
+        "description": "The latest episode of the Odd Lots podcast features Bing Gordon, co‑founder of Electronic Arts, as a guest. Gordon sits with hosts Joe Weisenthal a...",
+        "fullContent": "The latest episode of the Odd Lots podcast features Bing Gordon, co‑founder of Electronic Arts, as a guest. Gordon sits with hosts Joe Weisenthal and Tracy Alloway to review his decades‑long involvement in video‑game development.\n\nDuring the conversation, Gordon addresses the evolution of the industry and shares his observations on how gaming can provide a calming experience for players. The discussion highlights both his professional background and his perspective on the therapeutic potential of video games."
       },
       "es": {
-        "title": "EA y Marvel publican el primer tráiler del juego Iron Man, previsto para 2027",
-        "description": "Electronic Arts y Marvel han publicado el primer tráiler del próximo videojuego \"Iron Man\", confirmando una fecha de lanzamiento para 2027 en PlayS...",
-        "fullContent": "Electronic Arts y Marvel han publicado el primer tráiler del próximo videojuego \"Iron Man\", confirmando una fecha de lanzamiento para 2027 en PlayStation 5, Xbox Series X|S y PC. El anuncio proviene de Motive Studio de EA, que describe el proyecto como una experiencia AAA con Tony Stark en una historia original.\n\nEl tráiler muestra una narrativa ambientada en Chicago, donde los jugadores podrán pilotar al héroe blindado, utilizar un abanico de armas de alta tecnología y crear trajes personalizados. Según la descripción del juego, la trama se apoya en más de sesenta años de cómics de Iron Man, centrando la acción en una etapa temprana de la transformación de Stark de inventor a superhéroe.\n\nEl desarrollo del título lleva varios años y se mantuvo activo tras la finalización de la operación de privatización de EA, valorada en 55 mil millones de dólares, en agosto de 2026. Después de esa transacción, la compañía anunció despidos y una reestructuración de sus franquicias, señalando a \"Marvel's Iron Man\" como uno de los lanzamientos prioritarios."
+        "title": "Co‑fundador de EA, Bing Gordon, habla de su carrera y del efecto calmante de los videojuegos en Odd Lots",
+        "description": "En el último episodio del pódcast Odd Lots, Bing Gordon, co‑fundador de Electronic Arts, participa como invitado. Gordon conversa con los conductor...",
+        "fullContent": "En el último episodio del pódcast Odd Lots, Bing Gordon, co‑fundador de Electronic Arts, participa como invitado. Gordon conversa con los conductores Joe Weisenthal y Tracy Alloway sobre su trayectoria de varias décadas en el desarrollo de videojuegos.\n\nEn la entrevista, Gordon comenta la evolución del sector y expone su visión sobre cómo los videojuegos pueden ofrecer una experiencia calmante para los usuarios. La conversación abarca tanto su experiencia profesional como su percepción del potencial terapéutico de los videojuegos."
       }
     },
     {
-      "id": "4632a7a2c1987be63e1fbf7938290c3b",
+      "id": "22177e65190c492efd07ae3e826acd5f",
       "tag": "NEWS",
-      "slug": "nueve-videojuegos-de-2026-destacados-por-wired",
-      "url": "https://www.godzgames.com/noticias/nueve-videojuegos-de-2026-destacados-por-wired/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796370018196_504.jpg",
-      "link": "https://www.wired.com/story/top-video-games-you-might-have-missed/",
+      "slug": "carly-rae-jepsen-transmite-su-partida-de-grand-theft-auto-vi-con-la-cancion-run-away-with-me",
+      "url": "https://www.godzgames.com/noticias/carly-rae-jepsen-transmite-su-partida-de-grand-theft-auto-vi-con-la-cancion-run-away-with-me/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796416480606_678.jpg",
+      "link": "https://gameinformer.com/2026/12/04/grand-theft-auto-vi-watch-carly-rae-jepsen-play-through-the-amazing-run-away-with-me",
       "en": {
-        "title": "Nine 2026 Video Games Highlighted by WIRED",
-        "description": "In 2026, Grand Theft Auto VI was released after a development period of 13 years and across three console generations. Other releases during the ye...",
-        "fullContent": "In 2026, Grand Theft Auto VI was released after a development period of 13 years and across three console generations. Other releases during the year included a 4K remake of The Legend of Zelda: Ocarina of Time, the role‑playing game The Blood of Dawnwalker, and the action‑adventure title Crimson Desert. WIRED compiled a list of nine games from that year that it identified as having received limited attention.\n\nOne of the games on the list, Cairn, is a mountaineering title in which the player controls Aava, a climber attempting to summit Mount Kami, a peak of approximately 9,000 meters. The gameplay requires independent control of each of Aava’s limbs, management of exhaustion and weather conditions, and planning of the climbing route. The game also incorporates narrative elements that gradually reveal Aava’s background and the stories of other climbers, as well as survival mechanics such as crafting equipment and foraging for resources, with items left by previous climbers available in the environment. Cairn was developed by The Game Bakers."
+        "title": "Carly Rae Jepsen streams herself playing Grand Theft Auto VI scene featuring \"Run Away With Me\"",
+        "description": "The opening chapter of Grand Theft Auto VI includes the 2015 single \"Run Away With Me\" by Carly Rae Jepsen as part of its soundtrack. Jepsen recent...",
+        "fullContent": "The opening chapter of Grand Theft Auto VI includes the 2015 single \"Run Away With Me\" by Carly Rae Jepsen as part of its soundtrack. Jepsen recently discussed the creation of the song and noted that she recognized its potential years before its inclusion in the game, but she had not yet viewed the specific scene.\n\nAccording to the video she posted, Jepsen obtained a PlayStation 5, later switched to a DualSense controller, and recorded herself playing the segment in which the track accompanies a drive through Vice City and a nighttime sequence. In the recording she attempts to navigate jet skis and a sports car, mentioning that she does not consider herself an experienced gamer.\n\nThe video has been linked to further coverage of Grand Theft Auto VI, including a Game Informer review and additional articles about the game's features."
       },
       "es": {
-        "title": "Nueve videojuegos de 2026 destacados por WIRED",
-        "description": "En 2026 se lanzó Grand Theft Auto VI después de un período de desarrollo de 13 años y a través de tres generaciones de consolas. Otros lanzamientos...",
-        "fullContent": "En 2026 se lanzó Grand Theft Auto VI después de un período de desarrollo de 13 años y a través de tres generaciones de consolas. Otros lanzamientos durante el año incluyeron una versión remasterizada en 4K de The Legend of Zelda: Ocarina of Time, el juego de rol The Blood of Dawnwalker y el título de acción y aventura Crimson Desert. WIRED elaboró una lista de nueve juegos de ese año que consideró con menor visibilidad.\n\nUno de los juegos de la lista, Cairn, es un título de montañismo en el que el jugador controla a Aava, una escaladora que intenta alcanzar la cumbre del Monte Kami, una elevación de aproximadamente 9 000 metros. La jugabilidad exige el control independiente de cada extremidad de Aava, la gestión del nivel de agotamiento y las condiciones climáticas, y la planificación de la ruta de ascenso. El juego también incluye elementos narrativos que revelan progresivamente el pasado de Aava y las historias de otros escaladores, así como mecánicas de supervivencia como la fabricación de equipamiento y la recolección de recursos, con objetos dejados por escaladores anteriores disponibles en el entorno. Cairn fue desarrollado por The Game Bakers."
+        "title": "Carly Rae Jepsen transmite su partida de Grand Theft Auto VI con la canción \"Run Away With Me\"",
+        "description": "El primer capítulo de Grand Theft Auto VI incluye el sencillo de 2015 \"Run Away With Me\" de Carly Rae Jepsen como parte de su banda sonora. Jepsen ...",
+        "fullContent": "El primer capítulo de Grand Theft Auto VI incluye el sencillo de 2015 \"Run Away With Me\" de Carly Rae Jepsen como parte de su banda sonora. Jepsen comentó recientemente sobre la creación de la canción y señaló que había percibido su potencial años antes de que fuera incluida en el juego, aunque no había visto la escena correspondiente.\n\nEn el video que publicó, Jepsen consiguió una PlayStation 5, posteriormente utilizó un controlador DualSense y grabó su partida durante la sección en la que la canción acompaña un recorrido por Vice City y una secuencia nocturna. En la grabación intenta manejar motos de agua y un coche deportivo, indicando que no se considera una jugadora experimentada.\n\nEl video se ha relacionado con otras coberturas de Grand Theft Auto VI, entre ellas una reseña de Game Informer y artículos adicionales sobre las características del juego."
+      }
+    },
+    {
+      "id": "90d97c8550dbb080e4f023a9612759fa",
+      "tag": "NEWS",
+      "slug": "orquesta-twin-cities-gamer-symphony-dedicada-a-bandas-sonoras-de-videojuegos",
+      "url": "https://www.godzgames.com/noticias/orquesta-twin-cities-gamer-symphony-dedicada-a-bandas-sonoras-de-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796416483326_963.jpg",
+      "link": "https://www.mprnews.org/story/2026/12/04/twin-cities-gamer-symphony-orchestra-highlights-women-in-beloved-video-games",
+      "en": {
+        "title": "Twin Cities Gamer Symphony Orchestra dedicated to video game soundtracks",
+        "description": "The Twin Cities Gamer Symphony Orchestra, based in Minneapolis, is the first orchestra that performs exclusively music from video games. The ensemb...",
+        "fullContent": "The Twin Cities Gamer Symphony Orchestra, based in Minneapolis, is the first orchestra that performs exclusively music from video games. The ensemble was formed after a group of musicians and friends attended VGM Con, an annual three‑day convention in Minneapolis that celebrates video game music.\n\nBecca Michaelson, president and co‑founder of the orchestra, said that video game soundtracks have become increasingly intricate and are receiving broader recognition, including a Grammy category for game music and touring symphonies featuring scores from titles such as Undertale and The Legend of Zelda.\n\nThe report was published by MPR News, which describes its role in providing public journalism and supporting shared understanding."
+      },
+      "es": {
+        "title": "Orquesta Twin Cities Gamer Symphony dedicada a bandas sonoras de videojuegos",
+        "description": "La Twin Cities Gamer Symphony Orchestra, con sede en Minneapolis, es la primera orquesta que interpreta exclusivamente música de videojuegos. El co...",
+        "fullContent": "La Twin Cities Gamer Symphony Orchestra, con sede en Minneapolis, es la primera orquesta que interpreta exclusivamente música de videojuegos. El conjunto se formó después de que un grupo de músicos y amigos asistiera a VGM Con, una convención anual de tres días en Minneapolis que celebra la música de los videojuegos.\n\nBecca Michaelson, presidenta y cofundadora de la orquesta, señaló que las bandas sonoras de videojuegos se han vuelto cada vez más complejas y están recibiendo mayor reconocimiento, incluido un categoría Grammy para música de juegos y giras de orquestas que presentan partituras de títulos como Undertale y The Legend of Zelda.\n\nLa noticia fue publicada por MPR News, que describe su misión de ofrecer periodismo público y fomentar la comprensión compartida."
       }
     },
     {
       "id": "1f16a0c68764cbc8f27397cbf544cd00",
       "tag": "NEWS",
-      "slug": "gamestop-subasta-14-000-objetos-de-coleccion-de-videojuegos-por-100-millones-de-dolares-en-ebay",
-      "url": "https://www.godzgames.com/noticias/gamestop-subasta-14-000-objetos-de-coleccion-de-videojuegos-por-100-millones-de-dolares-en-ebay/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796370021164_531.jpg",
+      "slug": "gamestop-subasta-14-000-objetos-de-videojuegos-por-100-millones-de-dolares-en-ebay",
+      "url": "https://www.godzgames.com/noticias/gamestop-subasta-14-000-objetos-de-videojuegos-por-100-millones-de-dolares-en-ebay/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796416485478_44.jpg",
       "link": "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
       "en": {
-        "title": "GameStop puts 14,000 gaming collectibles up for $100 million eBay auction",
-        "description": "GameStop announced on Wednesday that it will auction the \"Game Informer Vault\" on eBay for a price of $100 million. The vault comprises roughly 14,...",
-        "fullContent": "GameStop announced on Wednesday that it will auction the \"Game Informer Vault\" on eBay for a price of $100 million. The vault comprises roughly 14,000 items, including video games, consoles and other collectibles that have been gathered over the past three decades.\n\nThe collection is associated with Game Informer, an American video‑game publication that has received copies of games and related materials as part of its editorial coverage. A GameStop spokesperson said the vault contains rare and vintage video games, original boxed titles, consoles, life‑size character statues and industry memorabilia.\n\nAccording to the company, editors have used the vault to revisit older releases, conduct research on gaming history, compare hardware generations and locate titles that have become difficult to find."
+        "title": "GameStop lists 14,000 gaming items for $100 million auction on eBay",
+        "description": "GameStop announced on Wednesday that it is putting a collection known as the \"Game Informer Vault\" up for auction on eBay with a starting price of ...",
+        "fullContent": "GameStop announced on Wednesday that it is putting a collection known as the \"Game Informer Vault\" up for auction on eBay with a starting price of $100 million. The vault comprises roughly 14,000 video games, consoles and related collectibles that have been gathered over the past three decades.\n\nAccording to the retailer, the items were originally supplied to Game Informer, a long‑standing U.S. video‑game magazine, as part of its editorial coverage. Over time the magazine’s inventory expanded from a few shelves to an entire room, and editors have used the collection to revisit past releases, research gaming history, compare hardware generations and locate titles that are no longer widely available."
       },
       "es": {
-        "title": "GameStop subasta 14 000 objetos de colección de videojuegos por 100 millones de dólares en eBay",
-        "description": "GameStop anunció el miércoles que subastará el \"Game Informer Vault\" en eBay con un precio de 100 millones de dólares. El vault reúne aproximadamen...",
-        "fullContent": "GameStop anunció el miércoles que subastará el \"Game Informer Vault\" en eBay con un precio de 100 millones de dólares. El vault reúne aproximadamente 14 000 artículos, entre los que se incluyen videojuegos, consolas y otros objetos de colección acumulados durante los últimos tres décadas.\n\nLa colección está vinculada a Game Informer, una publicación estadounidense de videojuegos que ha recibido copias de juegos y material relacionado como parte de su cobertura editorial. Un portavoz de GameStop indicó que el vault contiene videojuegos raros y vintage, títulos originales en caja, consolas, estatuas a tamaño real de personajes y memorabilia de la industria.\n\nSegún la empresa, los editores han utilizado el vault para revisar lanzamientos antiguos, investigar la historia de los videojuegos, comparar generaciones de hardware y localizar títulos que se han vuelto difíciles de encontrar."
-      }
-    },
-    {
-      "id": "4db405ac146501520dba3e190b0ac22e",
-      "tag": "NEWS",
-      "slug": "el-vault-de-game-informer-explicado-por-un-colaborador-de-larga-trayectoria",
-      "url": "https://www.godzgames.com/noticias/el-vault-de-game-informer-explicado-por-un-colaborador-de-larga-trayectoria/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796370023496_536.jpg",
-      "link": "https://gameinformer.com/letter-from-the-editor/2026/12/03/remembering-the-game-informer-game-vault",
-      "en": {
-        "title": "Game Informer Vault Described by Long‑time Staff Member",
-        "description": "The author began working at Game Informer in 2004, noting that the position involved daily coverage of video games. The magazine maintains a collec...",
-        "fullContent": "The author began working at Game Informer in 2004, noting that the position involved daily coverage of video games. The magazine maintains a collection known as the Game Informer Vault, where copies of games, consoles and related materials supplied by developers are stored. The items are kept in a locked area that requires a coded key, are shrink‑wrapped, alphabetized, and are accessed for research, editorial projects and preservation purposes. A video produced in 2016 outlines the function of the Vault.\n\nAccording to the author, senior editors before his tenure highlighted the historical context of the Vault, and he continued to convey that information to new editors and interns. The collection is presented as a non‑commercial resource intended solely for editorial use and the preservation of gaming history."
-      },
-      "es": {
-        "title": "El Vault de Game Informer explicado por un colaborador de larga trayectoria",
-        "description": "El autor ingresó a Game Informer en 2004 y menciona que su labor consistía en cubrir videojuegos a diario. La publicación cuenta con una reserva de...",
-        "fullContent": "El autor ingresó a Game Informer en 2004 y menciona que su labor consistía en cubrir videojuegos a diario. La publicación cuenta con una reserva denominada Game Informer Vault, donde se conservan copias de juegos, consolas y otros objetos enviados por los desarrolladores. Los artículos se guardan en un espacio cerrado con acceso mediante código, se envuelven en film transparente, se ordenan alfabéticamente y se utilizan para investigación, trabajos editoriales y preservación. Un video realizado en 2016 describe la función del Vault.\n\nEl autor indica que los editores senior anteriores subrayaron el contexto histórico del Vault, y él continuó transmitiendo esa información a nuevos editores y pasantes. La reserva se define como un recurso no comercial, destinado exclusivamente al uso editorial y a la conservación del patrimonio de los videojuegos."
+        "title": "GameStop subasta 14 000 objetos de videojuegos por 100 millones de dólares en eBay",
+        "description": "GameStop informó el miércoles que pondrá a la venta en eBay una colección denominada \"Game Informer Vault\" con un precio inicial de 100 millones de...",
+        "fullContent": "GameStop informó el miércoles que pondrá a la venta en eBay una colección denominada \"Game Informer Vault\" con un precio inicial de 100 millones de dólares. El vault incluye aproximadamente 14 000 videojuegos, consolas y objetos coleccionables acumulados durante los últimos treinta años.\n\nSegún la empresa, los artículos fueron entregados originalmente a Game Informer, una revista estadounidense de videojuegos, como parte de su cobertura editorial. Con el tiempo, el inventario pasó de unas pocas estanterías a una sala completa, y los editores han utilizado la colección para revisar lanzamientos anteriores, investigar la historia del gaming, comparar generaciones de hardware y localizar títulos que han desaparecido del mercado."
       }
     }
   ]

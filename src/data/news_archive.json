@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-04T07:40:23.613Z",
+  "lastUpdated": "2026-12-04T20:34:45.523Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "d342494ecb3169a0b56cc178cf5be9b3",
+      "tag": "NEWS",
+      "slug": "ea-publica-trailer-de-marvels-iron-man-con-ambientacion-en-chicago",
+      "url": "https://www.godzgames.com/noticias/ea-publica-trailer-de-marvels-iron-man-con-ambientacion-en-chicago/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796369999877_38.jpg",
+      "link": "https://abc7chicago.com/post/iron-man-game-electronic-arts-unveils-trailer-marvels-video-set-chicago-marvel-games/20114959/",
+      "en": {
+        "title": "EA releases trailer for 'Marvel's Iron Man' game set in Chicago",
+        "description": "Electronic Arts has released a trailer for a new video game titled \"Marvel's Iron Man\" that takes place in Chicago. The preview shows the character...",
+        "fullContent": "Electronic Arts has released a trailer for a new video game titled \"Marvel's Iron Man\" that takes place in Chicago. The preview shows the character flying along State Street in the downtown Loop.\nThe game will allow players to control Tony Stark, customize his armor and engage in combat against enemies. Development is being handled by Motive Studio in collaboration with Marvel Games, while EA will publish the title.\n\"Marvel's Iron Man\" is scheduled for release in 2027 on PlayStation, Xbox and PC platforms."
+      },
+      "es": {
+        "title": "EA publica tráiler de 'Marvel's Iron Man' con ambientación en Chicago",
+        "description": "Electronic Arts ha publicado un tráiler de un nuevo videojuego llamado \"Marvel's Iron Man\" que se sitúa en Chicago. En la vista previa, el personaj...",
+        "fullContent": "Electronic Arts ha publicado un tráiler de un nuevo videojuego llamado \"Marvel's Iron Man\" que se sitúa en Chicago. En la vista previa, el personaje sobrevuela State Street, en el centro del Loop.\nEl juego permitirá a los jugadores controlar a Tony Stark, personalizar su armadura y enfrentarse a enemigos. El desarrollo está a cargo de Motive Studio en colaboración con Marvel Games, y EA será el editor.\n\"Marvel's Iron Man\" tiene previsto su lanzamiento en 2027 para PlayStation, Xbox y PC."
+      }
+    },
+    {
+      "id": "017d76b240d7ac10cb932bb64a01d877",
+      "tag": "NEWS",
+      "slug": "ea-y-marvel-publican-el-primer-trailer-del-juego-iron-man-previsto-para-2027",
+      "url": "https://www.godzgames.com/noticias/ea-y-marvel-publican-el-primer-trailer-del-juego-iron-man-previsto-para-2027/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796370002665_704.jpg",
+      "link": "https://variety.com/2026/gaming/news/iron-man-game-trailer-release-date-1236963431/",
+      "en": {
+        "title": "EA and Marvel Release First Trailer for Iron Man Game, Set for 2027 Launch",
+        "description": "Electronic Arts and Marvel have released the initial trailer for the upcoming \"Iron Man\" video game, confirming a release window in 2027 for PlaySt...",
+        "fullContent": "Electronic Arts and Marvel have released the initial trailer for the upcoming \"Iron Man\" video game, confirming a release window in 2027 for PlayStation 5, Xbox Series X|S and PC. The announcement comes from EA's Motive Studio, which describes the title as a new AAA experience featuring Tony Stark in an original storyline.\n\nThe trailer showcases a narrative that places Stark in Chicago, allowing players to pilot the armored hero, employ a range of high‑tech weaponry and build customized suits. According to the game's description, the story draws on more than six decades of Iron Man comics, focusing on an early phase of Stark's transformation from inventor to superhero.\n\nDevelopment of the title has been ongoing for several years and continued after EA completed a $55 billion go‑private transaction in August 2026. Following that transaction, EA announced layoffs and a restructuring of its portfolio, with \"Marvel's Iron Man\" identified as a key upcoming release."
+      },
+      "es": {
+        "title": "EA y Marvel publican el primer tráiler del juego Iron Man, previsto para 2027",
+        "description": "Electronic Arts y Marvel han publicado el primer tráiler del próximo videojuego \"Iron Man\", confirmando una fecha de lanzamiento para 2027 en PlayS...",
+        "fullContent": "Electronic Arts y Marvel han publicado el primer tráiler del próximo videojuego \"Iron Man\", confirmando una fecha de lanzamiento para 2027 en PlayStation 5, Xbox Series X|S y PC. El anuncio proviene de Motive Studio de EA, que describe el proyecto como una experiencia AAA con Tony Stark en una historia original.\n\nEl tráiler muestra una narrativa ambientada en Chicago, donde los jugadores podrán pilotar al héroe blindado, utilizar un abanico de armas de alta tecnología y crear trajes personalizados. Según la descripción del juego, la trama se apoya en más de sesenta años de cómics de Iron Man, centrando la acción en una etapa temprana de la transformación de Stark de inventor a superhéroe.\n\nEl desarrollo del título lleva varios años y se mantuvo activo tras la finalización de la operación de privatización de EA, valorada en 55 mil millones de dólares, en agosto de 2026. Después de esa transacción, la compañía anunció despidos y una reestructuración de sus franquicias, señalando a \"Marvel's Iron Man\" como uno de los lanzamientos prioritarios."
+      }
+    },
+    {
+      "id": "4632a7a2c1987be63e1fbf7938290c3b",
+      "tag": "NEWS",
+      "slug": "nueve-videojuegos-de-2026-destacados-por-wired",
+      "url": "https://www.godzgames.com/noticias/nueve-videojuegos-de-2026-destacados-por-wired/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796370018196_504.jpg",
+      "link": "https://www.wired.com/story/top-video-games-you-might-have-missed/",
+      "en": {
+        "title": "Nine 2026 Video Games Highlighted by WIRED",
+        "description": "In 2026, Grand Theft Auto VI was released after a development period of 13 years and across three console generations. Other releases during the ye...",
+        "fullContent": "In 2026, Grand Theft Auto VI was released after a development period of 13 years and across three console generations. Other releases during the year included a 4K remake of The Legend of Zelda: Ocarina of Time, the role‑playing game The Blood of Dawnwalker, and the action‑adventure title Crimson Desert. WIRED compiled a list of nine games from that year that it identified as having received limited attention.\n\nOne of the games on the list, Cairn, is a mountaineering title in which the player controls Aava, a climber attempting to summit Mount Kami, a peak of approximately 9,000 meters. The gameplay requires independent control of each of Aava’s limbs, management of exhaustion and weather conditions, and planning of the climbing route. The game also incorporates narrative elements that gradually reveal Aava’s background and the stories of other climbers, as well as survival mechanics such as crafting equipment and foraging for resources, with items left by previous climbers available in the environment. Cairn was developed by The Game Bakers."
+      },
+      "es": {
+        "title": "Nueve videojuegos de 2026 destacados por WIRED",
+        "description": "En 2026 se lanzó Grand Theft Auto VI después de un período de desarrollo de 13 años y a través de tres generaciones de consolas. Otros lanzamientos...",
+        "fullContent": "En 2026 se lanzó Grand Theft Auto VI después de un período de desarrollo de 13 años y a través de tres generaciones de consolas. Otros lanzamientos durante el año incluyeron una versión remasterizada en 4K de The Legend of Zelda: Ocarina of Time, el juego de rol The Blood of Dawnwalker y el título de acción y aventura Crimson Desert. WIRED elaboró una lista de nueve juegos de ese año que consideró con menor visibilidad.\n\nUno de los juegos de la lista, Cairn, es un título de montañismo en el que el jugador controla a Aava, una escaladora que intenta alcanzar la cumbre del Monte Kami, una elevación de aproximadamente 9 000 metros. La jugabilidad exige el control independiente de cada extremidad de Aava, la gestión del nivel de agotamiento y las condiciones climáticas, y la planificación de la ruta de ascenso. El juego también incluye elementos narrativos que revelan progresivamente el pasado de Aava y las historias de otros escaladores, así como mecánicas de supervivencia como la fabricación de equipamiento y la recolección de recursos, con objetos dejados por escaladores anteriores disponibles en el entorno. Cairn fue desarrollado por The Game Bakers."
+      }
+    },
+    {
+      "id": "4db405ac146501520dba3e190b0ac22e",
+      "tag": "NEWS",
+      "slug": "el-vault-de-game-informer-explicado-por-un-colaborador-de-larga-trayectoria",
+      "url": "https://www.godzgames.com/noticias/el-vault-de-game-informer-explicado-por-un-colaborador-de-larga-trayectoria/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796370023496_536.jpg",
+      "link": "https://gameinformer.com/letter-from-the-editor/2026/12/03/remembering-the-game-informer-game-vault",
+      "en": {
+        "title": "Game Informer Vault Described by Long‑time Staff Member",
+        "description": "The author began working at Game Informer in 2004, noting that the position involved daily coverage of video games. The magazine maintains a collec...",
+        "fullContent": "The author began working at Game Informer in 2004, noting that the position involved daily coverage of video games. The magazine maintains a collection known as the Game Informer Vault, where copies of games, consoles and related materials supplied by developers are stored. The items are kept in a locked area that requires a coded key, are shrink‑wrapped, alphabetized, and are accessed for research, editorial projects and preservation purposes. A video produced in 2016 outlines the function of the Vault.\n\nAccording to the author, senior editors before his tenure highlighted the historical context of the Vault, and he continued to convey that information to new editors and interns. The collection is presented as a non‑commercial resource intended solely for editorial use and the preservation of gaming history."
+      },
+      "es": {
+        "title": "El Vault de Game Informer explicado por un colaborador de larga trayectoria",
+        "description": "El autor ingresó a Game Informer en 2004 y menciona que su labor consistía en cubrir videojuegos a diario. La publicación cuenta con una reserva de...",
+        "fullContent": "El autor ingresó a Game Informer en 2004 y menciona que su labor consistía en cubrir videojuegos a diario. La publicación cuenta con una reserva denominada Game Informer Vault, donde se conservan copias de juegos, consolas y otros objetos enviados por los desarrolladores. Los artículos se guardan en un espacio cerrado con acceso mediante código, se envuelven en film transparente, se ordenan alfabéticamente y se utilizan para investigación, trabajos editoriales y preservación. Un video realizado en 2016 describe la función del Vault.\n\nEl autor indica que los editores senior anteriores subrayaron el contexto histórico del Vault, y él continuó transmitiendo esa información a nuevos editores y pasantes. La reserva se define como un recurso no comercial, destinado exclusivamente al uso editorial y a la conservación del patrimonio de los videojuegos."
+      }
+    },
     {
       "id": "cd69db5e007f6eb180c8e52a87aec531",
       "tag": "NEWS",
