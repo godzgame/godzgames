@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-03T06:45:52.817Z",
+  "lastUpdated": "2026-12-04T07:40:23.613Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "cd69db5e007f6eb180c8e52a87aec531",
+      "tag": "NEWS",
+      "slug": "actualizaciones-de-la-industria-playstation-detendra-copias-fisicas-xbox-asume-proyecto-de-kojima-y-se-registran-despidos-y-adquisiciones-en-2026",
+      "url": "https://www.godzgames.com/noticias/actualizaciones-de-la-industria-playstation-detendra-copias-fisicas-xbox-asume-proyecto-de-kojima-y-se-registran-despidos-y-adquisiciones-en-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796280342248_358.jpg",
+      "link": "https://time.com/article/2026/12/01/the-10-best-video-games-of-2026/",
+      "en": {
+        "title": "Industry Updates: PlayStation Ends Physical Releases, Xbox Takes Over Kojima Project, Major Layoffs and Acquisitions in 2026",
+        "description": "As the year 2026 concludes, several developments have shaped the video‑game landscape. PlayStation announced that it will cease production of physi...",
+        "fullContent": "As the year 2026 concludes, several developments have shaped the video‑game landscape. PlayStation announced that it will cease production of physical game copies starting in January 2028, prompting immediate feedback from gamers concerning ownership, censorship and the security of digital libraries. In the same period, the company confirmed it will no longer fund Hideo Kojima’s espionage‑action title, Physint, citing budget overruns and lower than expected revenue from previous releases.\n\nXbox subsequently stated that it will fund and publish Physint, as well as the forthcoming horror game O.D., a collaboration between Kojima and Jordan Peele. The publisher also disclosed plans to reduce its workforce by 1,600 employees this year, with an additional 1,600 cuts projected for the following year as part of a restructuring program. Meta announced the shutdown of three studios—Armature, Sanzaru Games and Twisted Pixel—while Electronic Arts confirmed the closure of BioWare, the studio behind franchises such as Star Wars: Knights of the Old Republic, Dragon Age and Mass Effect; the latest Mass Effect entry remains in production limbo.\n\nIn a separate corporate move, Paramount acquired Warner Bros., a transaction that has led to the formation of a new entity referred to as Sky."
+      },
+      "es": {
+        "title": "Actualizaciones de la industria: PlayStation detendrá copias físicas, Xbox asume proyecto de Kojima y se registran despidos y adquisiciones en 2026",
+        "description": "Al finalizar el año 2026, varios acontecimientos han influido en el sector de los videojuegos. PlayStation comunicó que dejará de producir copias f...",
+        "fullContent": "Al finalizar el año 2026, varios acontecimientos han influido en el sector de los videojuegos. PlayStation comunicó que dejará de producir copias físicas de juegos a partir de enero de 2028, lo que generó respuestas inmediatas de la comunidad de jugadores sobre la propiedad, la censura y la seguridad de las bibliotecas digitales. En el mismo periodo, la compañía confirmó que ya no financiará el título de espionaje‑acción de Hideo Kojima, Physint, indicando sobrecostos y menores ingresos de lanzamientos anteriores.\n\nXbox anunció que asumirá la financiación y publicación de Physint, así como del próximo juego de terror O.D., una colaboración entre Kojima y Jordan Peele. Además, la empresa reveló la reducción de su personal en 1.600 empleados este año, con otros 1.600 previstos para el próximo año dentro de un programa de reestructuración. Meta informó del cierre de tres estudios —Armature, Sanzaru Games y Twisted Pixel—, mientras que Electronic Arts confirmó la clausura de BioWare, estudio responsable de franquicias como Star Wars: Knights of the Old Republic, Dragon Age y Mass Effect; el último título de Mass Effect permanece en estado de producción incierta.\n\nEn otro movimiento corporativo, Paramount adquirió Warner Bros., lo que ha dado lugar a la creación de una nueva entidad denominada Sky."
+      }
+    },
+    {
+      "id": "53a6de28fb8258eefa5b13796e6bc94e",
+      "tag": "NEWS",
+      "slug": "absurd-ventures-de-dan-houser-anuncia-su-segundo-juego-triplea-de-mundo-abierto-con-smilegate",
+      "url": "https://www.godzgames.com/noticias/absurd-ventures-de-dan-houser-anuncia-su-segundo-juego-triplea-de-mundo-abierto-con-smilegate/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796280347944_698.jpg",
+      "link": "https://gameinformer.com/2026/12/02/rockstar-games-co-founder-dan-houser-is-working-on-triple-a-open-world-satirical-action",
+      "en": {
+        "title": "Dan Houser's Absurd Ventures Announces Second Triple-A Open-World Action-Adventure Game with Smilegate",
+        "description": "Rockstar Games co‑founder Dan Houser, who previously wrote and directed several Grand Theft Auto and Red Dead Redemption titles, founded the studio...",
+        "fullContent": "Rockstar Games co‑founder Dan Houser, who previously wrote and directed several Grand Theft Auto and Red Dead Redemption titles, founded the studio Absurd Ventures in 2023. The studio is working with publisher Smilegate on a triple‑A open‑world action‑adventure game set in the studio's \"Absurdaverse,\" a universe distinct from the previously announced \"Better Paradise\" sci‑fi setting.\n\nAccording to a press release, the Absurdaverse is described as an interconnected universe that includes both animation and video games. Houser will act as creative director and lead writer on the project, collaborating with longtime writing partners Michael Unsworth and Lazlow. Development is taking place primarily at Absurd Ventures' Marin studio, led by Bret Robbins, and includes staff with experience from Sledgehammer, Telltale, Naughty Dog, Rocksteady, Creative Assembly and other studios. Houser noted that the game will feature \"unusual and unhinged weirdos\" and \"very different kinds of heroes.\"\n\nSmilegate, a South Korean game developer and publisher known for titles such as Crossfire and Lost Ark, stated that the new title is scheduled to launch after the Better Paradise universe game."
+      },
+      "es": {
+        "title": "Absurd Ventures de Dan Houser anuncia su segundo juego triple‑A de mundo abierto con Smilegate",
+        "description": "Dan Houser, cofundador de Rockstar Games y responsable de la escritura y dirección de varios títulos de Grand Theft Auto y Red Dead Redemption, fun...",
+        "fullContent": "Dan Houser, cofundador de Rockstar Games y responsable de la escritura y dirección de varios títulos de Grand Theft Auto y Red Dead Redemption, fundó en 2023 el estudio Absurd Ventures. El estudio está colaborando con el editor Smilegate en un juego triple‑A de acción‑aventura de mundo abierto que se desarrollará dentro del \"Absurdaverse\", un universo separado del previamente anunciado entorno de ciencia ficción \"Better Paradise\".\n\nEn un comunicado de prensa se indica que el Absurdaverse es un universo interconectado que abarca tanto animación como videojuegos. Houser ejercerá como director creativo y escritor principal del proyecto, trabajando junto a sus colaboradores habituales Michael Unsworth y Lazlow. El desarrollo se lleva a cabo principalmente en el estudio Absurd Marin, dirigido por Bret Robbins, y cuenta con un equipo que ha trabajado en Sledgehammer, Telltale, Naughty Dog, Rocksteady, Creative Assembly y otros estudios. Houser comentó que los jugadores encontrarán \"extraños y desquiciados personajes\" y \"tipos de héroes muy diferentes.\"\n\nSmilegate, empresa surcoreana de desarrollo y publicación de videojuegos conocida por títulos como Crossfire y Lost Ark, informó que este nuevo juego se lanzará después del título ambientado en el universo Better Paradise."
+      }
+    },
+    {
+      "id": "a464540094ab6799acf355981225e7aa",
+      "tag": "NEWS",
+      "slug": "gta-6-alcanza-metascore-de-99-mientras-el-promedio-de-usuarios-es-60",
+      "url": "https://www.godzgames.com/noticias/gta-6-alcanza-metascore-de-99-mientras-el-promedio-de-usuarios-es-60/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796280350704_434.jpg",
+      "link": "https://www.pcmag.com/opinions/gta-6-got-a-99-from-critics-i-paid-100-to-find-out-theyre-wrong",
+      "en": {
+        "title": "GTA 6 Holds Metascore of 99 While User Average Stands at 6.0",
+        "description": "Grand Theft Auto VI currently carries a Metascore of 99, compiled from 157 critic reviews, making it the highest‑scoring video game on Metacritic. ...",
+        "fullContent": "Grand Theft Auto VI currently carries a Metascore of 99, compiled from 157 critic reviews, making it the highest‑scoring video game on Metacritic. The original The Legend of Zelda: Ocarina of Time also has a Metascore of 99, based on 22 reviews and was released before Metacritic was launched.\n\nUser‑generated scores for GTA VI exceed 117,000 entries and average 6.0 out of 10. The author of the source text reports having preordered the $100 edition of the game and notes that they do not consider themselves a primary fan of the GTA series, although they have previously enjoyed other Rockstar titles such as L.A. Noire and Max Payne 3, as well as Cyberpunk 2077.\n\nThe author references user feedback that mentions gameplay mechanics, pacing, and monetization, and observes that these points differ from the critics’ assessments. Additional observations include the game's graphical fidelity, the size of the open world, the presence of virtual consoles with playable games inside the environment, and the soundtrack."
+      },
+      "es": {
+        "title": "GTA 6 alcanza Metascore de 99 mientras el promedio de usuarios es 6,0",
+        "description": "Grand Theft Auto VI registra actualmente un Metascore de 99, basado en 157 reseñas de críticos, lo que lo convierte en el videojuego con la puntuac...",
+        "fullContent": "Grand Theft Auto VI registra actualmente un Metascore de 99, basado en 157 reseñas de críticos, lo que lo convierte en el videojuego con la puntuación más alta en Metacritic. The Legend of Zelda: Ocarina of Time también posee un Metascore de 99, basado en 22 reseñas y fue lanzado antes de la creación de Metacritic.\n\nLas puntuaciones generadas por usuarios para GTA VI superan los 117.000 y promedian 6,0 sobre 10. El autor del texto original indica que reservó la edición de $100 del juego y menciona que no se considera un fan principal de la serie GTA, aunque ha disfrutado de otros títulos de Rockstar como L.A. Noire y Max Payne 3, así como de Cyberpunk 2077.\n\nEl autor señala que los usuarios han mencionado aspectos como la mecánica de juego, el ritmo y la monetización, y observa que estos puntos difieren de las evaluaciones de los críticos. También se hacen referencias a la fidelidad gráfica, la extensión del mundo abierto, la inclusión de consolas virtuales con juegos jugables dentro del entorno y la banda sonora."
+      }
+    },
+    {
+      "id": "3b6ec1d5eaec5a3dc1acc969f390b923",
+      "tag": "NEWS",
+      "slug": "cientificos-de-yale-desarrollan-interfaz-cerebro-computadora-que-permite-jugar-videojuegos-con-la-mente",
+      "url": "https://www.godzgames.com/noticias/cientificos-de-yale-desarrollan-interfaz-cerebro-computadora-que-permite-jugar-videojuegos-con-la-mente/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796280352743_619.jpg",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "en": {
+        "title": "Yale researchers create brain-computer interface that enables video-game control via thought",
+        "description": "Scientists at Yale University have built a brain‑computer interface (BCI) that lets users operate video games solely with their thoughts by monitor...",
+        "fullContent": "Scientists at Yale University have built a brain‑computer interface (BCI) that lets users operate video games solely with their thoughts by monitoring brain activity with real‑time functional magnetic resonance imaging (fMRI). The team observed that participants learned to use the BCI more quickly when the system was designed to match familiar patterns of neural activity, and that the brain reorganized its activity as the skill was acquired. The researchers noted that interfaces that ignore this underlying structure produced little or no improvement.\n\nErica Busch, the study’s first author and a recent Ph.D. graduate from Yale, said the findings could have applications ranging from assistance for people with motor or communication disorders to potential treatments for depression or anxiety, as well as future consumer gaming technologies. The work contrasts with earlier real‑time fMRI neurofeedback systems, which often required up to ten lengthy training sessions and yielded modest gains, with roughly one‑third of participants unable to learn the interface regardless of training duration."
+      },
+      "es": {
+        "title": "Científicos de Yale desarrollan interfaz cerebro-computadora que permite jugar videojuegos con la mente",
+        "description": "Un equipo de investigadores de la Universidad de Yale ha creado una interfaz cerebro‑computadora (BCI) que permite a los usuarios controlar videoju...",
+        "fullContent": "Un equipo de investigadores de la Universidad de Yale ha creado una interfaz cerebro‑computadora (BCI) que permite a los usuarios controlar videojuegos únicamente con el pensamiento, mediante la monitorización de la actividad cerebral en tiempo real con resonancia magnética funcional (fMRI). Los autores del estudio observaron que los participantes aprendían a usar la BCI con mayor rapidez cuando el sistema se diseñaba en torno a patrones familiares de actividad neural, y que el cerebro reorganizaba su actividad a medida que se adquiría la habilidad. Señalaron que los sistemas que no consideran esta estructura subyacente mostraban poca o ninguna mejora.\n\nErica Busch, primera autora del trabajo y reciente doctora de Yale, comentó que los resultados podrían aplicarse tanto a la ayuda de personas con trastornos motores o de comunicación como a posibles tratamientos para la depresión o la ansiedad, además de futuras tecnologías de consumo en videojuegos. El estudio se diferencia de sistemas previos de neuroretroalimentación con fMRI en tiempo real, que a menudo requerían hasta diez sesiones extensas de entrenamiento y producían mejoras modestas, con aproximadamente un tercio de los participantes sin lograr aprender a operar la interfaz, independientemente del tiempo invertido."
+      }
+    },
     {
       "id": "55cc250ad9bef3fd0cccb88774b94890",
       "tag": "NEWS",
