@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-04T20:34:45.523Z",
+  "lastUpdated": "2026-12-05T20:11:20.468Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "b7d760fed79b7c88fcb0bbf4fd1a6517",
+      "tag": "NEWS",
+      "slug": "la-industria-de-los-videojuegos-tiene-pocos-aliados-en-el-enfrentamiento-con-la-ue-segun-experto-en-politica",
+      "url": "https://www.godzgames.com/noticias/la-industria-de-los-videojuegos-tiene-pocos-aliados-en-el-enfrentamiento-con-la-ue-segun-experto-en-politica/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796416475879_33.jpg",
+      "link": "https://www.thegamebusiness.com/p/the-video-game-industry-doesnt-have",
+      "en": {
+        "title": "Video game industry has few allies in EU dispute, says policy expert",
+        "description": "The current series has five editions remaining for the year, with eight editions available to paid subscribers who receive an additional release ea...",
+        "fullContent": "The current series has five editions remaining for the year, with eight editions available to paid subscribers who receive an additional release each Monday. A subscription costs $80 or £60 per year, representing a 25% discount and roughly the price of twenty Starbucks coffees.\n\nThis week’s edition includes console sales data, a discussion with games policy expert George E. Osborn about the Digital Fairness Act, and a bonus interview with the nostalgia‑focused publisher Dotemu. The episode can be streamed in full or accessed through selected highlights. The headline quote states that the video game industry \"doesn't have many friends\" in its confrontation with the EU, according to the policy expert."
+      },
+      "es": {
+        "title": "La industria de los videojuegos tiene pocos aliados en el enfrentamiento con la UE, según experto en política",
+        "description": "La serie actual cuenta con cinco ediciones restantes para el año, mientras que los suscriptores pagos disponen de ocho ediciones, recibiendo una pu...",
+        "fullContent": "La serie actual cuenta con cinco ediciones restantes para el año, mientras que los suscriptores pagos disponen de ocho ediciones, recibiendo una publicación extra cada lunes. La suscripción tiene un precio de 80 $ o 60 £ al año, lo que equivale a un descuento del 25 % y aproximadamente veinte cafés de Starbucks.\n\nLa edición de esta semana presenta datos de ventas de consolas, una conversación con el experto en política de videojuegos George E. Osborn sobre la Digital Fairness Act, y una entrevista adicional con la editorial especializada en nostalgia, Dotemu. El episodio está disponible en su totalidad o mediante los fragmentos destacados. La cita principal indica que la industria de los videojuegos \"no tiene muchos amigos\" en su enfrentamiento con la UE, según el experto citado."
+      }
+    },
+    {
+      "id": "f93dc78f1575bcac56e90d328e8fc1f2",
+      "tag": "NEWS",
+      "slug": "cofundador-de-ea-bing-gordon-habla-de-su-carrera-y-del-efecto-calmante-de-los-videojuegos-en-odd-lots",
+      "url": "https://www.godzgames.com/noticias/cofundador-de-ea-bing-gordon-habla-de-su-carrera-y-del-efecto-calmante-de-los-videojuegos-en-odd-lots/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796416478660_292.jpg",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/electronic-arts-co-founder-on-the-zen-of-video-games-video",
+      "en": {
+        "title": "EA Co‑Founder Bing Gordon Discusses Career and Gaming's Calming Effects on Odd Lots",
+        "description": "The latest episode of the Odd Lots podcast features Bing Gordon, co‑founder of Electronic Arts, as a guest. Gordon sits with hosts Joe Weisenthal a...",
+        "fullContent": "The latest episode of the Odd Lots podcast features Bing Gordon, co‑founder of Electronic Arts, as a guest. Gordon sits with hosts Joe Weisenthal and Tracy Alloway to review his decades‑long involvement in video‑game development.\n\nDuring the conversation, Gordon addresses the evolution of the industry and shares his observations on how gaming can provide a calming experience for players. The discussion highlights both his professional background and his perspective on the therapeutic potential of video games."
+      },
+      "es": {
+        "title": "Co‑fundador de EA, Bing Gordon, habla de su carrera y del efecto calmante de los videojuegos en Odd Lots",
+        "description": "En el último episodio del pódcast Odd Lots, Bing Gordon, co‑fundador de Electronic Arts, participa como invitado. Gordon conversa con los conductor...",
+        "fullContent": "En el último episodio del pódcast Odd Lots, Bing Gordon, co‑fundador de Electronic Arts, participa como invitado. Gordon conversa con los conductores Joe Weisenthal y Tracy Alloway sobre su trayectoria de varias décadas en el desarrollo de videojuegos.\n\nEn la entrevista, Gordon comenta la evolución del sector y expone su visión sobre cómo los videojuegos pueden ofrecer una experiencia calmante para los usuarios. La conversación abarca tanto su experiencia profesional como su percepción del potencial terapéutico de los videojuegos."
+      }
+    },
+    {
+      "id": "22177e65190c492efd07ae3e826acd5f",
+      "tag": "NEWS",
+      "slug": "carly-rae-jepsen-transmite-su-partida-de-grand-theft-auto-vi-con-la-cancion-run-away-with-me",
+      "url": "https://www.godzgames.com/noticias/carly-rae-jepsen-transmite-su-partida-de-grand-theft-auto-vi-con-la-cancion-run-away-with-me/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796416480606_678.jpg",
+      "link": "https://gameinformer.com/2026/12/04/grand-theft-auto-vi-watch-carly-rae-jepsen-play-through-the-amazing-run-away-with-me",
+      "en": {
+        "title": "Carly Rae Jepsen streams herself playing Grand Theft Auto VI scene featuring \"Run Away With Me\"",
+        "description": "The opening chapter of Grand Theft Auto VI includes the 2015 single \"Run Away With Me\" by Carly Rae Jepsen as part of its soundtrack. Jepsen recent...",
+        "fullContent": "The opening chapter of Grand Theft Auto VI includes the 2015 single \"Run Away With Me\" by Carly Rae Jepsen as part of its soundtrack. Jepsen recently discussed the creation of the song and noted that she recognized its potential years before its inclusion in the game, but she had not yet viewed the specific scene.\n\nAccording to the video she posted, Jepsen obtained a PlayStation 5, later switched to a DualSense controller, and recorded herself playing the segment in which the track accompanies a drive through Vice City and a nighttime sequence. In the recording she attempts to navigate jet skis and a sports car, mentioning that she does not consider herself an experienced gamer.\n\nThe video has been linked to further coverage of Grand Theft Auto VI, including a Game Informer review and additional articles about the game's features."
+      },
+      "es": {
+        "title": "Carly Rae Jepsen transmite su partida de Grand Theft Auto VI con la canción \"Run Away With Me\"",
+        "description": "El primer capítulo de Grand Theft Auto VI incluye el sencillo de 2015 \"Run Away With Me\" de Carly Rae Jepsen como parte de su banda sonora. Jepsen ...",
+        "fullContent": "El primer capítulo de Grand Theft Auto VI incluye el sencillo de 2015 \"Run Away With Me\" de Carly Rae Jepsen como parte de su banda sonora. Jepsen comentó recientemente sobre la creación de la canción y señaló que había percibido su potencial años antes de que fuera incluida en el juego, aunque no había visto la escena correspondiente.\n\nEn el video que publicó, Jepsen consiguió una PlayStation 5, posteriormente utilizó un controlador DualSense y grabó su partida durante la sección en la que la canción acompaña un recorrido por Vice City y una secuencia nocturna. En la grabación intenta manejar motos de agua y un coche deportivo, indicando que no se considera una jugadora experimentada.\n\nEl video se ha relacionado con otras coberturas de Grand Theft Auto VI, entre ellas una reseña de Game Informer y artículos adicionales sobre las características del juego."
+      }
+    },
     {
       "id": "d342494ecb3169a0b56cc178cf5be9b3",
       "tag": "NEWS",
