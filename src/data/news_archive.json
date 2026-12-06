@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-05T20:11:20.468Z",
+  "lastUpdated": "2026-12-06T06:52:37.036Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "3048adec423b3010e45d98c259a5d067",
+      "tag": "NEWS",
+      "slug": "nuevos-lanzamientos-y-resenas-de-videojuegos-destacados-para-el-fin-de-semana-del-4-de-diciembre-de-2026",
+      "url": "https://www.godzgames.com/noticias/nuevos-lanzamientos-y-resenas-de-videojuegos-destacados-para-el-fin-de-semana-del-4-de-diciembre-de-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796501468499_288.jpg",
+      "link": "https://gameinformer.com/opinion/2026/12/04/the-video-games-you-should-play-this-weekend-december-4-2026",
+      "en": {
+        "title": "New Video Game Releases and Reviews Highlighted for the Weekend of December 4, 2026",
+        "description": "Game Informer reported a recent period of unusual activity and presented a weekly overview of video games, noting that Grand Theft Auto VI continue...",
+        "fullContent": "Game Informer reported a recent period of unusual activity and presented a weekly overview of video games, noting that Grand Theft Auto VI continues to be played. The article also indicated that the outlet will provide recommendations for titles that are not set in an open‑world recreation of Florida.\n\nThe outlet reviewed Rayman Legends Retold, a remake of the 2013 title Rayman Legends. The review stated that the remake does not provide a radical improvement over the original, that the 3D visuals make jump cues harder to read, and that the game remains visually impressive and maintains the qualities of the original series, while expressing anticipation for future Rayman projects.\n\nThe coverage included a description of Dawn of War IV, highlighting its campaign, factions, additional modes, and tabletop‑style customization options such as painter tools for mini‑figure‑like units. The article also mentioned that the author has been playing Attack on Titan 3 for review purposes."
+      },
+      "es": {
+        "title": "Nuevos lanzamientos y reseñas de videojuegos destacados para el fin de semana del 4 de diciembre de 2026",
+        "description": "Game Informer informó sobre un reciente periodo de actividad inusual y presentó una visión semanal de los videojuegos, señalando que Grand Theft Au...",
+        "fullContent": "Game Informer informó sobre un reciente periodo de actividad inusual y presentó una visión semanal de los videojuegos, señalando que Grand Theft Auto VI sigue siendo jugado. El artículo también indicó que la publicación ofrecerá recomendaciones de títulos que no se desarrollan en una recreación de mundo abierto de Florida.\n\nSe reseñó Rayman Legends Retold, una remake del título de 2013 Rayman Legends. La reseña señaló que la versión remasterizada no aporta una mejora radical respecto al original, que los gráficos en 3D dificultan la lectura de los saltos, y que el juego sigue siendo visualmente atractivo y conserva las características de la serie, expresando expectativa por futuros proyectos de Rayman.\n\nLa cobertura incluyó una descripción de Dawn of War IV, resaltando su campaña, facciones, modos adicionales y opciones de personalización al estilo de juego de mesa, como herramientas de pintura para unidades con aspecto de miniaturas. El artículo también mencionó que el autor ha estado jugando Attack on Titan 3 con fines de reseña."
+      }
+    },
+    {
+      "id": "d9f107ffd6a2c26e0b0433fed20d765a",
+      "tag": "NEWS",
+      "slug": "gamestop-afirma-que-ebay-detuvo-pujas-en-la-subasta-de-100-millones-del-game-informer-vault-game-informer-propone-adquirir-la-coleccion-para-museo",
+      "url": "https://www.godzgames.com/noticias/gamestop-afirma-que-ebay-detuvo-pujas-en-la-subasta-de-100-millones-del-game-informer-vault-game-informer-propone-adquirir-la-coleccion-para-museo/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796501474254_782.jpg",
+      "link": "https://www.tomshardware.com/video-games/gamestops-usd100-million-game-informer-vault-auction-hits-a-wall-as-ebay-reportedly-halts-bidding-relaunched-magazine-steps-in-with-offer-to-turn-35-year-archive-into-a-museum-following-controversial-sale-attempt",
+      "en": {
+        "title": "GameStop says eBay halted bidding on $100 million Game Informer Vault auction; Game Informer proposes museum acquisition",
+        "description": "GameStop released a statement on X indicating that eBay has stopped any further bids from exceeding the current $100 million level in the auction o...",
+        "fullContent": "GameStop released a statement on X indicating that eBay has stopped any further bids from exceeding the current $100 million level in the auction of the Game Informer Vault, and the company rejected what it described as eBay’s unsolicited intervention.\n\nThe collection, described by GameStop as the Game Informer Vault, comprises more than 14,000 items such as video games, consoles, controllers, collectibles, statues, promotional materials, posters, accessories, strategy guides and other memorabilia accumulated during the magazine’s operation from 2000 to 2024.\n\nGame Informer, which was sold to Gunzilla Games in 2025 and subsequently relaunched with its original staff, announced on BlueSky that it has approached GameStop to acquire the archive and convert it into a museum open to the public. The statement from GameStop’s CEO Ryan Cohen highlighted the collection’s historical significance and the company’s intention for it to be placed in the hands of an entity that values it. Former Game Informer editor Andy McNamara and former Sony executive Shawn Layden also made public comments regarding the situation."
+      },
+      "es": {
+        "title": "GameStop afirma que eBay detuvo pujas en la subasta de $100 millones del Game Informer Vault; Game Informer propone adquirir la colección para museo",
+        "description": "GameStop publicó en X que eBay ha detenido cualquier puja que supere el nivel actual de $100 millones en la subasta del Game Informer Vault y recha...",
+        "fullContent": "GameStop publicó en X que eBay ha detenido cualquier puja que supere el nivel actual de $100 millones en la subasta del Game Informer Vault y rechazó lo que describió como una intervención no solicitada por parte de eBay.\n\nEl conjunto, al que GameStop se refiere como el Game Informer Vault, incluye más de 14 000 piezas, entre ellas videojuegos, consolas, mandos, objetos coleccionables, estatuas, material promocional, carteles, accesorios, guías de estrategia y otros recuerdos acumulados durante la actividad de la revista entre 2000 y 2024.\n\nGame Informer, que fue vendido a Gunzilla Games en 2025 y relanzado con su equipo original, comunicó en BlueSky que ha contactado a GameStop para comprar el archivo y convertirlo en un museo de acceso público. En la declaración del CEO de GameStop, Ryan Cohen, se subrayó la importancia histórica de la colección y la intención de que sea gestionada por una entidad que la valore. El exeditor Andy McNamara y el exdirectivo de Sony Shawn Layden también emitieron comentarios públicos al respecto."
+      }
+    },
     {
       "id": "b7d760fed79b7c88fcb0bbf4fd1a6517",
       "tag": "NEWS",
