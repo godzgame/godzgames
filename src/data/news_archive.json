@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-06T06:52:37.036Z",
+  "lastUpdated": "2026-12-06T20:11:42.028Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "90d97c8550dbb080e4f023a9612759fa",
+      "tag": "NEWS",
+      "slug": "concierto-de-la-twin-cities-gamer-symphony-orchestra-destaca-a-mujeres-en-videojuegos",
+      "url": "https://www.godzgames.com/noticias/concierto-de-la-twin-cities-gamer-symphony-orchestra-destaca-a-mujeres-en-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796539949706_288.jpg",
+      "link": "https://www.mprnews.org/story/2026/12/04/twin-cities-gamer-symphony-orchestra-highlights-women-in-beloved-video-games",
+      "en": {
+        "title": "Twin Cities Gamer Symphony Orchestra concert highlights women in video games",
+        "description": "The Twin Cities Gamer Symphony Orchestra, identified as the first orchestra that performs exclusively video‑game soundtracks, presented a concert t...",
+        "fullContent": "The Twin Cities Gamer Symphony Orchestra, identified as the first orchestra that performs exclusively video‑game soundtracks, presented a concert that emphasized music from games featuring notable female characters or creators.\n\nThe group was formed after a collection of musicians and friends met at VGM Con, an annual three‑day convention in Minneapolis that celebrates video‑game music. Orchestra president and co‑founder Becca Michaelson said video‑game soundtracks are now intricate and receiving broader recognition, noting the existence of a Grammy category for game music and touring symphonies dedicated to titles such as Undertale and The Legend of Zelda.\n\nThe story was reported by MPR News, which encourages listeners to support public journalism."
+      },
+      "es": {
+        "title": "Concierto de la Twin Cities Gamer Symphony Orchestra destaca a mujeres en videojuegos",
+        "description": "La Twin Cities Gamer Symphony Orchestra, descrita como la primera orquesta que interpreta exclusivamente bandas sonoras de videojuegos, ofreció un ...",
+        "fullContent": "La Twin Cities Gamer Symphony Orchestra, descrita como la primera orquesta que interpreta exclusivamente bandas sonoras de videojuegos, ofreció un concierto que puso de relieve la música de juegos con personajes femeninos destacados o creadoras reconocidas.\n\nLa agrupación se originó cuando un grupo de músicos y amigos se reunió en la VGM Con, una convención anual de tres días en Minneapolis dedicada a la música de videojuegos. La presidenta y cofundadora de la orquesta, Becca Michaelson, señaló que las bandas sonoras de videojuegos son cada vez más complejas y están recibiendo mayor reconocimiento, mencionando la reciente categoría de Grammy para música de juegos y las giras de orquestas que interpretan piezas de títulos como Undertale y The Legend of Zelda.\n\nLa noticia fue difundida por MPR News, que invita a la audiencia a apoyar el periodismo público."
+      }
+    },
+    {
+      "id": "1f16a0c68764cbc8f27397cbf544cd00",
+      "tag": "NEWS",
+      "slug": "gamestop-pone-a-la-venta-la-boveda-game-informer-de-14000-objetos-por-100-millones-de-dolares-en-ebay",
+      "url": "https://www.godzgames.com/noticias/gamestop-pone-a-la-venta-la-boveda-game-informer-de-14000-objetos-por-100-millones-de-dolares-en-ebay/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796539951792_439.jpg",
+      "link": "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
+      "en": {
+        "title": "GameStop lists Game Informer Vault of 14,000 items for $100 million on eBay",
+        "description": "GameStop announced on Wednesday that it will auction a collection known as the \"Game Informer Vault\" through eBay. The vault contains approximately...",
+        "fullContent": "GameStop announced on Wednesday that it will auction a collection known as the \"Game Informer Vault\" through eBay. The vault contains approximately 14,000 video‑game titles, consoles and related collectibles that have been accumulated over the past thirty years. The company states that the collection represents a comprehensive archive of gaming history.\n\nAccording to the retailer, the items were originally supplied to Game Informer, a long‑standing video‑game magazine, for editorial use. Editors have reportedly accessed the vault to review older releases, examine hardware generations and locate titles that are no longer widely available. The auction lists a starting price of $100 million for the entire collection."
+      },
+      "es": {
+        "title": "GameStop pone a la venta la Bóveda Game Informer de 14,000 objetos por 100 millones de dólares en eBay",
+        "description": "GameStop comunicó el miércoles que subastará, a través de eBay, una colección denominada \"Bóveda Game Informer\". La bóveda incluye alrededor de 14,...",
+        "fullContent": "GameStop comunicó el miércoles que subastará, a través de eBay, una colección denominada \"Bóveda Game Informer\". La bóveda incluye alrededor de 14,000 videojuegos, consolas y objetos de colección acumulados durante los últimos treinta años. La empresa indica que el conjunto constituye un archivo amplio de la historia de los videojuegos.\n\nSegún la información proporcionada, los artículos fueron entregados inicialmente a Game Informer, una publicación estadounidense de videojuegos, para su uso editorial. Los editores han utilizado la bóveda para revisar lanzamientos anteriores, comparar generaciones de hardware y localizar títulos que han dejado de estar disponibles de forma general. La subasta establece un precio inicial de 100 millones de dólares para la colección completa."
+      }
+    },
+    {
+      "id": "bae4742c7cf030c948c627d40f513492",
+      "tag": "NEWS",
+      "slug": "gamestop-publica-la-venta-del-vault-de-game-informer-en-ebay-anuncio-posteriormente-suspendido",
+      "url": "https://www.godzgames.com/noticias/gamestop-publica-la-venta-del-vault-de-game-informer-en-ebay-anuncio-posteriormente-suspendido/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796539953902_792.jpg",
+      "link": "https://www.yahoo.com/news/us/articles/gamestop-vault-sale-game-informer-173132904.html",
+      "en": {
+        "title": "GameStop lists Game Informer memorabilia vault on eBay; listing later suspended",
+        "description": "GameStop disclosed that it possesses a collection of approximately 14,000 items related to Game Informer, including video‑game hardware, games, str...",
+        "fullContent": "GameStop disclosed that it possesses a collection of approximately 14,000 items related to Game Informer, including video‑game hardware, games, strategy guides, and memorabilia such as a life‑size Sonic the Hedgehog figure. On December 2, the company posted a listing for the collection, referred to as The Game Informer Vault, on eBay, describing the items as boxes and loose objects stored in a warehouse and photographed with a flashlight.\n\nThe listing received an anonymous bid of $100 million, after which eBay offered to transfer the sale to its Goldin platform, which has a higher bid threshold. GameStop declined the proposal, and eBay subsequently suspended the listing, which is no longer visible on the site. Reuters reported that GameStop had previously attempted to acquire eBay for $56 billion in May. Since the listing went live, former Game Informer staff, industry journalists, developers, and a museum have expressed criticism of the proposed sale."
+      },
+      "es": {
+        "title": "GameStop publica la venta del vault de Game Informer en eBay; anuncio posteriormente suspendido",
+        "description": "GameStop informó que posee una colección de aproximadamente 14 000 artículos vinculados a Game Informer, entre los que se incluyen hardware de vide...",
+        "fullContent": "GameStop informó que posee una colección de aproximadamente 14 000 artículos vinculados a Game Informer, entre los que se incluyen hardware de videojuegos, juegos, guías estratégicas y objetos de recuerdo como una figura de Sonic the Hedgehog a tamaño real. El 2 de diciembre la compañía publicó un anuncio de la colección, denominada The Game Informer Vault, en eBay, describiendo los objetos como cajas y artículos sueltos almacenados en un depósito y fotografiados con una linterna.\n\nEl anuncio recibió una puja anónima de 100 millones de dólares; a continuación, eBay ofreció trasladar la venta a su plataforma Goldin, que permite umbrales de puja más altos. GameStop rechazó la propuesta y eBay suspendió el anuncio, que ya no aparece en el sitio. Reuters informó que GameStop había intentado adquirir eBay por 56 mil millones de dólares en mayo. Desde que el anuncio se hizo público, empleados anteriores de Game Informer, periodistas del sector, desarrolladores y un museo han manifestado críticas al proyecto de venta."
+      }
+    },
+    {
+      "id": "3c5aa7d8abbb3c8bf4034ee75bdb5a39",
+      "tag": "NEWS",
+      "slug": "rockstar-entrega-gta-vi-y-archivo-de-desarrollo-a-la-biblioteca-nacional-de-francia",
+      "url": "https://www.godzgames.com/noticias/rockstar-entrega-gta-vi-y-archivo-de-desarrollo-a-la-biblioteca-nacional-de-francia/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796539956947_939.jpg",
+      "link": "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo",
+      "en": {
+        "title": "Rockstar donates GTA VI and development archive to France's National Library",
+        "description": "Rockstar Games has delivered a hard drive containing the final version of Grand Theft Auto VI and an archive of internal materials to the Bibliothè...",
+        "fullContent": "Rockstar Games has delivered a hard drive containing the final version of Grand Theft Auto VI and an archive of internal materials to the Bibliothèque nationale de France (BnF). According to a report by Le Parisien, the donation includes design sketches, transcripts, working versions and other documents that trace the eight‑year development process of the title. BnF Director General Philippine Lonné said the contribution marks the first time a studio of Rockstar's scale has provided such material to a heritage institution.\n\nRockstar Vice President of Technology Alex Hadjadj described the files as \"internal documents never shown, never made public.\" The archive will be stored at the BnF and will become accessible to accredited researchers beginning in 2027. The BnF has noted that the donation represents the largest video‑game title ever committed to a public institution.\n\nGrand Theft Auto VI is scheduled for a digital‑only launch, making it the first disc‑free release in the franchise. The decision coincides with Sony's announcement that the PlayStation console line will discontinue optical discs in 2028, a development that has prompted discussion among players who prefer physical media."
+      },
+      "es": {
+        "title": "Rockstar entrega GTA VI y archivo de desarrollo a la Biblioteca Nacional de Francia",
+        "description": "Rockstar Games ha entregado un disco duro que contiene la versión final de Grand Theft Auto VI y un archivo de materiales internos a la Bibliothèqu...",
+        "fullContent": "Rockstar Games ha entregado un disco duro que contiene la versión final de Grand Theft Auto VI y un archivo de materiales internos a la Bibliothèque nationale de France (BnF). Según informa Le Parisien, la donación incluye bocetos de diseño, transcripciones, versiones de trabajo y otros documentos que recogen el proceso de desarrollo de ocho años del título. La directora general de la BnF, Philippine Lonné, declaró que se trata de la primera ocasión en que un estudio del tamaño de Rockstar aporta este tipo de material a una institución patrimonial.\n\nEl vicepresidente de tecnología de Rockstar, Alex Hadjadj, describió los archivos como \"documentos internos nunca mostrados, nunca publicados\". El archivo será almacenado en la BnF y estará disponible para investigadores acreditados a partir de 2027. La BnF ha señalado que la donación constituye el título de videojuego más grande que se ha depositado en una institución pública.\n\nGrand Theft Auto VI se lanzará exclusivamente en formato digital, convirtiéndose en la primera entrega de la saga sin disco físico. Esta decisión coincide con el anuncio de Sony de que la línea de consolas PlayStation eliminará los discos ópticos en 2028, un hecho que ha generado discusión entre los jugadores que prefieren los medios físicos."
+      }
+    },
     {
       "id": "3048adec423b3010e45d98c259a5d067",
       "tag": "NEWS",
