@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-06T20:11:42.028Z",
+  "lastUpdated": "2026-12-07T07:24:54.016Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "4ef4bc171f2139949afd88c9db7792d8",
+      "tag": "NEWS",
+      "slug": "bandera-de-taiwan-aparece-en-taller-de-gta-vi-y-genera-reaccion-de-jugadores-chinos-y-global-times",
+      "url": "https://www.godzgames.com/noticias/bandera-de-taiwan-aparece-en-taller-de-gta-vi-y-genera-reaccion-de-jugadores-chinos-y-global-times/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796587893317_634.jpg",
+      "link": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+      "en": {
+        "title": "Taiwan flag appears in GTA VI auto shop, prompting reaction from Chinese gamers and Global Times",
+        "description": "A virtual auto shop in Rockstar Games' Grand Theft Auto VI, located in the Rockridge area of Vice City, displays a flag identified as Taiwan alongs...",
+        "fullContent": "A virtual auto shop in Rockstar Games' Grand Theft Auto VI, located in the Rockridge area of Vice City, displays a flag identified as Taiwan alongside flags of several other nations, including Cuba, Italy, Costa Rica, Argentina, Colombia, Austria, France, Venezuela, Brazil and Canada. The shop, named Emilio’s Auto Center, is part of the game's environment and allows players to refuel vehicles; it also provides access to a locked garage containing a race bike called Emilio’s Lectro.\n\nThe presence of the Taiwanese flag was noted by players on social media, leading to comments from some Chinese gamers who expressed that a regional flag should not be shown among national flags. The discussion was later reported by the Chinese state media outlet Global Times. The report noted that Grand Theft Auto VI is not authorized for purchase or play in China. In contrast, some Taiwanese gamers expressed satisfaction with the representation.\n"
+      },
+      "es": {
+        "title": "Bandera de Taiwán aparece en taller de GTA VI y genera reacción de jugadores chinos y Global Times",
+        "description": "Un taller virtual dentro de Grand Theft Auto VI de Rockstar Games, situado en la zona de Rockridge en Vice City, muestra una bandera identificada c...",
+        "fullContent": "Un taller virtual dentro de Grand Theft Auto VI de Rockstar Games, situado en la zona de Rockridge en Vice City, muestra una bandera identificada como la de Taiwán junto a banderas de varios otros países, entre ellos Cuba, Italia, Costa Rica, Argentina, Colombia, Austria, Francia, Venezuela, Brasil y Canadá. El taller, llamado Emilio’s Auto Center, forma parte del entorno del juego y permite a los jugadores repostar sus vehículos; también da acceso a un garaje cerrado que contiene una moto de carrera llamada Emilio’s Lectro.\n\nLa presencia de la bandera taiwanesa fue señalada por jugadores en redes sociales, lo que generó comentarios de algunos gamers chinos que consideraron que una bandera regional no debería mostrarse junto a banderas nacionales. Posteriormente, el tema fue cubierto por el medio estatal chino Global Times, que indicó que Grand Theft Auto VI no está autorizado para su compra o juego en China. Por otro lado, algunos jugadores taiwaneses expresaron su satisfacción por la representación."
+      }
+    },
+    {
+      "id": "048e92e851dbb57b41a52dff8bb8340a",
+      "tag": "NEWS",
+      "slug": "informe-de-la-ocde-indica-en-que-paises-europeos-los-adolescentes-juegan-mas",
+      "url": "https://www.godzgames.com/noticias/informe-de-la-ocde-indica-en-que-paises-europeos-los-adolescentes-juegan-mas/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796587895478_435.jpg",
+      "link": "https://www.euronews.com/2026/12/06/in-which-european-countries-do-teenagers-spend-the-most-time-playing-video-games",
+      "en": {
+        "title": "OECD report shows which European countries have highest teenage gaming time",
+        "description": "According to the OECD Digital Economy and Society Outlook 2026, 81 % of 15‑year‑olds in member countries reported playing video games on a typical ...",
+        "fullContent": "According to the OECD Digital Economy and Society Outlook 2026, 81 % of 15‑year‑olds in member countries reported playing video games on a typical weekday in 2025. The organization defines intensive gaming as more than three hours per weekday, a level reached by 26.2 % of adolescents on average across OECD nations.\nAmong European members, the United Kingdom records the highest share of intensive gamers at 33.5 %, followed closely by Sweden (33.0 %), Lithuania (32.6 %) and Slovakia (32.2 %). Latvia (30.6 %) and the Czech Republic (30.1 %) also exceed the overall average. Turkey (29.8 %), Denmark (28.9 %) and Hungary (28.6 %) round out the list of countries with percentages above the OECD mean."
+      },
+      "es": {
+        "title": "Informe de la OCDE indica en qué países europeos los adolescentes juegan más",
+        "description": "El informe \"Digital Economy and Society Outlook 2026\" de la OCDE señala que el 81 % de los jóvenes de 15 años de los países miembros jugó videojueg...",
+        "fullContent": "El informe \"Digital Economy and Society Outlook 2026\" de la OCDE señala que el 81 % de los jóvenes de 15 años de los países miembros jugó videojuegos en un día laborable típico en 2025. La OCDE define el juego intensivo como más de tres horas diarias, un nivel alcanzado por el 26,2 % de los adolescentes en promedio entre sus naciones.\nEn el conjunto de países europeos, el Reino Unido muestra la mayor proporción de jugadores intensivos con un 33,5 %, seguido de cerca por Suecia (33,0 %), Lituania (32,6 %) y Eslovaquia (32,2 %). Letonia (30,6 %) y la República Checa (30,1 %) también superan la media general. Turquía (29,8 %), Dinamarca (28,9 %) y Hungría (28,6 %) completan la lista de países con porcentajes por encima del promedio de la OCDE."
+      }
+    },
+    {
+      "id": "b09c1be4e3812ef4779cc135e806b39a",
+      "tag": "NEWS",
+      "slug": "gamestop-subasta-el-game-informer-vault-de-mas-de-14000-articulos-en-ebay-y-supera-los-100-millones-en-pujas",
+      "url": "https://www.godzgames.com/noticias/gamestop-subasta-el-game-informer-vault-de-mas-de-14000-articulos-en-ebay-y-supera-los-100-millones-en-pujas/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796587901938_896.jpg",
+      "link": "https://www.yahoo.com/lifestyle/food-drink/articles/bidding-hits-100-million-gamestops-212116092.html",
+      "en": {
+        "title": "GameStop lists Game Informer Vault of 14,000 items for eBay auction, bids exceed $100 million",
+        "description": "GameStop announced on its X account that it will auction the Game Informer Vault on eBay. The collection comprises more than 14,000 cataloged items...",
+        "fullContent": "GameStop announced on its X account that it will auction the Game Informer Vault on eBay. The collection comprises more than 14,000 cataloged items gathered throughout the history of the Game Informer magazine, including original Nintendo cartridges, Sega Genesis consoles and other vintage gaming memorabilia.\nThe auction has attracted bids that have surpassed $100 million, according to reports. The vault is described as a “room filled with memories” that spans several decades of gaming culture, from the era of blowing into cartridges and renting titles at Blockbuster to the rise of online game reviews.\nGame Informer, which has been a regular source of previews, reviews and exclusive information for gamers, is positioned in the announcement as a comparable reference for collectors, similar to how Beckett serves the sports‑card market."
+      },
+      "es": {
+        "title": "GameStop subasta el Game Informer Vault de más de 14,000 artículos en eBay y supera los $100 millones en pujas",
+        "description": "GameStop comunicó a través de su cuenta en X que pondrá a la venta en eBay el Game Informer Vault. La colección incluye más de 14 000 objetos catal...",
+        "fullContent": "GameStop comunicó a través de su cuenta en X que pondrá a la venta en eBay el Game Informer Vault. La colección incluye más de 14 000 objetos catalogados a lo largo de la historia de la revista Game Informer, entre ellos cartuchos originales de Nintendo, consolas Sega Genesis y otros objetos vintage del mundo de los videojuegos.\nLas pujas han superado los $100 millones, según los datos publicados. La descripción de la subasta menciona una “habitación llena de recuerdos” que abarca varias décadas de la cultura gamer, desde la práctica de soplar los cartuchos y alquilar juegos en Blockbuster hasta la aparición de reseñas y avances en línea.\nGame Informer, que ha sido una fuente regular de avances, reseñas y contenido exclusivo para los jugadores, se menciona en el anuncio como una referencia comparable a la que Beckett representa para los coleccionistas de tarjetas deportivas."
+      }
+    },
     {
       "id": "90d97c8550dbb080e4f023a9612759fa",
       "tag": "NEWS",
