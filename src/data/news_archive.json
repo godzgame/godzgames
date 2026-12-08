@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-07T07:24:54.016Z",
+  "lastUpdated": "2026-12-08T01:41:28.264Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "eb9fbb6acf630374e37442f89043aa3e",
+      "tag": "NEWS",
+      "slug": "remakes-de-videojuegos-tendencias-definiciones-y-contexto-de-mercado",
+      "url": "https://www.godzgames.com/noticias/remakes-de-videojuegos-tendencias-definiciones-y-contexto-de-mercado/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796628288095_666.jpg",
+      "link": "https://www.nintendolife.com/features/the-proustian-pleasures-of-video-game-remakes",
+      "en": {
+        "title": "Video Game Remakes: Trends, Definitions, and Market Context",
+        "description": "The remake of Zelda: Ocarina of Time includes unlockable features that are accessible to players who previously experienced the Nintendo 64 version...",
+        "fullContent": "The remake of Zelda: Ocarina of Time includes unlockable features that are accessible to players who previously experienced the Nintendo 64 version. The game can be played independently of prior familiarity with the original.\n\nRemakes have become more frequent over the past decade. Nintendo released earlier examples such as Super Mario All-Stars for the SNES and Metroid: Zero Mission for the GBA, while full remakes were less common until the 2019 release of Resident Evil 2, which was later made available on Switch 2. Industry discussions differentiate remakes from remasters: a remaster typically involves the original game with enhancements like higher resolution or increased frame rate, whereas a remake is a newly built game that reproduces the look and gameplay of the earlier title. Crisis Core: Final Fantasy VII Reunion is cited as an example that falls near the boundary between the two categories.\n\nPublishers have cited business considerations for producing large‑budget remakes, noting that established intellectual properties provide a predictable market compared to new concepts, and that a remake may present a lower risk than a sequel when sufficient time has passed since the original release. Remakes also serve to maintain the visibility of classic titles for newer generations of gamers, who may be accustomed to higher graphical fidelity and frame rates."
+      },
+      "es": {
+        "title": "Remakes de videojuegos: tendencias, definiciones y contexto de mercado",
+        "description": "El remake de Zelda: Ocarina of Time contiene funciones desbloqueables que están disponibles para quienes jugaron la versión original en Nintendo 64...",
+        "fullContent": "El remake de Zelda: Ocarina of Time contiene funciones desbloqueables que están disponibles para quienes jugaron la versión original en Nintendo 64. El juego se puede disfrutar sin necesidad de haber jugado la versión anterior.\n\nLos remakes se han vuelto más habituales en la última década. Nintendo lanzó ejemplos tempranos como Super Mario All‑Stars para SNES y Metroid: Zero Mission para GBA, mientras que los remakes completos eran menos frecuentes hasta el lanzamiento de Resident Evil 2 en 2019, posteriormente disponible en Switch 2. En la industria se diferencia un remake de una remaster: una remaster consiste en el juego original con mejoras técnicas, como mayor resolución o mayor frecuencia de fotogramas, mientras que un remake es un juego construido de nuevo que reproduce la apariencia y jugabilidad del título anterior. Crisis Core: Final Fantasy VII Reunion se menciona como un caso cercano a la frontera entre ambas categorías.\n\nLos editores han señalado razones comerciales para producir remakes de gran presupuesto, indicando que las propiedades intelectuales reconocidas generan una demanda más predecible que los conceptos nuevos, y que un remake puede representar un riesgo menor que una secuela cuando ha transcurrido suficiente tiempo desde el lanzamiento original. Los remakes también contribuyen a mantener la relevancia de los títulos clásicos para las nuevas generaciones de jugadores, acostumbrados a gráficos y frecuencias de actualización más avanzados."
+      }
+    },
+    {
+      "id": "c112a7e0ec10d57ae8c5cc5e9a766c13",
+      "tag": "NEWS",
+      "slug": "siphon-game-studio-anuncia-el-rpg-de-carreras-anime-3d-racinfinity-tras-estafa-previa",
+      "url": "https://www.godzgames.com/noticias/siphon-game-studio-anuncia-el-rpg-de-carreras-anime-3d-racinfinity-tras-estafa-previa/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796628293949_945.jpg",
+      "link": "https://automaton-media.com/en/news/anime-engine-girl-racing-rpg-racinfinity-officially-unveiled-a-new-game-by-former-girls-frontline-developers/",
+      "en": {
+        "title": "Siphon Game Studio Announces 3D Anime‑Style Racing RPG Racinfinity After Earlier Scam",
+        "description": "Siphon Game Studio has released an official announcement for the 3D anime‑style racing RPG titled Racinfinity, accompanied by a six‑minute trailer ...",
+        "fullContent": "Siphon Game Studio has released an official announcement for the 3D anime‑style racing RPG titled Racinfinity, accompanied by a six‑minute trailer and gameplay showcase. The announcement follows a fraudulent reveal and Kickstarter campaign that were circulated by unidentified scammers in June of this year.\n\nRacinfinity is described as a racing adventure RPG featuring a cast of characters known as \"Engine Girls\" in a world threatened by phenomena called Auroras, which can awaken large mechanical entities referred to as Husks. Players assume the role of a human mechanic leading the team Autobahn, competing in Grand Tour Masters, hunting Husks in Corrupted Zones, and following the path of the Grant Tour. Gameplay footage shows parties of three Engine Girls participating in races that incorporate nitro boosts, wall‑gliding, and opponent interference, as well as combat sequences against Husks that involve weapons and finisher‑style moves within detailed 3D courses, including interior building sections.\n\nAccording to 4Gamer, Siphon Game Studio was founded by developers who previously worked on Girls’ Frontline and Neural Cloud at Shanghai Sunborn Network Technology. The available material suggests that the title is being developed for both PC and mobile platforms. The article also notes that the author grew up playing Duke Nukem and Wolfenstein with her father and currently focuses on expanding Automaton West to match its Japanese sister site."
+      },
+      "es": {
+        "title": "Siphon Game Studio anuncia el RPG de carreras anime 3D Racinfinity tras estafa previa",
+        "description": "Siphon Game Studio ha publicado un anuncio oficial del RPG de carreras con estilo anime en 3D llamado Racinfinity, acompañado de un tráiler de seis...",
+        "fullContent": "Siphon Game Studio ha publicado un anuncio oficial del RPG de carreras con estilo anime en 3D llamado Racinfinity, acompañado de un tráiler de seis minutos y una muestra de gameplay. El anuncio se produce después de que una revelación y campaña de Kickstarter fraudulentas fueran difundidas por estafadores en junio de este año.\n\nRacinfinity se presenta como un RPG de aventuras de carreras con un elenco de \"Engine Girls\" en un mundo amenazado por fenómenos denominados Auroras, que pueden despertar a enormes entidades mecánicas llamadas Husks. Los jugadores asumen el papel de un mecánico humano que lidera al equipo Autobahn, compitiendo en los Grand Tour Masters, cazando Husks en Zonas Corruptas y siguiendo el recorrido del Grant Tour. El metraje muestra equipos de tres Engine Girls compitiendo en carreras que incluyen nitro, deslizamiento por paredes e interferencia con oponentes, así como secuencias de combate contra Husks que utilizan armas y movimientos finales dentro de pistas 3D detalladas, incluidas secciones interiores de edificios.\n\nSegún 4Gamer, Siphon Game Studio fue fundada por desarrolladores que anteriormente trabajaron en Girls’ Frontline y Neural Cloud en Shanghai Sunborn Network Technology. El material disponible indica que el juego está en desarrollo para PC y dispositivos móviles. El artículo también menciona que la autora creció jugando Duke Nukem y Wolfenstein con su padre y que actualmente se dedica a hacer crecer Automaton West al tamaño de su sitio hermano japonés."
+      }
+    },
     {
       "id": "4ef4bc171f2139949afd88c9db7792d8",
       "tag": "NEWS",
