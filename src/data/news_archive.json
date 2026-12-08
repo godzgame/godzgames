@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-08T01:41:28.264Z",
+  "lastUpdated": "2026-12-08T17:57:54.990Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "8d69f650685923a88bc48e6e14669158",
+      "tag": "NEWS",
+      "slug": "version-no-oficial-de-gta-6-para-pc-funciona-en-consolas-portatiles-con-rendimiento-limitado",
+      "url": "https://www.godzgames.com/noticias/version-no-oficial-de-gta-6-para-pc-funciona-en-consolas-portatiles-con-rendimiento-limitado/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796694078585_295.jpg",
+      "link": "https://mashable.com/entertainment/gta-grand-theft-auto-6-illegal-pc-ports-running-on-handhelds",
+      "en": {
+        "title": "Unofficial GTA 6 PC Build Runs on Handheld Consoles with Limited Performance",
+        "description": "Grand Theft Auto VI has not been released for PC by Rockstar Games. Nevertheless, users on Reddit have posted videos showing the game running on se...",
+        "fullContent": "Grand Theft Auto VI has not been released for PC by Rockstar Games. Nevertheless, users on Reddit have posted videos showing the game running on several handheld PC devices, including the Lenovo Legion Go S, Legion Go 2 and the Asus ROG Ally X. One of the builds was demonstrated on SteamOS, the operating system originally created for the Steam Deck, although no functional version has been shown on the Deck itself.\n\nThe shared footage indicates that the unofficial PC version runs at approximately 20 frames per second on the tested hardware. Some users reported achieving 30 fps or higher only by employing frame‑generation techniques, which can introduce additional visual artifacts. The builds are not authorized by Rockstar, are considered illegal, and Take‑Two Interactive has initiated copyright actions against the developers responsible for these ports. In certain cases, artificial‑intelligence tools were used in the development process.\n\nTake‑Two has indicated that an official PC version of GTA VI is likely in development, with a possible release timeframe around next year. In the interim, players are encouraged to explore other titles available on PC. Mashable offers a daily newsletter and push alerts for technology and digital culture news."
+      },
+      "es": {
+        "title": "Versión no oficial de GTA 6 para PC funciona en consolas portátiles con rendimiento limitado",
+        "description": "Grand Theft Auto VI no ha sido lanzado oficialmente para PC por Rockstar Games. Sin embargo, usuarios de Reddit han publicado videos en los que el ...",
+        "fullContent": "Grand Theft Auto VI no ha sido lanzado oficialmente para PC por Rockstar Games. Sin embargo, usuarios de Reddit han publicado videos en los que el juego se ejecuta en varios dispositivos portátiles de PC, entre ellos el Lenovo Legion Go S, el Legion Go 2 y el Asus ROG Ally X. Uno de los builds se mostró en SteamOS, el sistema operativo creado originalmente para la Steam Deck, aunque no se ha presentado una versión funcional en la propia Deck.\n\nEl material compartido indica que la versión no oficial para PC funciona a alrededor de 20 fotogramas por segundo en el hardware probado. Algunos usuarios lograron superar los 30 fps únicamente mediante técnicas de generación de fotogramas, lo que puede producir artefactos visuales adicionales. Estos builds no son autorizados por Rockstar, se consideran ilegales y Take‑Two Interactive ha iniciado acciones por derechos de autor contra los desarrolladores de dichos puertos. En algunos casos se emplearon herramientas de inteligencia artificial en el proceso de creación.\n\nTake‑Two ha señalado que es probable que una versión oficial para PC de GTA VI esté en desarrollo, con una posible fecha de lanzamiento alrededor del próximo año. Mientras tanto, se sugiere a los jugadores explorar otros títulos disponibles en PC. Mashable ofrece un boletín diario y alertas push para noticias de tecnología y cultura digital."
+      }
+    },
+    {
+      "id": "fd337d69262e965354f3e4b2f4e7055a",
+      "tag": "NEWS",
+      "slug": "las-ofertas-de-diciembre-incluyen-descuentos-en-videojuegos-de-2026-y-nintendo-switch-2",
+      "url": "https://www.godzgames.com/noticias/las-ofertas-de-diciembre-incluyen-descuentos-en-videojuegos-de-2026-y-nintendo-switch-2/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796694082018_110.jpg",
+      "link": "https://www.ign.com/articles/december-video-game-deals-holiday-sales-ps5-switch-2-xbox",
+      "en": {
+        "title": "December Holiday Sales Feature Discounts on 2026 Video Games and Nintendo Switch 2",
+        "description": "The post‑Black Friday period continues with a range of video‑game promotions through the end of December. Among the offers highlighted, the indie t...",
+        "fullContent": "The post‑Black Friday period continues with a range of video‑game promotions through the end of December. Among the offers highlighted, the indie title Saros is listed at $30, and some Amazon customers have reported an additional $8.99 coupon that could reduce the price to $21.\n\nWoot, an Amazon subsidiary, is selling the Nintendo Switch 2 console for $469, or $459 when the promo code MONDAY is applied. The code is valid only on December 7 and expires at 11:58 PM Central Time. The same day, Best Buy’s “12 Days of Gaming” sale includes Assassin’s Creed Black Flag Resynced at $29.99, described as the lowest price of the year."
+      },
+      "es": {
+        "title": "Las ofertas de diciembre incluyen descuentos en videojuegos de 2026 y Nintendo Switch 2",
+        "description": "Tras el Black Friday, continúan las promociones de videojuegos hasta fin de año. Entre los precios señalados, el título indie Saros se encuentra a ...",
+        "fullContent": "Tras el Black Friday, continúan las promociones de videojuegos hasta fin de año. Entre los precios señalados, el título indie Saros se encuentra a $30 y algunos usuarios de Amazon han reportado un cupón de $8.99 que podría bajar el precio a $21.\n\nWoot, filial de Amazon, ofrece la consola Nintendo Switch 2 a $469, o $459 al aplicar el código promocional MONDAY. El código es válido únicamente el 7 de diciembre y expira a las 11:58 p.m. hora central. Ese mismo día, la venta “12 Días de Gaming” de Best Buy incluye Assassin’s Creed Black Flag Resynced a $29.99, indicado como el precio más bajo del año."
+      }
+    },
+    {
+      "id": "4869bd861fc6ccff6559775072777f4e",
+      "tag": "NEWS",
+      "slug": "juegos-similares-a-disney-dreamlight-valley",
+      "url": "https://www.godzgames.com/noticias/juegos-similares-a-disney-dreamlight-valley/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796694088192_255.jpg",
+      "link": "https://www.svg.com/2333561/best-video-games-like-disney-dreamlight-valley/",
+      "en": {
+        "title": "Games Similar to Disney Dreamlight Valley Listed",
+        "description": "Disney released \"Disney Dreamlight Valley\" in 2023 as a farm and life‑simulation game set in a magical valley populated by Disney and Pixar charact...",
+        "fullContent": "Disney released \"Disney Dreamlight Valley\" in 2023 as a farm and life‑simulation game set in a magical valley populated by Disney and Pixar characters. Players can improve their home, generate income, and complete quests for the characters throughout the valley. The developer, Gameloft, has provided ongoing updates that add additional customization options and new recognizable characters.\n\nThe article notes that farming‑simulation titles existed before \"Disney Dreamlight Valley\" and will continue to be released afterward. It presents a selection of games that feature comparable rural gameplay, with an emphasis on home improvement and community building rather than combat.\n\nStardew Valley is referenced as a benchmark for modern farm‑simulation games. Released in 2016, the title has been ported to virtually every major gaming platform. The player inherits a derelict farm in a coastal community, works to restore it, interacts with local residents, and can continue activities after completing the main storyline. The game is described as an indie title that pays homage to earlier Harvest Moon games, uses pixel graphics and bucolic music, and contributed to a resurgence of the genre."
+      },
+      "es": {
+        "title": "Juegos Similares a Disney Dreamlight Valley",
+        "description": "Disney lanzó \"Disney Dreamlight Valley\" en 2023 como un juego de simulación de granja y vida ambientado en un valle mágico poblado por personajes d...",
+        "fullContent": "Disney lanzó \"Disney Dreamlight Valley\" en 2023 como un juego de simulación de granja y vida ambientado en un valle mágico poblado por personajes de Disney y Pixar. Los jugadores pueden mejorar su hogar, generar ingresos y completar misiones para los personajes a lo largo del valle. El desarrollador, Gameloft, ha proporcionado actualizaciones continuas que añaden opciones de personalización y nuevos personajes reconocibles.\n\nEl artículo indica que ya existían títulos de simulación agrícola antes de \"Disney Dreamlight Valley\" y que seguirán publicándose en el futuro. Presenta una selección de juegos que ofrecen una jugabilidad rural comparable, con énfasis en la mejora del hogar y la construcción de comunidad en lugar de la acción constante.\n\nStardew Valley se menciona como referencia para los juegos modernos de simulación agrícola. Lanzado en 2016, el título ha sido portado a prácticamente todas las plataformas principales. El jugador hereda una granja en mal estado en una comunidad costera, trabaja para restaurarla, interactúa con los residentes locales y puede continuar actividades después de completar la historia principal. Se describe como un juego indie que rinde homenaje a los anteriores Harvest Moon, utiliza gráficos pixelados y música bucólica, y contribuyó al resurgimiento del género."
+      }
+    },
     {
       "id": "eb9fbb6acf630374e37442f89043aa3e",
       "tag": "NEWS",
