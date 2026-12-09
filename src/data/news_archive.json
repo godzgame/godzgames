@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-08T17:57:54.990Z",
+  "lastUpdated": "2026-12-09T03:35:19.609Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "442211c7b14f3b257c892a2d34a7b8df",
+      "tag": "NEWS",
+      "slug": "destacados-de-los-videojuegos-en-2026-incluyen-el-lanzamiento-de-gta-6-y-nuevo-titulo-de-bond",
+      "url": "https://www.godzgames.com/noticias/destacados-de-los-videojuegos-en-2026-incluyen-el-lanzamiento-de-gta-6-y-nuevo-titulo-de-bond/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796752663180_207.jpg",
+      "link": "https://www.bbc.com/news/articles/cwm25d75l8gro",
+      "en": {
+        "title": "2026 Gaming Highlights Include GTA 6 Launch and New Bond Title",
+        "description": "Grand Theft Auto 6, which recorded the largest entertainment launch in history last month, was a major focus of discussion in 2026, though it was n...",
+        "fullContent": "Grand Theft Auto 6, which recorded the largest entertainment launch in history last month, was a major focus of discussion in 2026, though it was not the sole notable event of the year. Over the past twelve months, the industry released a mix of blockbuster titles and independent projects, with some meeting expectations and others falling short of anticipated performance.\n\nThe 1997 release GoldenEye is described as a true gaming classic, while the 1999 title Tomorrow Never Dies is noted as largely forgettable. Bond games have been produced since the 1980s; after the disappointment of 2012's 007 Legends, there was a fourteen‑year interval before the release of 007 First Light, developed by the team behind the Hitman series."
+      },
+      "es": {
+        "title": "Destacados de los videojuegos en 2026 incluyen el lanzamiento de GTA 6 y nuevo título de Bond",
+        "description": "Grand Theft Auto 6, que alcanzó el mayor lanzamiento de entretenimiento de la historia el mes pasado, fue un tema central de conversación en 2026, ...",
+        "fullContent": "Grand Theft Auto 6, que alcanzó el mayor lanzamiento de entretenimiento de la historia el mes pasado, fue un tema central de conversación en 2026, aunque no fue el único acontecimiento notable del año. En los últimos doce meses, la industria presentó una combinación de títulos de gran presupuesto y proyectos independientes, con algunos cumpliendo las expectativas y otros sin alcanzarlas.\n\nEl juego de 1997 GoldenEye es considerado un verdadero clásico de los videojuegos, mientras que el título de 1999 Tomorrow Never Dies se describe como en gran medida olvidable. Los juegos de Bond se producen desde la década de 1980; tras la decepción de 007 Legends de 2012, hubo un intervalo de catorce años antes del lanzamiento de 007 First Light, desarrollado por el equipo responsable de la serie Hitman."
+      }
+    },
+    {
+      "id": "8df80d268241647e57b48a0b1231edb9",
+      "tag": "NEWS",
+      "slug": "lanzamiento-de-grand-theft-auto-vi-coincide-con-record-de-audiencia-de-la-nfl-en-accion-de-gracias",
+      "url": "https://www.godzgames.com/noticias/lanzamiento-de-grand-theft-auto-vi-coincide-con-record-de-audiencia-de-la-nfl-en-accion-de-gracias/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796752668949_683.jpg",
+      "link": "https://awfulannouncing.com/gaming/grand-theft-auto-vi-nfl-ratings.html",
+      "en": {
+        "title": "Grand Theft Auto VI launch coincides with record NFL Thanksgiving viewership",
+        "description": "The release of Grand Theft Auto VI, described as the biggest event in modern video games and a project over a decade in development, generated $3.7...",
+        "fullContent": "The release of Grand Theft Auto VI, described as the biggest event in modern video games and a project over a decade in development, generated $3.79 billion in sales on its first day and received a 99 score on Metacritic. The game is set in the open world of Leonida and offers a range of activities, including main storyline missions, side quests, fishing, wildlife observation, health‑focused gameplay, and high‑wanted‑level challenges, among others.\n\nAccording to the source, the cultural impact of Grand Theft Auto VI extended to the National Football League, where the Thanksgiving Day schedule recorded a historic level of viewership and featured three games decided in the final seconds. The source suggests that the presence of the game contributed to the viewership outcome."
+      },
+      "es": {
+        "title": "Lanzamiento de Grand Theft Auto VI coincide con récord de audiencia de la NFL en Acción de Gracias",
+        "description": "El lanzamiento de Grand Theft Auto VI, descrito como el mayor evento en los videojuegos modernos y un proyecto de más de una década, generó 3.790 m...",
+        "fullContent": "El lanzamiento de Grand Theft Auto VI, descrito como el mayor evento en los videojuegos modernos y un proyecto de más de una década, generó 3.790 millones de dólares en ventas el primer día y obtuvo una puntuación de 99 en Metacritic. El juego se desarrolla en el mundo abierto de Leonida y brinda una variedad de actividades, que incluyen misiones de la historia principal, misiones secundarias, pesca, observación de fauna, jugabilidad centrada en salud y desafíos de alto nivel de búsqueda, entre otras.\n\nSegún la fuente, el impacto cultural de Grand Theft Auto VI se extendió a la National Football League, donde la programación del Día de Acción de Gracias registró un nivel histórico de audiencia y presentó tres partidos decididos en los últimos segundos. La fuente indica que la presencia del juego contribuyó al resultado de la audiencia."
+      }
+    },
+    {
+      "id": "7c3ab32e037a393505d5d9926cf7f84e",
+      "tag": "NEWS",
+      "slug": "riot-se-asocia-con-twin-atlas-para-lanzar-dos-juegos-de-roblox-inspirados-en-league-of-legends-y-teamfight-tactics",
+      "url": "https://www.godzgames.com/noticias/riot-se-asocia-con-twin-atlas-para-lanzar-dos-juegos-de-roblox-inspirados-en-league-of-legends-y-teamfight-tactics/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796752672635_505.jpg",
+      "link": "https://www.riotgames.com/en/news/league-tft-roblox-games",
+      "en": {
+        "title": "Riot Partners with Twin Atlas to Launch Two Roblox Games Inspired by League of Legends and Teamfight Tactics",
+        "description": "Riot Games announced a partnership with Twin Atlas, a Roblox development studio, to create two new Roblox experiences based on its League of Legend...",
+        "fullContent": "Riot Games announced a partnership with Twin Atlas, a Roblox development studio, to create two new Roblox experiences based on its League of Legends and Teamfight Tactics franchises. The titles are \"League of Legends: Wreck the Nexus\" and \"Teamfight Tactics: Spatula Smackdown.\" \n\nThe collaboration originated after Riot representative Noxy met the Twin Atlas team at the Roblox Developers Conference, leading to a joint effort in which a small group of Riot staff provided creative feedback to align the games with the original properties while adapting them to the Roblox platform. \"Wreck the Nexus\" focuses on champion abilities and team fights, whereas \"Spatula Smackdown\" incorporates the team‑building mechanics of TFT with additional gameplay elements. \n\nRiot stated that no long‑term commitments have been made regarding the future of the two experiences and that they will observe how Roblox players respond. The releases are presented as an option for players familiar with League or TFT to share related content with friends or family who play Roblox."
+      },
+      "es": {
+        "title": "Riot se asocia con Twin Atlas para lanzar dos juegos de Roblox inspirados en League of Legends y Teamfight Tactics",
+        "description": "Riot Games anunció una asociación con Twin Atlas, un estudio de desarrollo para Roblox, para crear dos nuevas experiencias en la plataforma basadas...",
+        "fullContent": "Riot Games anunció una asociación con Twin Atlas, un estudio de desarrollo para Roblox, para crear dos nuevas experiencias en la plataforma basadas en sus franquicias League of Legends y Teamfight Tactics. Los títulos son \"League of Legends: Wreck the Nexus\" y \"Teamfight Tactics: Spatula Smackdown\". \n\nLa colaboración surgió después de que el representante de Riot, Noxy, se reuniera con el equipo de Twin Atlas en la Roblox Developers Conference, lo que dio lugar a un trabajo conjunto en el que un pequeño grupo de empleados de Riot aportó retroalimentación creativa para adaptar los juegos a Roblox manteniendo la esencia de los títulos originales. \"Wreck the Nexus\" se centra en habilidades de campeones y combates en equipo, mientras que \"Spatula Smackdown\" incorpora la mecánica de construcción de equipos de TFT con elementos adicionales. \n\nRiot indicó que no se han tomado decisiones a largo plazo sobre el futuro de estas experiencias y que observará la reacción de los jugadores de Roblox. Los lanzamientos se presentan como una opción para que los jugadores familiarizados con League o TFT compartan contenido relacionado con amigos o familiares que utilizan Roblox."
+      }
+    },
+    {
+      "id": "eea14bf4404d050df99b29d6f38d0da0",
+      "tag": "NEWS",
+      "slug": "twitch-nombra-a-stephen-gillett-como-ceo-y-menciona-su-experiencia-en-videojuegos",
+      "url": "https://www.godzgames.com/noticias/twitch-nombra-a-stephen-gillett-como-ceo-y-menciona-su-experiencia-en-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796752674927_123.jpg",
+      "link": "https://fortune.com/2026/12/08/twitch-incoming-ceo-stephen-gillett-playing-video-games-taught-valuable-skills-business-straight-out-of-elon-musk-playbook/",
+      "en": {
+        "title": "Twitch appoints Stephen Gillett as CEO, references gaming background",
+        "description": "Twitch announced that Stephen Gillett will assume the role of chief executive officer in January. In a statement, Gillett referred to his experienc...",
+        "fullContent": "Twitch announced that Stephen Gillett will assume the role of chief executive officer in January. In a statement, Gillett referred to his experience with video games as a source of skills that contributed to his professional development, noting a progression from an early career in information technology to a position as one of the youngest chief information officers at a Fortune 500 company.\n\nGillett’s personal history with games spans four decades, beginning with titles such as King’s Quest on a home computer and continuing through platforms including the Atari 2600, Xbox, PlayStation, Wii, and modern PC and online environments. He has described organizing large groups of players in World of Warcraft during his college years and indicated that a particular gaming session with an executive 25 years ago highlighted the relevance of those abilities for business leadership."
+      },
+      "es": {
+        "title": "Twitch nombra a Stephen Gillett como CEO y menciona su experiencia en videojuegos",
+        "description": "Twitch comunicó que Stephen Gillett asumirá la posición de director ejecutivo en enero. En una declaración, Gillett señaló que la práctica de los v...",
+        "fullContent": "Twitch comunicó que Stephen Gillett asumirá la posición de director ejecutivo en enero. En una declaración, Gillett señaló que la práctica de los videojuegos le proporcionó habilidades que influyeron en su desarrollo profesional, describiendo su trayectoria desde un puesto inicial en tecnología de la información hasta convertirse en uno de los directores de información más jóvenes de una empresa Fortune 500.\n\nGillett relata una afición a los juegos que abarca cuatro décadas, iniciándose con títulos como King’s Quest en una computadora doméstica y continuando con consolas como Atari 2600, Xbox, PlayStation, Wii, así como con juegos de PC y entornos en línea actuales. Menciona que, durante la universidad, organizó a cientos de jugadores en World of Warcraft y que una sesión de juego frente a un ejecutivo, ocurrida hace 25 años, le mostró la aplicabilidad de esas competencias en el ámbito empresarial."
+      }
+    },
     {
       "id": "8d69f650685923a88bc48e6e14669158",
       "tag": "NEWS",
