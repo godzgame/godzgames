@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-09T03:35:19.609Z",
+  "lastUpdated": "2026-12-09T20:22:15.209Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "52a6fe1b5421d2b6a60f77b07837a2b5",
+      "tag": "NEWS",
+      "slug": "bafta-afirma-que-el-uso-de-ia-generativa-no-descalificara-juegos-de-sus-premios",
+      "url": "https://www.godzgames.com/noticias/bafta-afirma-que-el-uso-de-ia-generativa-no-descalificara-juegos-de-sus-premios/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796787308978_963.jpg",
+      "link": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+      "en": {
+        "title": "BAFTA Says Use of Generative AI Will Not Disqualify Games From Awards",
+        "description": "In an interview with Video Game Chronicles, Charu Desodt, chair of the BAFTA Games committee, explained that BAFTA will not deem games ineligible f...",
+        "fullContent": "In an interview with Video Game Chronicles, Charu Desodt, chair of the BAFTA Games committee, explained that BAFTA will not deem games ineligible for its awards solely because they incorporate generative AI during development. Desodt noted that AI encompasses a broad range of technologies and that BAFTA’s evaluation criteria remain focused on excellence, specifically the human contribution to originating, shaping, and creating the work.\n\nWhen asked whether BAFTA would impose a blanket ban on titles that disclose the use of generative AI, Desodt reiterated that the emphasis is on the human role in the origination, realization, and shaping of the final product. He added that BAFTA, as the arbiter of category eligibility, may request additional information from developers when necessary.\n\nSeparately, members of the Independent Games Festival jury announced that they will abstain from voting for any game that employs generative AI in any capacity, following the disclosure that the developers of the indie title Big Walk used large language models sparingly to address technical challenges and bugs."
+      },
+      "es": {
+        "title": "BAFTA afirma que el uso de IA generativa no descalificará juegos de sus premios",
+        "description": "En una entrevista concedida a Video Game Chronicles, Charu Desodt, presidente del comité de juegos de BAFTA, explicó que la organización no conside...",
+        "fullContent": "En una entrevista concedida a Video Game Chronicles, Charu Desodt, presidente del comité de juegos de BAFTA, explicó que la organización no considerará que un juego sea inelegible para sus premios únicamente por el uso de IA generativa durante su desarrollo. Desodt señaló que la IA abarca una amplia variedad de tecnologías y que los criterios de evaluación de BAFTA siguen centrados en la excelencia, en particular en la contribución humana al origen, la configuración y la creación del trabajo.\n\nAl ser preguntado si BAFTA impondría una prohibición general a los títulos que declararan el uso de IA generativa, Desodt reiteró que el énfasis está en el papel humano en la generación, realización y modelado del producto final. Añadió que BAFTA, como autoridad de elegibilidad de categorías, puede solicitar información adicional a los desarrolladores cuando lo estime necesario.\n\nPor otro lado, miembros del jurado del Independent Games Festival anunciaron que no votarán por ningún juego que utilice IA generativa en cualquier capacidad, tras la revelación de que los creadores del título indie Big Walk emplearon modelos de lenguaje grande de forma limitada para resolver desafíos técnicos y errores."
+      }
+    },
+    {
+      "id": "e77b6d20d24d7729d1a0633c9455faf2",
+      "tag": "NEWS",
+      "slug": "gina-prince-bythewood-adaptara-la-serie-de-tv-de-south-of-midnight-para-higher-ground",
+      "url": "https://www.godzgames.com/noticias/gina-prince-bythewood-adaptara-la-serie-de-tv-de-south-of-midnight-para-higher-ground/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796787314278_361.jpg",
+      "link": "https://variety.com/2026/tv/news/south-of-midnight-tv-series-gina-prince-bythewood-obamas-1236968622/",
+      "en": {
+        "title": "Gina Prince-Bythewood to Adapt “South of Midnight” Video Game into TV Series for Higher Ground",
+        "description": "Filmmaker Gina Prince-Bythewood will serve as executive producer and adapter for a television series based on the Southern Gothic fantasy video gam...",
+        "fullContent": "Filmmaker Gina Prince-Bythewood will serve as executive producer and adapter for a television series based on the Southern Gothic fantasy video game “South of Midnight.” The project is being developed for Higher Ground, the production company founded by Michelle and Barack Obama, with Prince-Bythewood working alongside comic‑book writer Greg Rucka.\n\nThe series will follow the game’s protagonist, a young Black character named Hazel, as she moves through a version of the American Deep South infused with folklore, mythology and magic. Higher Ground TV chief Jessie Dicovitsky is attached as producer, while Francie Calfo will produce for Undisputed Cinema, the company of Reggie Rock Bythewood and Prince-Bythewood.\n\n“South of Midnight” was released in 2025 as an Xbox and PC exclusive, later expanding to PlayStation 5 and Nintendo Switch 2. The title has received a Peabody Award in the Interactive category, Best New Intellectual Property at the 2026 BAFTA Games Awards, Game of the Year from the Canadian Games Awards, and nominations from The Game Awards, the D.I.C.E. Awards and other ceremonies. Prince-Bythewood’s previous credits include the films “Love & Basketball,” “The Secret Life of Bees,” “Beyond the Lights,” “The Old Guard,” “The Woman King,” and television series such as “Genius: MLK/X,” “Women of the Movement,” “Shots Fired,” and “Marvel’s Cloak & Dagger.”"
+      },
+      "es": {
+        "title": "Gina Prince-Bythewood adaptará la serie de TV de “South of Midnight” para Higher Ground",
+        "description": "La directora Gina Prince-Bythewood ejercerá la función de productora ejecutiva y adaptadora de una serie de televisión basada en el videojuego de f...",
+        "fullContent": "La directora Gina Prince-Bythewood ejercerá la función de productora ejecutiva y adaptadora de una serie de televisión basada en el videojuego de fantasía Southern Gothic “South of Midnight”. El proyecto se está desarrollando para Higher Ground, la compañía de producción fundada por Michelle y Barack Obama, y cuenta con la colaboración del escritor de cómics Greg Rucka.\n\nLa serie seguirá a la protagonista del juego, una joven negra llamada Hazel, mientras recorre una versión del sur profundo de Estados Unidos impregnada de folclore, mitología y magia. Jessie Dicovitsky, directora de Higher Ground TV, producirá la serie, mientras Francie Calfo lo hará para Undisputed Cinema, la productora de Reggie Rock Bythewood y Prince-Bythewood.\n\n“South of Midnight” se lanzó en 2025 como exclusivo para Xbox y PC y, posteriormente, se amplió a PlayStation 5 y Nintendo Switch 2. El título ha recibido un Premio Peabody en la categoría Interactiva, el premio a Mejor Nueva Propiedad Intelectual en los BAFTA Games Awards 2026, el Game of the Year de los Canadian Games Awards y nominaciones en The Game Awards, los D.I.C.E. Awards y otros eventos. Entre los créditos anteriores de Prince-Bythewood se encuentran las películas “Love & Basketball”, “The Secret Life of Bees”, “Beyond the Lights”, “The Old Guard”, “The Woman King” y series de televisión como “Genius: MLK/X”, “Women of the Movement”, “Shots Fired” y “Marvel’s Cloak & Dagger”."
+      }
+    },
+    {
+      "id": "fa5057b6e6bf9c369e1094c005cd8cc9",
+      "tag": "NEWS",
+      "slug": "rockstar-habla-de-posibles-expansiones-laterales-para-gta-6",
+      "url": "https://www.godzgames.com/noticias/rockstar-habla-de-posibles-expansiones-laterales-para-gta-6/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796787316958_498.jpg",
+      "link": "https://www.pcmag.com/news/whats-next-for-gta-6-my-dream-dlc-wishlist",
+      "en": {
+        "title": "Rockstar Discusses Potential Sideways Expansions for GTA 6",
+        "description": "The author reports that, after completing the main storyline, they have begun replaying Grand Theft Auto VI from the beginning, noting that differe...",
+        "fullContent": "The author reports that, after completing the main storyline, they have begun replaying Grand Theft Auto VI from the beginning, noting that different choices create a distinct experience. The game, which has been in development for more than ten years, is described as extensive, with players reportedly spending hundreds of hours exploring its map. Anticipated releases for additional platforms, including PC, are mentioned, as well as expectations for an online mode.\n\nDuring the Pablo Torre Finds Out podcast, journalist Jason Schreier conveyed that Rockstar intends to add new content through what he termed “sideways expansions,” which could include single‑player downloadable content. The article references the game's current price range of $80 to $100 and cites a specific in‑game location, Merlin’s Palace Casino, that is presently inaccessible. Rockstar’s statement that gambling could affect the game's economy is noted, and the possibility of future DLC addressing this is mentioned. The setting of GTA 6 is identified as the fictional state of Leonida, modeled after Florida."
+      },
+      "es": {
+        "title": "Rockstar habla de posibles expansiones laterales para GTA 6",
+        "description": "El autor indica que, tras terminar la historia principal, ha comenzado a volver a jugar Grand Theft Auto VI desde el principio, observando que deci...",
+        "fullContent": "El autor indica que, tras terminar la historia principal, ha comenzado a volver a jugar Grand Theft Auto VI desde el principio, observando que decisiones distintas generan una experiencia diferente. El juego, que ha estado en desarrollo durante más de una década, se describe como extenso, con jugadores que dedican cientos de horas a explorar su mapa. Se menciona la llegada prevista a plataformas adicionales, entre ellas PC, y la expectativa de un modo online.\n\nEn el podcast Pablo Torre Finds Out, el periodista Jason Schreier informó que Rockstar planea añadir nuevo contenido mediante lo que denominó “expansiones laterales”, lo que podría incluir contenido descargable para el modo historia. El artículo señala el rango de precio actual del juego, entre 80 y 100 dólares, y menciona una ubicación dentro del juego, el casino Merlin’s Palace, que actualmente no es accesible. Se cita la declaración de Rockstar de que el juego de azar podría afectar la economía del título y se menciona la posibilidad de que futuras DLC aborden este aspecto. El escenario de GTA 6 se identifica como el estado ficticio de Leonida, inspirado en Florida."
+      }
+    },
+    {
+      "id": "9ff9b48f2073d4d8352bd9bad5b6cb95",
+      "tag": "NEWS",
+      "slug": "el-estatus-clasico-de-tomb-raider-esta-vinculado-a-una-ecuacion-historica",
+      "url": "https://www.godzgames.com/noticias/el-estatus-clasico-de-tomb-raider-esta-vinculado-a-una-ecuacion-historica/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796787319521_637.jpg",
+      "link": "https://www.scientificamerican.com/article/tomb-raiders-status-as-an-all-time-classic-video-game-owes-itself-to-this-equation/",
+      "en": {
+        "title": "Tomb Raider's classic status linked to historical equation",
+        "description": "The article, published by the Proof Positive newsletter, notes that a mathematician inscribed an equation on a bridge in 1843, and that more than a...",
+        "fullContent": "The article, published by the Proof Positive newsletter, notes that a mathematician inscribed an equation on a bridge in 1843, and that more than a century later the equation contributed to the development of the video game Tomb Raeider. The piece identifies the game as having been first released in 1996 and centers on the adventures of archaeologist Lara Croft. By contemporary standards the graphics are described as pixelated and the character movements as occasionally jerky.\n\nAccording to the source, the game was regarded in the 1990s as a high‑end title because it allowed the player to navigate a three‑dimensional environment rather than a flat plane. From a technical standpoint, the article states that Tomb Raeider was among the first games to implement quaternions, a number system discovered by mathematician and physicist William Rowan Hamilton.\n\nThe article also includes a notice inviting readers to subscribe to the newsletter and support its journalism."
+      },
+      "es": {
+        "title": "El estatus clásico de Tomb Raider está vinculado a una ecuación histórica",
+        "description": "El artículo, publicado por el boletín Proof Positive, indica que un matemático grabó una ecuación en el lateral de un puente en 1843 y que, más de ...",
+        "fullContent": "El artículo, publicado por el boletín Proof Positive, indica que un matemático grabó una ecuación en el lateral de un puente en 1843 y que, más de un siglo después, esa ecuación contribuyó al desarrollo del videojuego Tomb Raeider. Señala que el juego se lanzó por primera vez en 1996 y se centra en las aventuras de la arqueóloga Lara Croft. Según el texto, los gráficos son descritos como pixelados y los movimientos del personaje como a veces entrecortados según los estándares actuales.\n\nDe acuerdo con la fuente, el juego era considerado en la década de 1990 como un título de alta gama porque permitía al jugador desplazarse por un entorno tridimensional en lugar de una superficie plana. Desde el punto de vista técnico, el artículo menciona que Tomb Raeider fue uno de los primeros juegos en incorporar cuaterniones, un sistema numérico descubierto por el matemático y físico William Rowan Hamilton.\n\nEl artículo también contiene una invitación a suscribirse al boletín y apoyar su labor periodística."
+      }
+    },
     {
       "id": "442211c7b14f3b257c892a2d34a7b8df",
       "tag": "NEWS",
