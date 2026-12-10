@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-09T20:22:15.209Z",
+  "lastUpdated": "2026-12-10T13:58:19.460Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "3552d7499f7885a1d93e205cbb9fd3b1",
+      "tag": "NEWS",
+      "slug": "comisionado-de-la-nba-adam-silver-dice-que-el-detalle-de-gta6-podria-influir-en-futuras-transmisiones",
+      "url": "https://www.godzgames.com/noticias/comisionado-de-la-nba-adam-silver-dice-que-el-detalle-de-gta6-podria-influir-en-futuras-transmisiones/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796847725270_603.jpg",
+      "link": "https://sports.yahoo.com/nba/article/adam-silver-says-hes-thinking-about-how-gta6s-success-could-influence-future-nba-broadcasts-163125956.html",
+      "en": {
+        "title": "NBA Commissioner Adam Silver Says GTA6's Detail May Influence Future Broadcasts",
+        "description": "Grand Theft Auto VI was released less than a month ago and, according to the original report, generated close to $4 billion in profit on its first ...",
+        "fullContent": "Grand Theft Auto VI was released less than a month ago and, according to the original report, generated close to $4 billion in profit on its first day and received a near‑perfect critical rating, making it one of the few video games to break traditional sales containment limits.\n\nDuring an appearance at the Paley Center for Media in New York, NBA commissioner Adam Silver said he is observing the game and its level of detail to consider how similar techniques could be applied to future NBA broadcasts. Silver noted that while broadcast technology has improved in clarity, the overall production approach has remained largely unchanged for decades. He referenced the ability of GTA6 to place a fan in various positions within an arena—such as the stands, the bench, the locker room, or a huddle—and suggested this flexibility could inform new fan experiences.\n\nSilver's remarks were reported by Basketnews.com. The original article also mentioned a TikTok video that highlighted the game's realism, noting the detailed representation of in‑game environments."
+      },
+      "es": {
+        "title": "Comisionado de la NBA Adam Silver dice que el detalle de GTA6 podría influir en futuras transmisiones",
+        "description": "Grand Theft Auto VI se lanzó hace menos de un mes y, según el informe original, generó cerca de 4 mil millones de dólares en ganancias el día de su...",
+        "fullContent": "Grand Theft Auto VI se lanzó hace menos de un mes y, según el informe original, generó cerca de 4 mil millones de dólares en ganancias el día de su lanzamiento y recibió una calificación crítica casi perfecta, convirtiéndose en uno de los pocos videojuegos en romper los límites tradicionales de ventas.\n\nEn una intervención en el Paley Center for Media de Nueva York, el comisionado de la NBA, Adam Silver, declaró que está siguiendo el juego y su nivel de detalle para analizar cómo esas técnicas podrían aplicarse a futuras transmisiones de la NBA. Silver señaló que, aunque la tecnología de transmisión ha mejorado en claridad, el enfoque general de producción se ha mantenido prácticamente sin cambios durante décadas. Comentó la capacidad de GTA6 para situar a un fanático en diferentes ubicaciones dentro de una arena—las gradas, el banquillo, el vestuario o una reunión—y sugirió que esa flexibilidad podría inspirar nuevas experiencias para los espectadores.\n\nLos comentarios de Silver fueron reportados por Basketnews.com. El artículo original también hizo referencia a un video de TikTok que resaltó el realismo del juego, destacando la representación detallada de los entornos dentro del título."
+      }
+    },
+    {
+      "id": "0bb2d1568fd81a513d3987c2dd86ede8",
+      "tag": "NEWS",
+      "slug": "twin-peaks-the-game-anunciado-en-desarrollo-con-participacion-del-legado-de-david-lynch",
+      "url": "https://www.godzgames.com/noticias/twin-peaks-the-game-anunciado-en-desarrollo-con-participacion-del-legado-de-david-lynch/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796847730389_94.jpg",
+      "link": "https://gameinformer.com/2026/12/09/twin-peaks-the-game-is-in-development-with-assistance-from-david-lynchs-estate",
+      "en": {
+        "title": "Twin Peaks: The Game announced for development with David Lynch estate involvement",
+        "description": "During the Day of the Devs live stream, Observer Interactive revealed a new project titled Twin Peaks: The Game. The title is being co‑developed wi...",
+        "fullContent": "During the Day of the Devs live stream, Observer Interactive revealed a new project titled Twin Peaks: The Game. The title is being co‑developed with PM Studios, Paramount Game Studios and the estate of David Lynch, with the stated aim of remaining faithful to the television series. The narrative is set between the second and third seasons, focusing on Agent Dale Cooper's experience inside the Black Lodge and his efforts to understand the events surrounding him and Laura Palmer.\n\nThe developers indicated that the game will feature representations of the entire television cast, estimated to exceed thirty characters, and will allow players to explore locations such as Big Ed's Gas Farm and One‑Eyed Jack's in downtown Twin Peaks. The reveal trailer did not show combat, though the team cited Resident Evil and Dino Crisis as inspirations. Visuals are presented in a 32‑bit style reminiscent of late‑1990s PlayStation and PC titles, and gameplay appears to emphasize adventure elements, including the collection and analysis of clues.\n\nAccording to Observer Interactive, sections termed \"Red Rooms\" will transport players into the Black Lodge, with each level drawing on different genres and incorporating obstacles, puzzles, or combat against shadowy entities. Each segment will have a distinct aesthetic, ranging from conventional to abstract. No release date has been announced."
+      },
+      "es": {
+        "title": "Twin Peaks: The Game anunciado en desarrollo con participación del legado de David Lynch",
+        "description": "En la transmisión de Day of the Devs, Observer Interactive presentó un nuevo proyecto llamado Twin Peaks: The Game. El juego se está desarrollando ...",
+        "fullContent": "En la transmisión de Day of the Devs, Observer Interactive presentó un nuevo proyecto llamado Twin Peaks: The Game. El juego se está desarrollando en colaboración con PM Studios, Paramount Game Studios y el legado de David Lynch, con el objetivo declarado de mantenerse fiel a la serie de televisión. La historia se sitúa entre la segunda y la tercera temporada, centrada en la experiencia del agente Dale Cooper dentro del Black Lodge y su intento de comprender los sucesos que involucran a él y a Laura Palmer.\n\nLos desarrolladores indicaron que el juego incluirá representaciones de todo el elenco de la serie, estimado en más de treinta personajes, y permitirá a los jugadores explorar lugares como Big Ed's Gas Farm y One‑Eyed Jack's en el centro de Twin Peaks. El tráiler de presentación no mostró combate, aunque el equipo mencionó a Resident Evil y Dino Crisis como referencias. Los gráficos se presentan en un estilo de 32 bits que recuerda a los títulos de PlayStation y PC de finales de los años noventa, y la jugabilidad parece centrarse en elementos de aventura, como la recolección y el análisis de pistas.\n\nObserver Interactive explicó que secciones denominadas \"Red Rooms\" trasladarán a los jugadores al Black Lodge, y que cada nivel adoptará distintos géneros, incorporando obstáculos, rompecabezas o enfrentamientos contra entidades sombrías. Cada segmento poseerá una estética propia, que variará entre lo convencional y lo abstracto. No se ha anunciado una fecha de lanzamiento."
+      }
+    },
+    {
+      "id": "1f0da1cbca54621c84b496ef99e0ed53",
+      "tag": "NEWS",
+      "slug": "juego-twin-peaks-confirmado-en-la-presentacion-day-of-the-devs-junto-a-otros-titulos-indie",
+      "url": "https://www.godzgames.com/noticias/juego-twin-peaks-confirmado-en-la-presentacion-day-of-the-devs-junto-a-otros-titulos-indie/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796847733093_952.jpg",
+      "link": "https://kotaku.com/a-very-90s-looking-twin-peaks-video-game-an-14-other-cool-indie-games-we-just-saw-2001002071",
+      "en": {
+        "title": "Twin Peaks Game Confirmed at Day of the Devs Showcase Alongside Other Indie Titles",
+        "description": "Earlier this year a leak of Steam achievement data referenced a title simply named Twin Peaks, but no additional details were available at the time...",
+        "fullContent": "Earlier this year a leak of Steam achievement data referenced a title simply named Twin Peaks, but no additional details were available at the time. The game was later presented at the Day of the Devs showcase, confirming its development by Observer Interactive, a UK‑based studio, with publishing handled by PM Studios and Paramount Games.\n\nTwin Peaks is set between the second and third seasons of the television series and follows Agent Dale Cooper as he navigates the Black Lodge. The presentation indicated that the full cast will reprise their roles, and that players will encounter locations such as Big Ed’s Gas Farm and One‑Eyed Jacks through the Black Lodge’s illusionary environments. While the core gameplay appears to be point‑and‑click detective work, the “Red Rooms” sections are described as drawing from multiple game genres and may include combat or puzzle elements. The visual style is intended to emulate a 32‑bit aesthetic. The title is slated for release on Steam, Epic Games Store, Xbox, PlayStation 5 and the upcoming Switch 2, though no launch window has been announced.\n\nThe showcase also featured a number of other indie projects. Among them, a new title from the creators of Alba: A Wildlife Adventure and Monument Valley places the player in the role of an owl flying over a French village, allowing interaction with objects and animals. This game is planned for PC and console platforms, but a specific release date has not been provided. Additional announcements included the first project from an Italian indie developer, though further details were not disclosed in the broadcast."
+      },
+      "es": {
+        "title": "Juego Twin Peaks confirmado en la presentación Day of the Devs junto a otros títulos indie",
+        "description": "A principios de año se filtró información de logros de Steam que mencionaba un título llamado Twin Peaks sin ofrecer más datos. El juego fue presen...",
+        "fullContent": "A principios de año se filtró información de logros de Steam que mencionaba un título llamado Twin Peaks sin ofrecer más datos. El juego fue presentado posteriormente en el evento Day of the Devs, confirmando su desarrollo por Observer Interactive, un estudio con sede en el Reino Unido, y su publicación a cargo de PM Studios y Paramount Games.\n\nTwin Peaks se sitúa entre la segunda y tercera temporada de la serie de televisión y sigue al agente Dale Cooper mientras se encuentra atrapado en el Black Lodge. La presentación indicó que el elenco completo de la serie volverá a participar y que los jugadores podrán visitar lugares como Big Ed’s Gas Farm y One‑Eyed Jacks a través de las ilusiones del Black Lodge. La mecánica principal parece ser de detective point‑and‑click, mientras que las secciones denominadas “Red Rooms” están diseñadas para incorporar elementos de distintos géneros de juego, incluidos combate y puzles. El estilo visual se inspira en la estética de 32 bits. El título se lanzará en Steam, Epic Games Store, Xbox, PlayStation 5 y la próxima Switch 2, aunque aún no se ha anunciado una fecha de salida.\n\nDurante la misma presentación se mostraron varios proyectos indie adicionales. Uno de ellos, creado por los desarrolladores de Alba: A Wildlife Adventure y Monument Valley, coloca al jugador en el papel de un búho que sobrevuela una pequeña localidad francesa y permite recoger objetos y animales. Este juego está previsto para PC y consolas, pero tampoco cuenta con una ventana de lanzamiento definida. También se anunció el primer proyecto de un estudio indie italiano, sin proporcionar más información al respecto."
+      }
+    },
+    {
+      "id": "fa146e2fdfc5fa3e8c6c9d4d08fc81e3",
+      "tag": "NEWS",
+      "slug": "playstation-wrapup-2026-se-lanza-esta-semana-y-estara-disponible-globalmente-hasta-el-8-de-enero",
+      "url": "https://www.godzgames.com/noticias/playstation-wrapup-2026-se-lanza-esta-semana-y-estara-disponible-globalmente-hasta-el-8-de-enero/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796847735125_723.jpg",
+      "link": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
+      "en": {
+        "title": "PlayStation Wrap-Up 2026 launches this week, available globally until January 8",
+        "description": "Sony Interactive Entertainment is rolling out the PlayStation 2026 Wrap‑Up experience this week, with a regional rollout that will be completed ove...",
+        "fullContent": "Sony Interactive Entertainment is rolling out the PlayStation 2026 Wrap‑Up experience this week, with a regional rollout that will be completed over the next several days. The service is accessible to players on PS5 and PS4 consoles from the launch date in each region until January 8, and it presents a summary of individual gameplay, trophy history, and community statistics for the year.\n\nThe Wrap‑Up includes data such as the most‑played games and genres, total hours spent in single‑player and multiplayer titles, the DualSense controller used most frequently, PlayStation Plus playlists, trophy milestones, and the growth of a player’s game library. Additional features highlight community metrics from major releases of 2026 and a Top Games Hall of Fame that lists a user’s top titles each year back to 2019. Users who complete the experience can claim a themed avatar and a summary card; an example of a 2026 summary is provided by the source."
+      },
+      "es": {
+        "title": "PlayStation Wrap‑Up 2026 se lanza esta semana y estará disponible globalmente hasta el 8 de enero",
+        "description": "Sony Interactive Entertainment ha iniciado el despliegue de la experiencia PlayStation 2026 Wrap‑Up esta semana, con una agenda de lanzamiento que ...",
+        "fullContent": "Sony Interactive Entertainment ha iniciado el despliegue de la experiencia PlayStation 2026 Wrap‑Up esta semana, con una agenda de lanzamiento que se completará en los próximos días en distintas regiones. La herramienta está disponible para usuarios de PS5 y PS4 desde la fecha de apertura en cada zona y permanecerá accesible hasta el 8 de enero, ofreciendo un resumen del historial de juego, trofeos y estadísticas de la comunidad durante el año.\n\nEl Wrap‑Up muestra datos como los juegos y géneros más jugados, el total de horas en títulos para un solo jugador y multijugador, el controlador DualSense más utilizado, listas de reproducción de PlayStation Plus, hitos de trofeos y la expansión de la biblioteca de juegos del usuario. También incluye métricas comunitarias de los lanzamientos más relevantes de 2026 y una Sala de la Fama de los Mejores Juegos que registra los títulos principales de cada año desde 2019. Los jugadores que completen la experiencia pueden canjear un avatar temático y una tarjeta de resumen; el comunicado incluye un ejemplo de resumen del 2026."
+      }
+    },
     {
       "id": "52a6fe1b5421d2b6a60f77b07837a2b5",
       "tag": "NEWS",
