@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T09:02:46.414Z",
+  "lastUpdated": "2026-12-12T05:36:17.226Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "59b8cd21cbbed2225d6bfa87ccc81701",
+      "tag": "NEWS",
+      "slug": "revelado-remake-de-star-wars-knights-of-the-old-republic-en-los-game-awards",
+      "url": "https://www.godzgames.com/noticias/revelado-remake-de-star-wars-knights-of-the-old-republic-en-los-game-awards/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796979753327_174.jpg",
+      "link": "https://www.starwars.com/news/star-wars-knights-of-the-old-republic-remake-trailer",
+      "en": {
+        "title": "Star Wars: Knights of the Old Republic Remake Announced at Game Awards with New Trailer",
+        "description": "The remake of the single‑player role‑playing game Star Wars: Knights of the Old Republic was announced during this year's Game Awards. Saber Intera...",
+        "fullContent": "The remake of the single‑player role‑playing game Star Wars: Knights of the Old Republic was announced during this year's Game Awards. Saber Interactive, working with Lucasfilm Games, is rebuilding the title from the ground up for a high‑definition release. The presentation introduced a new trailer and confirmed that actors Jennifer Hale, Ben Starr and Alex Wilton Regan will provide voices for the player character, with Hale also returning as Bastila Shan. Additional returning voice talent includes Raphael Sbarge (Carth Onasi), Kristoffer Tabori (HK‑47), Courtenay Taylor (Juhani), Catherine Taber (Mission Vao) and Kevin Michael Richardson (Jolee).\n\nFollowing the reveal, StarWars.com conducted an exclusive interview with Saber Interactive game directors Ivan Zorkic and Uros Banjesevic. Zorkic described the original Knights of the Old Republic as a formative experience in his gaming career, noting how the game's moral choices impacted his perception of video‑game storytelling. The interview emphasized that no spoilers were included and reminded readers that the remake will allow players to make their own decisions between the light and dark sides."
+      },
+      "es": {
+        "title": "Revelado remake de Star Wars: Knights of the Old Republic en los Game Awards",
+        "description": "El remake del juego de rol para un solo jugador Star Wars: Knights of the Old Republic fue anunciado durante los Game Awards de este año. Saber Int...",
+        "fullContent": "El remake del juego de rol para un solo jugador Star Wars: Knights of the Old Republic fue anunciado durante los Game Awards de este año. Saber Interactive, en colaboración con Lucasfilm Games, está reconstruyendo el título desde cero para una versión en alta definición. La presentación incluyó un nuevo tráiler y confirmó que los actores Jennifer Hale, Ben Starr y Alex Wilton Regan interpretarán al personaje jugable, con Hale repitiendo su papel como Bastila Shan. También regresan voces de Raphael Sbarge (Carth Onasi), Kristoffer Tabori (HK‑47), Courtenay Taylor (Juhani), Catherine Taber (Mission Vao) y Kevin Michael Richardson (Jolee).\n\nPosteriormente, StarWars.com realizó una entrevista exclusiva con los directores del juego de Saber Interactive, Ivan Zorkic y Uros Banjesevic. Zorkic describió al Knights of the Old Republic original como una experiencia formativa en su vida como jugador, señalando que las decisiones morales del juego influyeron en su visión de lo que los videojuegos pueden lograr emocionalmente. La entrevista indicó que no se incluyeron spoilers y recordó a los lectores que el remake permitirá a los jugadores elegir entre la luz y la oscuridad."
+      }
+    },
+    {
+      "id": "36dadef40fb942750a4fbd55eeb0156a",
+      "tag": "NEWS",
+      "slug": "lady-gaga-anuncia-nuevo-personaje-de-the-witcher-iv-en-los-game-awards",
+      "url": "https://www.godzgames.com/noticias/lady-gaga-anuncia-nuevo-personaje-de-the-witcher-iv-en-los-game-awards/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796979760414_538.jpg",
+      "link": "https://deadline.com/2026/12/lady-gaga-reveals-the-witcher-4-role-game-awards-1237247638/",
+      "en": {
+        "title": "Lady Gaga Announces New Witcher IV Character During Game Awards",
+        "description": "During Thursday's Game Awards at the Peacock Theater in Los Angeles, Lady Gaga made a surprise on‑stage appearance to introduce a new character for...",
+        "fullContent": "During Thursday's Game Awards at the Peacock Theater in Los Angeles, Lady Gaga made a surprise on‑stage appearance to introduce a new character for The Witcher IV. The character, Aurelia, is presented as the governor of Cintra in a trailer released during the event.\n\nGaga described Aurelia as a \"bold and powerful ruler with exquisite fashion taste\" and noted that \"beneath this regal facade, a dark and savage monster lurks.\" She added that the tone of The Witcher IV aligns with this description.\n\nAccording to the game's official synopsis, the Conjunction of the Spheres is returning, causing magical disturbances and the appearance of new creatures across the Continent. The narrative indicates that Ciri chooses to become a professional monster slayer, and the world seeks a witcher rather than a traditional chosen one."
+      },
+      "es": {
+        "title": "Lady Gaga anuncia nuevo personaje de The Witcher IV en los Game Awards",
+        "description": "Durante los Game Awards del jueves, celebrados en el Peacock Theater de Los Ángeles, Lady Gaga realizó una aparición sorpresa en el escenario para ...",
+        "fullContent": "Durante los Game Awards del jueves, celebrados en el Peacock Theater de Los Ángeles, Lady Gaga realizó una aparición sorpresa en el escenario para presentar un nuevo personaje de The Witcher IV. El personaje, llamado Aurelia, aparece como gobernadora de Cintra en el tráiler divulgado durante el evento.\n\nGaga describió a Aurelia como \"una gobernante audaz y poderosa con un gusto exquisito por la moda\" y señaló que \"bajo esta fachada regia, se oculta un monstruo oscuro y salvaje\". Añadió que el tono de The Witcher IV coincide con esa descripción.\n\nLa sinopsis oficial del juego indica que la Conjunción de las Esferas está regresando, provocando anomalías mágicas y la aparición de nuevas criaturas en el Continente. La narrativa menciona que Ciri decide convertirse en una cazadora profesional de monstruos y que el mundo necesita un brujo en lugar de un elegido tradicional."
+      }
+    },
+    {
+      "id": "63b18fb4030ca5ebb1cb6dcb708fdb97",
+      "tag": "NEWS",
+      "slug": "cirujano-de-orlando-atribuye-experiencia-en-videojuegos-a-habilidades-en-cirugia-robotica",
+      "url": "https://www.godzgames.com/noticias/cirujano-de-orlando-atribuye-experiencia-en-videojuegos-a-habilidades-en-cirugia-robotica/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796979763710_715.jpg",
+      "link": "https://www.wftv.com/news/local/orlando-doctor-links-years-gaming-success-robotic-surgery/HGE6UXUNWFCJDGHA2KPNU734R4/",
+      "en": {
+        "title": "Orlando surgeon attributes gaming experience to robotic surgery skills",
+        "description": "Dr. Joseph Bedway, a general surgeon at Orlando Health Sebastian River Hospital in Sebastian, Florida, plays video games such as Mario Kart, The Le...",
+        "fullContent": "Dr. Joseph Bedway, a general surgeon at Orlando Health Sebastian River Hospital in Sebastian, Florida, plays video games such as Mario Kart, The Legend of Zelda and Pokémon with his children and says he sees a link between those activities and his work in the operating room.\n\nBedway, who completed his 1,000th robotic‑assisted surgery this fall, began using robotic technology during his residency at Orlando Health Regional Medical Center in 2010. In robotic procedures he operates from a console, controlling instruments with hand and foot inputs while viewing the operation on a high‑definition monitor.\n\nHe explained that video games train a user to work on a screen with a controller, requiring comfort with three‑dimensional movement and an understanding of how physical motions are translated into on‑screen actions."
+      },
+      "es": {
+        "title": "Cirujano de Orlando atribuye experiencia en videojuegos a habilidades en cirugía robótica",
+        "description": "El Dr. Joseph Bedway, cirujano general del Orlando Health Sebastian River Hospital en Sebastian, Florida, juega videojuegos como Mario Kart, The Le...",
+        "fullContent": "El Dr. Joseph Bedway, cirujano general del Orlando Health Sebastian River Hospital en Sebastian, Florida, juega videojuegos como Mario Kart, The Legend of Zelda y Pokémon con sus hijos y señala que percibe una relación entre esas actividades y su trabajo en el quirófano.\n\nBedway, quien realizó su milésima cirugía asistida por robot este otoño, comenzó a utilizar la tecnología robótica durante su residencia en el Orlando Health Regional Medical Center en 2010. En los procedimientos robóticos opera desde una consola, manejando los instrumentos mediante controles manuales y de pie mientras observa la intervención en una pantalla de alta definición.\n\nEl doctor indicó que los videojuegos entrenan al usuario para trabajar frente a una pantalla con un controlador, lo que requiere comodidad al moverse en un espacio tridimensional y comprender cómo sus movimientos se traducen en acciones visibles en la pantalla."
+      }
+    },
+    {
+      "id": "b7ba74777df62cc37020547269451d7c",
+      "tag": "NEWS",
+      "slug": "remaster-de-the-simpsons-hit-run-programado-para-el-verano-de-2027",
+      "url": "https://www.godzgames.com/noticias/remaster-de-the-simpsons-hit-run-programado-para-el-verano-de-2027/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1796979766358_647.jpg",
+      "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-simpsons-hit-run-remaster-arrives-summer-2027",
+      "en": {
+        "title": "The Simpsons: Hit & Run Remaster Scheduled for Summer 2027",
+        "description": "Activision announced that a remastered version of The Simpsons: Hit & Run is planned for release in the summer of 2027. The project is being develo...",
+        "fullContent": "Activision announced that a remastered version of The Simpsons: Hit & Run is planned for release in the summer of 2027. The project is being developed by Beenox, a Canadian studio within the Activision group that has previously contributed to franchises such as Spider‑Man, Guitar Hero, Call of Duty, Tony Hawk's Pro Skater, Crash Bandicoot and Skylanders.\n\nThe remaster will keep the open‑world driving gameplay of the original while delivering updated graphics. Activision said additional details will be shared on World Simpsons Day, April 19. A trailer shown during The Game Awards featured the series' voice cast and included a cinematic that presented side‑by‑side comparisons of the original visuals and the new version.\n\nThe title will be released for PlayStation 5, Xbox Series X/S, Switch 2 and PC in the summer of 2027."
+      },
+      "es": {
+        "title": "Remaster de The Simpsons: Hit & Run programado para el verano de 2027",
+        "description": "Activision confirmó que una versión remasterizada de The Simpsons: Hit & Run está prevista para su lanzamiento en el verano de 2027. El desarrollo ...",
+        "fullContent": "Activision confirmó que una versión remasterizada de The Simpsons: Hit & Run está prevista para su lanzamiento en el verano de 2027. El desarrollo está a cargo de Beenox, un estudio canadiense perteneciente a Activision que ha trabajado en franquicias como Spider‑Man, Guitar Hero, Call of Duty, Tony Hawk's Pro Skater, Crash Bandicoot y Skylanders.\n\nEl remaster mantendrá la jugabilidad de conducción en mundo abierto del original y presentará gráficos actualizados. Activision indicó que se ofrecerá más información el 19 de abril, durante el World Simpsons Day. Un tráiler presentado en The Game Awards incluyó al elenco de voces de la serie y mostró una cinemática con comparaciones lado a lado entre los gráficos originales y los nuevos.\n\nEl juego se lanzará para PlayStation 5, Xbox Series X/S, Switch 2 y PC en el verano de 2027."
+      }
+    },
     {
       "id": "55c4a223a48f0a5ab653b473e506fc6f",
       "tag": "NEWS",
