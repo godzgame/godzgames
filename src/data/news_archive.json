@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-12T05:36:17.226Z",
+  "lastUpdated": "2026-12-12T21:53:35.572Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "6deed1e4c84274cb478d58a3e88e9056",
+      "tag": "NEWS",
+      "slug": "la-esa-solicita-al-congreso-de-ee-uu-un-credito-fiscal-para-el-desarrollo-de-videojuegos",
+      "url": "https://www.godzgames.com/noticias/la-esa-solicita-al-congreso-de-ee-uu-un-credito-fiscal-para-el-desarrollo-de-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797053769286_94.jpg",
+      "link": "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit",
+      "en": {
+        "title": "ESA urges U.S. Congress to consider a tax credit for video game development",
+        "description": "The Electronic Software Association (ESA) has sent an open letter to the House Ways and Means Committee requesting a federal tax credit for video g...",
+        "fullContent": "The Electronic Software Association (ESA) has sent an open letter to the House Ways and Means Committee requesting a federal tax credit for video game development, citing the model of the tax incentive currently under discussion for film and television production. The letter, signed by ESA president Stanley Pierre-Louis, is organized into five sections and emphasizes the cultural and economic role of video games in the United States, as well as the need for tax incentives to retain development jobs domestically.\n\nIn the letter, the ESA references recent cross‑media projects such as the Fallout and The Last of Us television series and the Sonic the Hedgehog and Super Mario movies to illustrate the overlap between the gaming and entertainment sectors. The timing of the submission coincides with a committee hearing on the bipartisan Motion Picture, Television, and Entertainment Revitalization Act, which proposes a similar credit for Hollywood productions.\n\nThe Hollywood tax credit has progressed with bipartisan support, and former President Donald Trump posted about the measure on his Truth Social platform during the lame‑duck session preceding the new Congress. A related note in the ESA communication mentions that multiple developers called for a free‑Palestine statement at the recent Game Awards."
+      },
+      "es": {
+        "title": "La ESA solicita al Congreso de EE. UU. un crédito fiscal para el desarrollo de videojuegos",
+        "description": "La Electronic Software Association (ESA) ha enviado una carta abierta al Comité de Medios y Arbitrios de la Cámara de Representantes solicitando un...",
+        "fullContent": "La Electronic Software Association (ESA) ha enviado una carta abierta al Comité de Medios y Arbitrios de la Cámara de Representantes solicitando un crédito fiscal federal para el desarrollo de videojuegos, tomando como referencia la propuesta de incentivo fiscal que se está considerando para la producción cinematográfica y televisiva. La carta, firmada por el presidente de la ESA, Stanley Pierre‑Louis, está estructurada en cinco partes y destaca la importancia cultural y económica de los videojuegos en Estados Unidos, así como la necesidad de incentivos fiscales para mantener los puestos de trabajo de desarrollo en el país.\n\nEn el documento, la ESA menciona proyectos recientes que combinan juegos y medios tradicionales, como las series de televisión Fallout y The Last of Us y las películas Sonic the Hedgehog y Super Mario, para ilustrar la intersección entre la industria del juego y el entretenimiento. La entrega de la carta coincide con una audiencia del comité sobre la Ley bipartidista de Revitalización del Cine, la Televisión y el Entretenimiento, que propone un crédito similar para la industria cinematográfica.\n\nEl crédito fiscal para Hollywood ha avanzado con apoyo bipartidista, y el expresidente Donald Trump publicó un mensaje sobre la medida en su plataforma Truth Social durante la sesión de transición antes de la nueva legislatura. En la comunicación de la ESA también se menciona que varios desarrolladores pidieron una declaración a favor de Palestina en los recientes Game Awards."
+      }
+    },
+    {
+      "id": "d9679dfcf653e7407ee53d87e5cd9a49",
+      "tag": "NEWS",
+      "slug": "google-publica-el-year-in-search-2026-un-videojuego-encabeza-las-busquedas-de-juegos",
+      "url": "https://www.godzgames.com/noticias/google-publica-el-year-in-search-2026-un-videojuego-encabeza-las-busquedas-de-juegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797053771347_978.jpg",
+      "link": "https://www.zdnet.com/business/google-2026-year-in-search-news/",
+      "en": {
+        "title": "Google releases 2026 Year in Search, video game leads game searches",
+        "description": "Google has published its 2026 Year in Search, a data set that aggregates the most‑searched terms for categories including sports, movies, games and...",
+        "fullContent": "Google has published its 2026 Year in Search, a data set that aggregates the most‑searched terms for categories including sports, movies, games and other topics during the past year. The report, released with less than 30 days remaining in 2026, allows users to view results globally or to narrow them down by country, U.S. state, city or ZIP code.\n\nAmong the findings, a video game ranked as the most‑searched game of the year. The release follows a series of annual recap tools such as Spotify Wrapped, Apple Music Replay and YouTube Recap, though Google does not generate a personalized summary of individual search histories.\n\nIn related coverage, Google highlighted an experiment in which its Maps AI was used to plan a nine‑hour road trip, providing route suggestions."
+      },
+      "es": {
+        "title": "Google publica el Year in Search 2026, un videojuego encabeza las búsquedas de juegos",
+        "description": "Google ha puesto a disposición su Year in Search 2026, un conjunto de datos que reúne los términos más buscados en categorías como deportes, pelícu...",
+        "fullContent": "Google ha puesto a disposición su Year in Search 2026, un conjunto de datos que reúne los términos más buscados en categorías como deportes, películas, videojuegos y otros temas durante el último año. El informe, publicado con menos de 30 días restantes del 2026, permite visualizar los resultados a nivel global o filtrarlos por país, estado de EE. UU., ciudad o código postal.\n\nDentro de los resultados, un videojuego se ubicó como el juego más buscado del año. La publicación se produce en el mismo contexto de otras herramientas de resumen anual como Spotify Wrapped, Apple Music Replay y YouTube Recap, aunque Google no ofrece un resumen personalizado del historial de búsquedas de cada usuario.\n\nEn una nota relacionada, Google mostró una prueba en la que la IA de Google Maps planificó un viaje por carretera de nueve horas, proporcionando sugerencias de ruta."
+      }
+    },
+    {
+      "id": "aa0dec4c6a43eb7339af1d19a440e2a8",
+      "tag": "NEWS",
+      "slug": "los-mejores-juegos-de-2026-segun-el-personal-de-npr",
+      "url": "https://www.godzgames.com/noticias/los-mejores-juegos-de-2026-segun-el-personal-de-npr/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797053774331_346.jpg",
+      "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+      "en": {
+        "title": "NPR staff selects top games of 2026",
+        "description": "Grand Theft Auto VI broke several video‑game records and has been described as potentially the most lucrative entertainment product in history. In ...",
+        "fullContent": "Grand Theft Auto VI broke several video‑game records and has been described as potentially the most lucrative entertainment product in history. In the same year, several titles were released, including the indie games Mina the Hollower and Mewgenics, early‑access sequels such as Subnautica 2 and Slay the Spire 2, and new entries in established series like Resident Evil Requiem and The Legend of Zelda: Ocarina of Time.\n\nDuring 2026, the industry reported workforce reductions: Xbox announced layoffs affecting thousands of employees, Ubisoft closed two of its studios, and Electronic Arts discontinued its BioWare studio. Independent developers behind MIO: Memories in Orbit and Luna Abyss also closed their operations after sales fell short of expectations. NPR noted an increase in the number of games generated with artificial‑intelligence tools and compiled an interactive list of titles for readers seeking new experiences. NPR does not accept payment for coverage or interviews."
+      },
+      "es": {
+        "title": "Los mejores juegos de 2026 según el personal de NPR",
+        "description": "Grand Theft Auto VI superó varios récords de la industria de los videojuegos y ha sido descrito como posiblemente el producto de entretenimiento má...",
+        "fullContent": "Grand Theft Auto VI superó varios récords de la industria de los videojuegos y ha sido descrito como posiblemente el producto de entretenimiento más lucrativo de la historia. En el mismo año se lanzaron varios títulos, entre ellos los juegos indie Mina the Hollower y Mewgenics, secuelas en acceso anticipado como Subnautica 2 y Slay the Spire 2, y nuevas entregas de franquicias consolidadas como Resident Evil Requiem y The Legend of Zelda: Ocarina of Time.\n\nDurante 2026, se reportaron reducciones de personal en el sector: Xbox anunció despidos que afectaron a miles de empleados, Ubisoft cerró dos de sus estudios y Electronic Arts eliminó el estudio BioWare. Los equipos independientes detrás de MIO: Memories in Orbit y Luna Abyss también cerraron sus operaciones tras ventas inferiores a lo esperado. NPR señaló un aumento en la cantidad de juegos generados con herramientas de inteligencia artificial y elaboró una lista interactiva de títulos para los lectores que buscan nuevas experiencias. NPR no acepta pagos por cobertura ni entrevistas."
+      }
+    },
+    {
+      "id": "b0a93aa1fe0fb1441641a61391ed42d4",
+      "tag": "NEWS",
+      "slug": "enchanted-strings-permite-usar-violin-viola-o-violonchelo-como-controlador-del-juego",
+      "url": "https://www.godzgames.com/noticias/enchanted-strings-permite-usar-violin-viola-o-violonchelo-como-controlador-del-juego/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797053777176_236.jpg",
+      "link": "https://www.thestrad.com/playing-hub/enchanted-strings-the-video-game-that-turns-your-violin-viola-or-cello-into-the-controller/22174.article",
+      "en": {
+        "title": "Enchanted Strings lets players use violin, viola or cello as game controller",
+        "description": "A new adventure game called Enchanted Strings, developed by the Oregon-based studio Slightly Bent, uses a real string instrument—violin, viola or c...",
+        "fullContent": "A new adventure game called Enchanted Strings, developed by the Oregon-based studio Slightly Bent, uses a real string instrument—violin, viola or cello—as the input device. In the game, the player controls a bard who travels through a fractured fantasy world, playing melodies that are captured as in‑game potion bottles. When a bottle is filled, the character can drink the potion and perform for trapped gargoyles that act as guardians of various locations.\n\nThe game evaluates each performance by analysing pitch and timing on a note‑by‑note basis, assigning a score out of 100. Successful scores free the gargoyles, restore the affected area, and allow progression to the next segment of the journey."
+      },
+      "es": {
+        "title": "Enchanted Strings permite usar violín, viola o violonchelo como controlador del juego",
+        "description": "El nuevo título de aventuras Enchanted Strings, creado por el estudio Slightly Bent con sede en Oregon, utiliza un instrumento de cuerdas real—viol...",
+        "fullContent": "El nuevo título de aventuras Enchanted Strings, creado por el estudio Slightly Bent con sede en Oregon, utiliza un instrumento de cuerdas real—violín, viola o violonchelo—como controlador. En el juego, el jugador encarna a un bardo que recorre un mundo de fantasía fragmentado, interpretando melodías que se recogen en botellas de poción dentro del juego. Cuando una botella se llena, el personaje puede beber la poción y tocar para los gárgolas atrapadas que custodian diferentes ubicaciones.\n\nEl juego evalúa cada interpretación analizando la afinación y el ritmo nota a nota, otorgando una puntuación de hasta 100. Al lograr una puntuación satisfactoria, las gárgolas se liberan, el área se restaura y el jugador avanza a la siguiente sección del recorrido."
+      }
+    },
     {
       "id": "59b8cd21cbbed2225d6bfa87ccc81701",
       "tag": "NEWS",
