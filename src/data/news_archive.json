@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-12T21:53:35.572Z",
+  "lastUpdated": "2026-12-13T12:47:45.757Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "c44b0b8828bf845c3b1178b2798dbe0b",
+      "tag": "NEWS",
+      "slug": "microsoft-responde-al-llamado-al-boicot-del-creador-de-big-walk-en-los-game-awards-2026",
+      "url": "https://www.godzgames.com/noticias/microsoft-responde-al-llamado-al-boicot-del-creador-de-big-walk-en-los-game-awards-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797112408300_432.jpg",
+      "link": "https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/",
+      "en": {
+        "title": "Microsoft Responds to Boycott Call Made by 'Big Walk' Creator at 2026 Game Awards",
+        "description": "At the 2026 Game Awards, Jake Strasser, co‑founder of House House, the studio behind the indie game “Big Walk,” used his acceptance speech for the ...",
+        "fullContent": "At the 2026 Game Awards, Jake Strasser, co‑founder of House House, the studio behind the indie game “Big Walk,” used his acceptance speech for the Games for Impact award to ask the audience to cancel their Game Pass subscriptions and to boycott Xbox games, adding the phrase “Free Palestine.”\n\nMicrosoft later released a statement to Variety saying it respects the right of creators and players to express their views, takes human‑rights considerations seriously, and referenced an internal investigation into the use of Microsoft technology by the Israeli Ministry of Defence. The company said it had discontinued certain cloud storage and AI services to that ministry and had strengthened oversight; a summary of the findings is available at the provided link."
+      },
+      "es": {
+        "title": "Microsoft responde al llamado al boicot del creador de 'Big Walk' en los Game Awards 2026",
+        "description": "Durante la ceremonia de los Game Awards 2026, Jake Strasser, cofundador de House House, estudio responsable del juego indie “Big Walk”, pidió al pú...",
+        "fullContent": "Durante la ceremonia de los Game Awards 2026, Jake Strasser, cofundador de House House, estudio responsable del juego indie “Big Walk”, pidió al público que cancele su suscripción a Game Pass y boicotee los juegos de Xbox, añadiendo la frase “Free Palestine” mientras aceptaba el premio Games for Impact.\n\nPosteriormente, Microsoft emitió un comunicado a Variety en el que afirmó respetar el derecho de los creadores y jugadores a expresar sus opiniones, señaló que toma en serio los derechos humanos y citó una investigación interna sobre el uso de su tecnología por parte del Ministerio de Defensa de Israel. La compañía anunció que había suspendido ciertos servicios de almacenamiento en la nube e inteligencia artificial a ese ministerio y que había reforzado los controles; el resumen de la investigación está disponible en el enlace indicado."
+      }
+    },
+    {
+      "id": "71e96982ed8e02484a5947d83fcd9bcc",
+      "tag": "NEWS",
+      "slug": "anuncian-videojuego-de-twin-peaks-con-aprobacion-del-patrimonio-de-lynch-y-mark-frost",
+      "url": "https://www.godzgames.com/noticias/anuncian-videojuego-de-twin-peaks-con-aprobacion-del-patrimonio-de-lynch-y-mark-frost/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797112411297_347.jpg",
+      "link": "https://deadline.com/2026/12/twin-peaks-video-game-david-lynch-estate-mark-frost-approval-1237246289/",
+      "en": {
+        "title": "Twin Peaks Video Game Announced with Lynch Estate and Mark Frost Approval",
+        "description": "At the Day of the Devs event, Observer Interactive announced that it is developing a Twin Peaks video game in collaboration with the David Lynch Es...",
+        "fullContent": "At the Day of the Devs event, Observer Interactive announced that it is developing a Twin Peaks video game in collaboration with the David Lynch Estate, Radical Forge, PM Studios and Paramount Game Studios. The project will adopt a 32‑bit visual style, and no release date has been provided.\n\nMatty McGrory of Observer Interactive stated that the involvement of the Lynch Estate follows David Lynch's death in January 2025 and is intended to ensure fidelity to the television series and its fan expectations. Co‑creator Mark Frost also confirmed his support for the game, writing on Bluesky, \"I’ve been monitoring their progress for years: it has the Frosty seal of approval.\"\n\nAccording to McGrory, the game's narrative is set between Seasons 2 and 3 of the original 1990‑1991 series, depicting Agent Dale Cooper trapped in the Black Lodge as he attempts to piece together events surrounding Laura Palmer."
+      },
+      "es": {
+        "title": "Anuncian videojuego de Twin Peaks con aprobación del patrimonio de Lynch y Mark Frost",
+        "description": "Durante el evento Day of the Devs, Observer Interactive informó que está desarrollando un videojuego de Twin Peaks en colaboración con el patrimoni...",
+        "fullContent": "Durante el evento Day of the Devs, Observer Interactive informó que está desarrollando un videojuego de Twin Peaks en colaboración con el patrimonio de David Lynch, Radical Forge, PM Studios y Paramount Game Studios. El proyecto utilizará un estilo visual de 32 bits y, por el momento, no se ha comunicado una fecha de lanzamiento.\n\nMatty McGrory, de Observer Interactive, indicó que la participación del patrimonio de Lynch se produce tras el fallecimiento de David Lynch en enero de 2025 y tiene como objetivo mantener la fidelidad a la serie de televisión y a lo que los seguidores aprecian. El co‑creador Mark Frost también manifestó su apoyo al juego, publicando en Bluesky: \"He estado siguiendo su progreso durante años: tiene el sello de aprobación de Frost.\"\n\nMcGrory añadió que la trama del juego se sitúa entre la Temporada 2 y la Temporada 3 de la serie original de 1990‑1991, mostrando al agente Dale Cooper atrapado en la Black Lodge mientras intenta reconstruir lo sucedido y el destino de Laura Palmer."
+      }
+    },
+    {
+      "id": "e1f8b7b63c939b692892fb24ab1fe96a",
+      "tag": "NEWS",
+      "slug": "pm-studios-anuncia-desarrollo-de-videojuego-de-twin-peaks-con-la-herencia-de-david-lynch",
+      "url": "https://www.godzgames.com/noticias/pm-studios-anuncia-desarrollo-de-videojuego-de-twin-peaks-con-la-herencia-de-david-lynch/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797112413364_328.jpg",
+      "link": "https://www.avclub.com/game-theory-twin-peaks-video-games",
+      "en": {
+        "title": "PM Studios Announces Development of Twin Peaks Video Game with David Lynch Estate",
+        "description": "Earlier this week, video game publisher PM Studios Inc. announced that it is collaborating with the estate of the late David Lynch to develop a vid...",
+        "fullContent": "Earlier this week, video game publisher PM Studios Inc. announced that it is collaborating with the estate of the late David Lynch to develop a video game based on the television series Twin Peaks, created by Lynch and Mark Frost. The announcement was accompanied by a trailer featuring pixelated representations of recognizable Twin Peaks symbols and several screenshots showing a character resembling Kyle MacLachlan moving through abstract environments that include motifs such as donuts and coffee cups. According to the promotional material, the game will focus on Special Agent Dale Cooper as he attempts to restore his mental state after being trapped in the Black Lodge, an event depicted in the series' 1991 finale.\n\nFollowing the announcement, some members of the fan community expressed skepticism regarding the project. Discussions referenced previous titles that have been associated with Twin Peaks, notably Deadly Premonition, an open‑world detective game released in 2010 by Swery65. Deadly Premonition features a Federal Bureau of Investigation agent named Francis York Morgan who travels to a small town in the Pacific Northwest, engages in dialogue with local characters, and encounters supernatural elements, including scenes involving coffee grounds and other thematic content."
+      },
+      "es": {
+        "title": "PM Studios anuncia desarrollo de videojuego de Twin Peaks con la herencia de David Lynch",
+        "description": "A principios de esta semana, la editorial de videojuegos PM Studios Inc. comunicó que está trabajando en colaboración con la herencia del fallecido...",
+        "fullContent": "A principios de esta semana, la editorial de videojuegos PM Studios Inc. comunicó que está trabajando en colaboración con la herencia del fallecido David Lynch para crear un videojuego basado en la serie de televisión Twin Peaks, creada por Lynch y Mark Frost. El anuncio incluyó un tráiler con versiones pixeladas de símbolos reconocibles de Twin Peaks y varias capturas de pantalla que muestran a un personaje similar a Kyle MacLachlan desplazándose por entornos abstractos que incluyen motivos como donuts y tazas de café. Según el material promocional, el juego se centrará en el Agente Especial Dale Cooper mientras intenta recuperar su estado mental después de quedar atrapado en la Black Lodge, un evento mostrado en el final de 1991 de la serie.\n\nTras el anuncio, algunos miembros de la comunidad de seguidores manifestaron escepticismo respecto al proyecto. En las discusiones se mencionaron títulos anteriores que han sido asociados con Twin Peaks, en particular Deadly Premonition, un juego de detectives de mundo abierto lanzado en 2010 por Swery65. Deadly Premonition presenta a un agente del FBI llamado Francis York Morgan, quien viaja a una pequeña ciudad del noroeste del Pacífico, interactúa con personajes locales y se enfrenta a elementos sobrenaturales, incluyendo escenas que involucran posos de café y otros contenidos temáticos."
+      }
+    },
+    {
+      "id": "c74500e30259994bbadd9132890673c2",
+      "tag": "NEWS",
+      "slug": "cd-projekt-red-afirma-que-the-witcher-iv-prioriza-el-personaje-sobre-el-poder-de-los-actores",
+      "url": "https://www.godzgames.com/noticias/cd-projekt-red-afirma-que-the-witcher-iv-prioriza-el-personaje-sobre-el-poder-de-los-actores/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797112415518_255.jpg",
+      "link": "https://gizmodo.com/cd-projekt-red-says-it-wont-become-a-hollywood-brained-studio-2000852015",
+      "en": {
+        "title": "CD Projekt Red says 'The Witcher IV' focuses on character over star power",
+        "description": "During Thursday's Game Awards ceremony, CD Projekt Red presented a trailer for The Witcher IV featuring Lady Gaga as Cintra governess Aurelia. The ...",
+        "fullContent": "During Thursday's Game Awards ceremony, CD Projekt Red presented a trailer for The Witcher IV featuring Lady Gaga as Cintra governess Aurelia. The studio has previously included well‑known actors in its titles, such as Keanu Reeves as Johnny Silverhand in Cyberpunk 2077 and Idris Elba as Solomon Reed in the Phantom Liberty expansion, as well as Travis Fimmel and Matthew Lewis in the Witcher trailer.\nNarrative director Philipp Weber told IGN that Aurelia was intended to be a core character regardless of casting. Weber explained that the team aimed to make her \"very charming, intelligent, always one step ahead\" and that, upon learning of Gaga's involvement, they found it noteworthy. He also reiterated CDPR's emphasis on character and story first, referencing the casting of Reeves for the role of Silverhand, a prominent figure in Cyberpunk's setting, as an example of matching an actor to a specific larger‑than‑life character."
+      },
+      "es": {
+        "title": "CD Projekt Red afirma que 'The Witcher IV' prioriza el personaje sobre el poder de los actores",
+        "description": "En la ceremonia de los Game Awards del jueves, CD Projekt Red mostró un tráiler de The Witcher IV con Lady Gaga interpretando a la gobernanta de Ci...",
+        "fullContent": "En la ceremonia de los Game Awards del jueves, CD Projekt Red mostró un tráiler de The Witcher IV con Lady Gaga interpretando a la gobernanta de Cintra, Aurelia. La compañía ya había incorporado a actores reconocidos en sus juegos, como Keanu Reeves como Johnny Silverhand en Cyberpunk 2077, Idris Elba como Solomon Reed en la expansión Phantom Liberty, además de Travis Fimmel y Matthew Lewis en el tráiler de Witcher.\nEl director narrativo Philipp Weber comentó a IGN que Aurelia siempre iba a ser un personaje central sin depender del casting. Weber indicó que buscaban que fuera \"muy carismática, inteligente y siempre un paso adelante\" y que, al enterarse de la participación de Gaga, lo consideraron interesante. También reiteró que CDPR prioriza el personaje y la historia, citando la elección de Reeves para el papel de Silverhand, una figura destacada en el universo de Cyberpunk, como ejemplo de asignar a un actor a un personaje de gran envergadura."
+      }
+    },
     {
       "id": "6deed1e4c84274cb478d58a3e88e9056",
       "tag": "NEWS",
