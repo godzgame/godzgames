@@ -1,8 +1,26 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-13T12:47:45.757Z",
+  "lastUpdated": "2026-12-14T07:33:30.145Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "08a791057f8c79128136b11921aafee1",
+      "tag": "NEWS",
+      "slug": "trailer-de-sonic-the-hedgehog-4-rompe-record-con-161-millones-de-reproducciones-en-24-horas",
+      "url": "https://www.godzgames.com/noticias/trailer-de-sonic-the-hedgehog-4-rompe-record-con-161-millones-de-reproducciones-en-24-horas/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797166063645_591.jpg",
+      "link": "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-biggest-ever-video-game-movie-1236972114/",
+      "en": {
+        "title": "Sonic the Hedgehog 4 Trailer Sets Record with 161 Million Views in First 24 Hours",
+        "description": "The trailer for \"Sonic the Hedgehog 4\" has reached 161 million views within its first 24 hours, according to WaveMetrix data. The figure establishe...",
+        "fullContent": "The trailer for \"Sonic the Hedgehog 4\" has reached 161 million views within its first 24 hours, according to WaveMetrix data. The figure establishes a new record for a movie based on a video game and makes the release the most‑watched trailer in the Sonic franchise. It also ranks as the second highest‑viewed Paramount Pictures trailer in its opening day and appears among the ten most‑viewed trailer debuts of the year.\n\nThe film, scheduled for release on March 19, features returning voice talent Ben Schwartz as Sonic and Jim Carrey as Dr. Ivo Robotnik/Eggman. Kristen Bell returns as Amy Rose, while Colleen O’Shaughnessey reprises her role as Tails. New additions include Idris Elba as Knuckles, Keanu Reeves as Shadow, and supporting performances by James Marsden, Tika Sumpter, Lee Majdoub, Ben Kingsley, Matt Berry, Nick Offerman and Richard Ayoade. Jeff Fowler directs the fourth installment, with Neal H. Moritz, Toby Ascher, Toru Nakahara and Hitoshi Okuno listed as producers. The live‑action/CGI series has accumulated $1 billion in global box‑office revenue. A one‑season \"Knuckles\" series starring Elba aired on Paramount+, and an untitled Sonic Universe event film is slated for December 22, 2028."
+      },
+      "es": {
+        "title": "Tráiler de Sonic the Hedgehog 4 rompe récord con 161 millones de reproducciones en 24 horas",
+        "description": "El tráiler de \"Sonic the Hedgehog 4\" ha alcanzado 161 millones de visualizaciones en sus primeras 24 horas, según datos de WaveMetrix. Ese número c...",
+        "fullContent": "El tráiler de \"Sonic the Hedgehog 4\" ha alcanzado 161 millones de visualizaciones en sus primeras 24 horas, según datos de WaveMetrix. Ese número constituye un nuevo récord para una película basada en un videojuego y lo convierte en el tráiler más visto de la franquicia Sonic. Además, ocupa el segundo lugar entre los tráileres de Paramount Pictures con mayor audiencia en su primer día y se encuentra dentro de los diez lanzamientos de tráileres con mayor número de reproducciones del año.\n\nLa película, prevista para el 19 de marzo, cuenta con la participación de Ben Schwartz como voz de Sonic y Jim Carrey como el Dr. Ivo Robotnik/Eggman. Kristen Bell regresa como Amy Rose, mientras Colleen O’Shaughnessey retoma el papel de Tails. Se incorporan Idris Elba como Knuckles, Keanu Reeves como Shadow y los actores James Marsden, Tika Sumpter, Lee Majdoub, Ben Kingsley, Matt Berry, Nick Offerman y Richard Ayoade en roles secundarios. Jeff Fowler dirige la cuarta entrega; los productores son Neal H. Moritz, Toby Ascher, Toru Nakahara y Hitoshi Okuno. La serie de películas híbrida de acción real y CGI ha acumulado mil millones de dólares en la taquilla mundial. Además, se emitió una temporada de la serie \"Knuckles\" protagonizada por Elba en Paramount+, y se ha anunciado una película sin título del Universo Sonic para el 22 de diciembre de 2028."
+      }
+    },
     {
       "id": "c44b0b8828bf845c3b1178b2798dbe0b",
       "tag": "NEWS",

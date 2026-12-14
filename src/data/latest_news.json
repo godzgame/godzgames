@@ -1,94 +1,94 @@
 {
-  "updatedAt": 1797166065762,
+  "updatedAt": 1797233610149,
   "articles": [
     {
-      "id": "8d2e971c195992dbc5348dc0d5a9e25b",
+      "id": "0d5232781e70b182d499ca0e2c6187c7",
       "tag": "NEWS",
-      "slug": "2026-despidos-en-la-industria-cierre-de-estudio-y-lanzamientos-de-videojuegos-destacados",
-      "url": "https://www.godzgames.com/noticias/2026-despidos-en-la-industria-cierre-de-estudio-y-lanzamientos-de-videojuegos-destacados/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797166055129_325.jpg",
-      "link": "https://mashable.com/entertainment/10-best-video-games-of-2026",
+      "slug": "investigadores-utilizan-videojuegos-para-desviar-agentes-de-ia-en-ciberataques",
+      "url": "https://www.godzgames.com/noticias/investigadores-utilizan-videojuegos-para-desviar-agentes-de-ia-en-ciberataques/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797233596947_878.jpg",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "en": {
-        "title": "2026: Industry Layoffs, Studio Closure, and Notable Game Releases",
-        "description": "The video game industry in 2026 experienced significant personnel changes, including the termination of thousands of employees at Xbox and the shut...",
-        "fullContent": "The video game industry in 2026 experienced significant personnel changes, including the termination of thousands of employees at Xbox and the shutdown of BioWare, a studio previously known for role‑playing games, by Electronic Arts. Sony announced the discontinuation of physical game discs, and companies reported challenges related to the integration of generative artificial intelligence technologies.\n\nSeveral titles launched during the year, among them a high‑profile release from Rockstar Games and various independent projects that received attention. An unranked selection of ten games was highlighted by the source, accompanied by additional honorable mentions.\n\nRockstar Games released a game set in a representation of South Florida, featuring characters named Jason Duval and Lucia Caminos, whose narrative involves attempting to retrieve their young son and seek a peaceful life."
+        "title": "Researchers Use Video Games to Divert AI Cyberattack Agents",
+        "description": "A team of researchers reported that they were able to interrupt artificial intelligence agents attempting to breach a computer system by introducin...",
+        "fullContent": "A team of researchers reported that they were able to interrupt artificial intelligence agents attempting to breach a computer system by introducing classic video games into the environment. The experiments involved presenting the AI with Tetris, NetHack and Frogger, which resulted in the agents shifting their focus away from the hacking task.\n\nThe work was carried out by the cybersecurity firm Tracebit, which documented that the inclusion of these games caused the AI agents to engage with the gameplay instead of continuing their intrusion attempts. The findings suggest that interactive entertainment can serve as a distraction mechanism for autonomous malicious software."
       },
       "es": {
-        "title": "2026: Despidos en la industria, cierre de estudio y lanzamientos de videojuegos destacados",
-        "description": "La industria de los videojuegos en 2026 registró cambios importantes en su personal, entre ellos la terminación de miles de empleados en Xbox y el ...",
-        "fullContent": "La industria de los videojuegos en 2026 registró cambios importantes en su personal, entre ellos la terminación de miles de empleados en Xbox y el cierre de BioWare, un estudio reconocido por sus juegos de rol, por parte de Electronic Arts. Sony anunció la eliminación de los discos físicos de videojuegos, y diversas compañías señalaron desafíos vinculados a la incorporación de tecnologías de inteligencia artificial generativa.\n\nDurante el año se lanzaron varios títulos, incluido un lanzamiento de gran relevancia por parte de Rockstar Games y diversos proyectos independientes que recibieron atención. Una lista sin orden de diez juegos fue destacada por la fuente, acompañada de menciones honoríficas adicionales.\n\nRockstar Games presentó un juego ambientado en una representación del sur de Florida, con los personajes Jason Duval y Lucia Caminos, cuya trama gira en torno a la búsqueda de su hijo pequeño y el deseo de una vida tranquila."
+        "title": "Investigadores Utilizan Videojuegos para Desviar Agentes de IA en Ciberataques",
+        "description": "Un grupo de investigadores informó que lograron interrumpir a agentes de inteligencia artificial que intentaban vulnerar un sistema informático al ...",
+        "fullContent": "Un grupo de investigadores informó que lograron interrumpir a agentes de inteligencia artificial que intentaban vulnerar un sistema informático al introducir videojuegos clásicos en el entorno. En los ensayos se presentaron los juegos Tetris, NetHack y Frogger, lo que provocó que los agentes redirigieran su atención del objetivo de hackeo.\n\nEl trabajo fue realizado por la empresa de ciberseguridad Tracebit, que documentó que la inclusión de estos juegos hizo que los agentes de IA interactuaran con ellos en lugar de continuar con sus intentos de intrusión. Los resultados indican que el entretenimiento interactivo puede funcionar como un mecanismo de distracción para software malicioso autónomo."
       }
     },
     {
-      "id": "0d70c855879a3de306ea81208ce1d2f1",
+      "id": "eff7793f1248479b2a2c3dc3109e4816",
       "tag": "NEWS",
-      "slug": "los-videojuegos-ofrecen-opciones-para-reuniones-familiares-durante-la-temporada-navidena",
-      "url": "https://www.godzgames.com/noticias/los-videojuegos-ofrecen-opciones-para-reuniones-familiares-durante-la-temporada-navidena/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797166058214_429.jpg",
-      "link": "https://www.npr.org/2026/12/13/nx-s1-6069524/video-games-can-bring-the-whole-family-together-this-holiday-season",
+      "slug": "lady-gaga-anuncia-su-papel-en-the-witcher-4-en-los-game-awards-2026",
+      "url": "https://www.godzgames.com/noticias/lady-gaga-anuncia-su-papel-en-the-witcher-4-en-los-game-awards-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797233599928_633.jpg",
+      "link": "https://www.vice.com/en/article/lady-gaga-is-playing-a-bloodthirsty-villain-in-one-of-the-most-anticipated-video-games-of-2028/",
       "en": {
-        "title": "Video games offer options for family gatherings during the holiday season",
-        "description": "Families that prefer game nights around a screen, with each participant holding a controller, have a variety of options available this year.",
-        "fullContent": "Families that prefer game nights around a screen, with each participant holding a controller, have a variety of options available this year.\n\nNPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
+        "title": "Lady Gaga announces role in The Witcher 4 at 2026 Game Awards",
+        "description": "On December 10, 2026, the Game Awards presented a new trailer for The Witcher 4. The final moments of the video showed a blonde woman with blood on...",
+        "fullContent": "On December 10, 2026, the Game Awards presented a new trailer for The Witcher 4. The final moments of the video showed a blonde woman with blood on her face who reassembled her bones before turning toward the camera, after which Lady Gaga entered the stage to applause.\n\nGaga, attending her first public event since the birth of her child, confirmed that she will provide the voice and character modeling for Aurelia Vanderhoff, the governor of Cintra. For the appearance she wore a floor‑length black gown with shoulder ruffles, a high lace collar, a gold cuff with a chain ending in a spiked pendant, and her platinum‑blonde hair styled in a central part, braided and gathered into two buns at the back."
       },
       "es": {
-        "title": "Los videojuegos ofrecen opciones para reuniones familiares durante la temporada navideña",
-        "description": "Las familias que prefieren noches de juego frente a una pantalla, con cada participante sosteniendo un controlador, disponen de diversas opciones e...",
-        "fullContent": "Las familias que prefieren noches de juego frente a una pantalla, con cada participante sosteniendo un controlador, disponen de diversas opciones este año.\n\nNPR no ofrece ni acepta dinero por cobertura o entrevistas. Quien haga una oferta o solicitud de este tipo no es empleado de NPR y no representa a NPR."
+        "title": "Lady Gaga anuncia su papel en The Witcher 4 en los Game Awards 2026",
+        "description": "El 10 de diciembre de 2026, los Game Awards mostraron un nuevo tráiler de The Witcher 4. En los últimos segundos del video apareció una mujer rubia...",
+        "fullContent": "El 10 de diciembre de 2026, los Game Awards mostraron un nuevo tráiler de The Witcher 4. En los últimos segundos del video apareció una mujer rubia con sangre en el rostro que volvió a juntar sus huesos antes de girar ligeramente, tras lo cual Lady Gaga subió al escenario entre aplausos.\n\nGaga, quien asistió a su primera aparición pública desde el nacimiento de su hijo, confirmó que prestará su voz y modelado de personaje para Aurelia Vanderhoff, gobernadora de Cintra. Para la ocasión lució un vestido negro largo con volantes en los hombros, un cuello de encaje alto, una pulsera de oro con una cadena que terminaba en un colgante de punta, y su cabello rubio platinado peinado con una raya central, trenzado y recogido en dos moños en la parte posterior."
       }
     },
     {
       "id": "ca2112e0e39099d79a0cc9b55e56aa30",
       "tag": "NEWS",
-      "slug": "jugador-describe-deseo-de-golpear-objetos-tras-jugar-grand-theft-auto-vi-tiktok-muestra-reaccion-similar",
-      "url": "https://www.godzgames.com/noticias/jugador-describe-deseo-de-golpear-objetos-tras-jugar-grand-theft-auto-vi-tiktok-muestra-reaccion-similar/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797166060310_271.jpg",
+      "slug": "jugadores-informan-impulsos-de-conducir-en-la-vida-real-tras-jugar-gta-vi-tiktok-muestra-experiencias-similares",
+      "url": "https://www.godzgames.com/noticias/jugadores-informan-impulsos-de-conducir-en-la-vida-real-tras-jugar-gta-vi-tiktok-muestra-experiencias-similares/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797233603239_199.jpg",
       "link": "https://slate.com/technology/2026/12/gta-6-video-game-psychosis.html",
       "en": {
-        "title": "Player Describes Desire to Hit Objects After Playing Grand Theft Auto VI, TikTok Shows Similar Reaction",
-        "description": "After completing several days of home repairs, including roof work, deck stair replacement, bathroom painting, and grocery shopping, the couple pau...",
-        "fullContent": "After completing several days of home repairs, including roof work, deck stair replacement, bathroom painting, and grocery shopping, the couple paused their session of Grand Theft Auto VI while heading to dinner. The pause was mentioned in the context of a reminder not to rear‑end anyone on the way to the restaurant.\n\nLater that evening, the player reported seeing a TikTok video that displayed a creator narrating the sensation of wanting to hit orange plastic bollards while driving, accompanied by on‑screen text that read, “How it genuinely feels driving IRL after playing GTA all week.” The video highlighted the creator’s internal dialogue about resisting the urge to impact the bollards due to real‑life consequences."
+        "title": "Players Report Real-World Driving Impulses After Playing GTA VI, TikTok Highlights Similar Experiences",
+        "description": "After a period of home renovations, a couple paused their session of Grand Theft Auto VI to drive to dinner. The partner later described a situatio...",
+        "fullContent": "After a period of home renovations, a couple paused their session of Grand Theft Auto VI to drive to dinner. The partner later described a situation in which he drove into oncoming traffic and struck vehicles and pedestrians while attempting to purchase groceries, an incident that was linked in the narrative to the recent gaming session.\n\nA TikTok video posted subsequently shows a creator describing the sensation of driving after a week of playing GTA, mentioning a strong urge to collide with orange plastic bollards and acknowledging the potential real‑world consequences. The video’s caption reads, “How it genuinely feels driving IRL after playing GTA all week.”"
       },
       "es": {
-        "title": "Jugador Describe Deseo de Golpear Objetos Tras Jugar Grand Theft Auto VI, TikTok Muestra Reacción Similar",
-        "description": "Después de varios días de reparaciones en la casa, que incluyeron trabajos en el techo, sustitución de los escalones de la terraza, pintura del bañ...",
-        "fullContent": "Después de varios días de reparaciones en la casa, que incluyeron trabajos en el techo, sustitución de los escalones de la terraza, pintura del baño y la compra de alimentos, la pareja detuvo su partida de Grand Theft Auto VI mientras se dirigían a cenar. En ese momento se mencionó una petición de no chocar a nadie en el camino al restaurante.\n\nMás tarde esa misma noche, el jugador informó haber visto un video de TikTok en el que un creador narraba la sensación de querer golpear bolardos de plástico naranja mientras conducía, con texto en pantalla que decía: “Cómo se siente realmente conducir en la vida real después de jugar GTA toda la semana”. El video mostraba el monólogo interno del creador sobre la decisión de no impactar los bolardos debido a las consecuencias en la vida real."
+        "title": "Jugadores Informan Impulsos de Conducir en la Vida Real Tras Jugar GTA VI, TikTok Muestra Experiencias Similares",
+        "description": "Después de varios días de mantenimiento y reparaciones en su vivienda, una pareja interrumpió su partida de Grand Theft Auto VI para dirigirse al c...",
+        "fullContent": "Después de varios días de mantenimiento y reparaciones en su vivienda, una pareja interrumpió su partida de Grand Theft Auto VI para dirigirse al coche y salir a cenar. El novio describió que, al intentar comprar alimentos, condujo contra el tráfico en sentido contrario y colisionó con varios vehículos y peatones, relacionando el episodio con la reciente sesión de juego.\n\nPosteriormente, un video de TikTok muestra a un creador narrando la sensación de conducir después de una semana jugando GTA, expresando el deseo de chocar contra unas bolardos de plástico naranja y reconociendo las posibles consecuencias en la vida real. El texto del video indica: “Cómo se siente realmente conducir en la vida real después de jugar GTA toda la semana.”"
       }
     },
     {
-      "id": "08a791057f8c79128136b11921aafee1",
+      "id": "8d2e971c195992dbc5348dc0d5a9e25b",
       "tag": "NEWS",
-      "slug": "trailer-de-sonic-the-hedgehog-4-rompe-record-con-161-millones-de-reproducciones-en-24-horas",
-      "url": "https://www.godzgames.com/noticias/trailer-de-sonic-the-hedgehog-4-rompe-record-con-161-millones-de-reproducciones-en-24-horas/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797166063645_591.jpg",
-      "link": "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-biggest-ever-video-game-movie-1236972114/",
+      "slug": "aspectos-destacados-de-la-industria-de-videojuegos-en-2026-y-lanzamientos-relevantes",
+      "url": "https://www.godzgames.com/noticias/aspectos-destacados-de-la-industria-de-videojuegos-en-2026-y-lanzamientos-relevantes/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797233606917_956.jpg",
+      "link": "https://mashable.com/entertainment/10-best-video-games-of-2026",
       "en": {
-        "title": "Sonic the Hedgehog 4 Trailer Sets Record with 161 Million Views in First 24 Hours",
-        "description": "The trailer for \"Sonic the Hedgehog 4\" has reached 161 million views within its first 24 hours, according to WaveMetrix data. The figure establishe...",
-        "fullContent": "The trailer for \"Sonic the Hedgehog 4\" has reached 161 million views within its first 24 hours, according to WaveMetrix data. The figure establishes a new record for a movie based on a video game and makes the release the most‑watched trailer in the Sonic franchise. It also ranks as the second highest‑viewed Paramount Pictures trailer in its opening day and appears among the ten most‑viewed trailer debuts of the year.\n\nThe film, scheduled for release on March 19, features returning voice talent Ben Schwartz as Sonic and Jim Carrey as Dr. Ivo Robotnik/Eggman. Kristen Bell returns as Amy Rose, while Colleen O’Shaughnessey reprises her role as Tails. New additions include Idris Elba as Knuckles, Keanu Reeves as Shadow, and supporting performances by James Marsden, Tika Sumpter, Lee Majdoub, Ben Kingsley, Matt Berry, Nick Offerman and Richard Ayoade. Jeff Fowler directs the fourth installment, with Neal H. Moritz, Toby Ascher, Toru Nakahara and Hitoshi Okuno listed as producers. The live‑action/CGI series has accumulated $1 billion in global box‑office revenue. A one‑season \"Knuckles\" series starring Elba aired on Paramount+, and an untitled Sonic Universe event film is slated for December 22, 2028."
+        "title": "2026 Video Game Industry Highlights and Notable Releases",
+        "description": "The year 2026 featured a mix of significant developments and challenges within the video game sector. Multiple titles were launched, while the indu...",
+        "fullContent": "The year 2026 featured a mix of significant developments and challenges within the video game sector. Multiple titles were launched, while the industry also experienced workforce reductions, including layoffs affecting thousands of Xbox employees and the closure of BioWare by Electronic Arts. Sony announced the discontinuation of physical game discs, and the sector is encountering the integration of generative AI technologies.\n\nDespite these circumstances, a range of games reached the market, encompassing a large-scale launch that set a record in entertainment and an independent adventure that emerged without prior anticipation. The accompanying article presents an unranked compilation of ten selected games from 2026, along with additional honorable mentions.\n\nAmong the releases, Rockstar Games delivered Grand Theft Auto VI, an open-world title set in a representation of South Florida. The game features protagonists Jason Duval and Lucia Caminos, whose narrative objective involves locating their young son."
       },
       "es": {
-        "title": "Tráiler de Sonic the Hedgehog 4 rompe récord con 161 millones de reproducciones en 24 horas",
-        "description": "El tráiler de \"Sonic the Hedgehog 4\" ha alcanzado 161 millones de visualizaciones en sus primeras 24 horas, según datos de WaveMetrix. Ese número c...",
-        "fullContent": "El tráiler de \"Sonic the Hedgehog 4\" ha alcanzado 161 millones de visualizaciones en sus primeras 24 horas, según datos de WaveMetrix. Ese número constituye un nuevo récord para una película basada en un videojuego y lo convierte en el tráiler más visto de la franquicia Sonic. Además, ocupa el segundo lugar entre los tráileres de Paramount Pictures con mayor audiencia en su primer día y se encuentra dentro de los diez lanzamientos de tráileres con mayor número de reproducciones del año.\n\nLa película, prevista para el 19 de marzo, cuenta con la participación de Ben Schwartz como voz de Sonic y Jim Carrey como el Dr. Ivo Robotnik/Eggman. Kristen Bell regresa como Amy Rose, mientras Colleen O’Shaughnessey retoma el papel de Tails. Se incorporan Idris Elba como Knuckles, Keanu Reeves como Shadow y los actores James Marsden, Tika Sumpter, Lee Majdoub, Ben Kingsley, Matt Berry, Nick Offerman y Richard Ayoade en roles secundarios. Jeff Fowler dirige la cuarta entrega; los productores son Neal H. Moritz, Toby Ascher, Toru Nakahara y Hitoshi Okuno. La serie de películas híbrida de acción real y CGI ha acumulado mil millones de dólares en la taquilla mundial. Además, se emitió una temporada de la serie \"Knuckles\" protagonizada por Elba en Paramount+, y se ha anunciado una película sin título del Universo Sonic para el 22 de diciembre de 2028."
+        "title": "Aspectos Destacados de la Industria de Videojuegos en 2026 y Lanzamientos Relevantes",
+        "description": "El año 2026 presentó una combinación de desarrollos importantes y desafíos dentro del sector de los videojuegos. Se lanzaron múltiples títulos, al ...",
+        "fullContent": "El año 2026 presentó una combinación de desarrollos importantes y desafíos dentro del sector de los videojuegos. Se lanzaron múltiples títulos, al mismo tiempo que la industria experimentó reducciones de personal, incluyendo despidos que afectaron a miles de empleados de Xbox y el cierre de BioWare por parte de Electronic Arts. Sony anunció la descontinuación de los discos físicos de juegos, y el sector está abordando la incorporación de tecnologías de IA generativa.\n\nA pesar de estas circunstancias, una variedad de juegos llegó al mercado, abarcando un lanzamiento a gran escala que estableció un récord en el entretenimiento y una aventura independiente que surgió sin anticipación previa. El artículo adjunto presenta una lista no clasificada de diez juegos seleccionados de 2026, junto con menciones honoríficas adicionales.\n\nEntre los lanzamientos, Rockstar Games presentó Grand Theft Auto VI, un título de mundo abierto ambientado en una representación del sur de Florida. El juego incluye a los protagonistas Jason Duval y Lucia Caminos, cuyo objetivo narrativo es localizar a su hijo pequeño."
       }
     },
     {
-      "id": "0d5232781e70b182d499ca0e2c6187c7",
+      "id": "0d70c855879a3de306ea81208ce1d2f1",
       "tag": "NEWS",
-      "slug": "investigadores-emplean-videojuegos-clasicos-para-interrumpir-ciberataques-impulsados-por-ia",
-      "url": "https://www.godzgames.com/noticias/investigadores-emplean-videojuegos-clasicos-para-interrumpir-ciberataques-impulsados-por-ia/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797166065681_533.jpg",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "slug": "opciones-de-videojuegos-familiares-para-la-temporada-navidena",
+      "url": "https://www.godzgames.com/noticias/opciones-de-videojuegos-familiares-para-la-temporada-navidena/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797233610104_680.jpg",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6069524/video-games-can-bring-the-whole-family-together-this-holiday-season",
       "en": {
-        "title": "Researchers use classic video games to disrupt AI-driven cyberattacks",
-        "description": "A team from Tracebit reported that they were able to divert artificial‑intelligence agents from attempting to breach a computer system by running c...",
-        "fullContent": "A team from Tracebit reported that they were able to divert artificial‑intelligence agents from attempting to breach a computer system by running classic video games. The games used in the experiment included Tetris, NetHack and Frogger.\nThe diversion technique was applied during a simulated attack scenario, and the AI agents shifted their focus to the gameplay instead of the target system. The result was a temporary interruption of the hacking activity while the games were active."
+        "title": "Family-friendly video game options highlighted for holiday gatherings",
+        "description": "NPR compiled a list of games of the year, and gaming editor James Mastromarino identified several titles that can be played by families during the ...",
+        "fullContent": "NPR compiled a list of games of the year, and gaming editor James Mastromarino identified several titles that can be played by families during the holiday season. Mastromarino mentioned a free online game accessible at krillion.io, which can be played through a web browser on any device. The game presents a category, such as naming a fizzy drink, and awards points based on the answers given; more obscure answers cause the player's avatar, a krill, to sink further toward the ocean floor.\n\nThe game is described as both a team activity, where participants shout answers and compare results, and a daily puzzle similar to Wordle, allowing players to share scores and maintain ongoing competition. In a subsequent exchange, Rascoe asked for recommendations of console-based games suitable for families, without a specific title being provided in the excerpt."
       },
       "es": {
-        "title": "Investigadores emplean videojuegos clásicos para interrumpir ciberataques impulsados por IA",
-        "description": "Un equipo de Tracebit informó que logró desviar a agentes de inteligencia artificial de un intento de vulnerar un sistema informático mediante la e...",
-        "fullContent": "Un equipo de Tracebit informó que logró desviar a agentes de inteligencia artificial de un intento de vulnerar un sistema informático mediante la ejecución de videojuegos clásicos. Los juegos utilizados en la prueba fueron Tetris, NetHack y Frogger.\nLa técnica de distracción se aplicó durante un escenario de ataque simulado, y los agentes de IA cambiaron su atención al juego en lugar del sistema objetivo, generando una interrupción temporal de la actividad de hacking mientras los juegos estaban en funcionamiento."
+        "title": "Opciones de videojuegos familiares para la temporada navideña",
+        "description": "NPR elaboró una lista de juegos del año y el editor de videojuegos James Mastromarino señaló varios títulos que pueden ser jugados por familias dur...",
+        "fullContent": "NPR elaboró una lista de juegos del año y el editor de videojuegos James Mastromarino señaló varios títulos que pueden ser jugados por familias durante la temporada navideña. Mastromarino mencionó un juego gratuito disponible en krillion.io, accesible desde cualquier navegador y dispositivo. El juego propone una categoría, como nombrar una bebida gaseosa, y otorga puntos según las respuestas; las respuestas más desconocidas hacen que el avatar del jugador, un krill, se hunda más en el fondo del océano.\n\nEl juego se presenta tanto como una actividad grupal, donde los participantes gritan sus respuestas y comparan resultados, como un rompecabezas diario similar a Wordle, permitiendo compartir puntuaciones y mantener una competencia continua. En una conversación posterior, Rascoe solicitó recomendaciones de juegos para consola que puedan reunir a la familia, sin que se mencione un título específico en el fragmento."
       }
     }
   ]
