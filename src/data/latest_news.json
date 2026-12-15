@@ -1,94 +1,94 @@
 {
-  "updatedAt": 1797233610149,
+  "updatedAt": 1797328401437,
   "articles": [
-    {
-      "id": "0d5232781e70b182d499ca0e2c6187c7",
-      "tag": "NEWS",
-      "slug": "investigadores-utilizan-videojuegos-para-desviar-agentes-de-ia-en-ciberataques",
-      "url": "https://www.godzgames.com/noticias/investigadores-utilizan-videojuegos-para-desviar-agentes-de-ia-en-ciberataques/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797233596947_878.jpg",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "en": {
-        "title": "Researchers Use Video Games to Divert AI Cyberattack Agents",
-        "description": "A team of researchers reported that they were able to interrupt artificial intelligence agents attempting to breach a computer system by introducin...",
-        "fullContent": "A team of researchers reported that they were able to interrupt artificial intelligence agents attempting to breach a computer system by introducing classic video games into the environment. The experiments involved presenting the AI with Tetris, NetHack and Frogger, which resulted in the agents shifting their focus away from the hacking task.\n\nThe work was carried out by the cybersecurity firm Tracebit, which documented that the inclusion of these games caused the AI agents to engage with the gameplay instead of continuing their intrusion attempts. The findings suggest that interactive entertainment can serve as a distraction mechanism for autonomous malicious software."
-      },
-      "es": {
-        "title": "Investigadores Utilizan Videojuegos para Desviar Agentes de IA en Ciberataques",
-        "description": "Un grupo de investigadores informó que lograron interrumpir a agentes de inteligencia artificial que intentaban vulnerar un sistema informático al ...",
-        "fullContent": "Un grupo de investigadores informó que lograron interrumpir a agentes de inteligencia artificial que intentaban vulnerar un sistema informático al introducir videojuegos clásicos en el entorno. En los ensayos se presentaron los juegos Tetris, NetHack y Frogger, lo que provocó que los agentes redirigieran su atención del objetivo de hackeo.\n\nEl trabajo fue realizado por la empresa de ciberseguridad Tracebit, que documentó que la inclusión de estos juegos hizo que los agentes de IA interactuaran con ellos en lugar de continuar con sus intentos de intrusión. Los resultados indican que el entretenimiento interactivo puede funcionar como un mecanismo de distracción para software malicioso autónomo."
-      }
-    },
-    {
-      "id": "eff7793f1248479b2a2c3dc3109e4816",
-      "tag": "NEWS",
-      "slug": "lady-gaga-anuncia-su-papel-en-the-witcher-4-en-los-game-awards-2026",
-      "url": "https://www.godzgames.com/noticias/lady-gaga-anuncia-su-papel-en-the-witcher-4-en-los-game-awards-2026/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797233599928_633.jpg",
-      "link": "https://www.vice.com/en/article/lady-gaga-is-playing-a-bloodthirsty-villain-in-one-of-the-most-anticipated-video-games-of-2028/",
-      "en": {
-        "title": "Lady Gaga announces role in The Witcher 4 at 2026 Game Awards",
-        "description": "On December 10, 2026, the Game Awards presented a new trailer for The Witcher 4. The final moments of the video showed a blonde woman with blood on...",
-        "fullContent": "On December 10, 2026, the Game Awards presented a new trailer for The Witcher 4. The final moments of the video showed a blonde woman with blood on her face who reassembled her bones before turning toward the camera, after which Lady Gaga entered the stage to applause.\n\nGaga, attending her first public event since the birth of her child, confirmed that she will provide the voice and character modeling for Aurelia Vanderhoff, the governor of Cintra. For the appearance she wore a floor‑length black gown with shoulder ruffles, a high lace collar, a gold cuff with a chain ending in a spiked pendant, and her platinum‑blonde hair styled in a central part, braided and gathered into two buns at the back."
-      },
-      "es": {
-        "title": "Lady Gaga anuncia su papel en The Witcher 4 en los Game Awards 2026",
-        "description": "El 10 de diciembre de 2026, los Game Awards mostraron un nuevo tráiler de The Witcher 4. En los últimos segundos del video apareció una mujer rubia...",
-        "fullContent": "El 10 de diciembre de 2026, los Game Awards mostraron un nuevo tráiler de The Witcher 4. En los últimos segundos del video apareció una mujer rubia con sangre en el rostro que volvió a juntar sus huesos antes de girar ligeramente, tras lo cual Lady Gaga subió al escenario entre aplausos.\n\nGaga, quien asistió a su primera aparición pública desde el nacimiento de su hijo, confirmó que prestará su voz y modelado de personaje para Aurelia Vanderhoff, gobernadora de Cintra. Para la ocasión lució un vestido negro largo con volantes en los hombros, un cuello de encaje alto, una pulsera de oro con una cadena que terminaba en un colgante de punta, y su cabello rubio platinado peinado con una raya central, trenzado y recogido en dos moños en la parte posterior."
-      }
-    },
     {
       "id": "ca2112e0e39099d79a0cc9b55e56aa30",
       "tag": "NEWS",
-      "slug": "jugadores-informan-impulsos-de-conducir-en-la-vida-real-tras-jugar-gta-vi-tiktok-muestra-experiencias-similares",
-      "url": "https://www.godzgames.com/noticias/jugadores-informan-impulsos-de-conducir-en-la-vida-real-tras-jugar-gta-vi-tiktok-muestra-experiencias-similares/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797233603239_199.jpg",
+      "slug": "jugadores-informan-conductas-de-conduccion-en-la-vida-real-tras-jugar-gta-vi",
+      "url": "https://www.godzgames.com/noticias/jugadores-informan-conductas-de-conduccion-en-la-vida-real-tras-jugar-gta-vi/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328387640_496.jpg",
       "link": "https://slate.com/technology/2026/12/gta-6-video-game-psychosis.html",
       "en": {
-        "title": "Players Report Real-World Driving Impulses After Playing GTA VI, TikTok Highlights Similar Experiences",
-        "description": "After a period of home renovations, a couple paused their session of Grand Theft Auto VI to drive to dinner. The partner later described a situatio...",
-        "fullContent": "After a period of home renovations, a couple paused their session of Grand Theft Auto VI to drive to dinner. The partner later described a situation in which he drove into oncoming traffic and struck vehicles and pedestrians while attempting to purchase groceries, an incident that was linked in the narrative to the recent gaming session.\n\nA TikTok video posted subsequently shows a creator describing the sensation of driving after a week of playing GTA, mentioning a strong urge to collide with orange plastic bollards and acknowledging the potential real‑world consequences. The video’s caption reads, “How it genuinely feels driving IRL after playing GTA all week.”"
+        "title": "Players Report Real-World Driving Behaviors After Playing GTA VI",
+        "description": "After a few days of home maintenance, a couple completed repairs, painted a bathroom, and one partner drove to a convenience store, where the vehic...",
+        "fullContent": "After a few days of home maintenance, a couple completed repairs, painted a bathroom, and one partner drove to a convenience store, where the vehicle collided with oncoming traffic and pedestrians while attempting to reach the store. The couple later paused playing Grand Theft Auto VI and one of them reminded the other not to rear‑end anyone on the way to dinner.\n\nSubsequently, a TikTok video was posted that described the feeling of driving in real life after a week of playing GTA. The creator narrated thoughts about wanting to hit orange plastic bollards, acknowledging that real‑life actions have real‑life consequences."
       },
       "es": {
-        "title": "Jugadores Informan Impulsos de Conducir en la Vida Real Tras Jugar GTA VI, TikTok Muestra Experiencias Similares",
-        "description": "Después de varios días de mantenimiento y reparaciones en su vivienda, una pareja interrumpió su partida de Grand Theft Auto VI para dirigirse al c...",
-        "fullContent": "Después de varios días de mantenimiento y reparaciones en su vivienda, una pareja interrumpió su partida de Grand Theft Auto VI para dirigirse al coche y salir a cenar. El novio describió que, al intentar comprar alimentos, condujo contra el tráfico en sentido contrario y colisionó con varios vehículos y peatones, relacionando el episodio con la reciente sesión de juego.\n\nPosteriormente, un video de TikTok muestra a un creador narrando la sensación de conducir después de una semana jugando GTA, expresando el deseo de chocar contra unas bolardos de plástico naranja y reconociendo las posibles consecuencias en la vida real. El texto del video indica: “Cómo se siente realmente conducir en la vida real después de jugar GTA toda la semana.”"
+        "title": "Jugadores Informan Conductas de Conducción en la Vida Real Tras Jugar GTA VI",
+        "description": "Después de varios días de mantenimiento en una vivienda, una pareja terminó reparaciones, pintó el baño y uno de los integrantes condujo a una tien...",
+        "fullContent": "Después de varios días de mantenimiento en una vivienda, una pareja terminó reparaciones, pintó el baño y uno de los integrantes condujo a una tienda de conveniencia, donde el vehículo colisionó con tráfico en sentido contrario y peatones mientras intentaba llegar al establecimiento. Posteriormente, la pareja pausó la partida de Grand Theft Auto VI y uno de ellos le recordó al otro que no chocara a nadie de camino a la cena.\n\nMás tarde, se difundió un video en TikTok que describía la sensación de conducir en la vida real después de una semana jugando GTA. El creador narró pensamientos sobre el impulso de golpear bolardos de plástico naranja, reconociendo que las acciones en la vida real conllevan consecuencias reales."
       }
     },
     {
-      "id": "8d2e971c195992dbc5348dc0d5a9e25b",
+      "id": "075eab770468a10d6e70d7aabecb57d2",
       "tag": "NEWS",
-      "slug": "aspectos-destacados-de-la-industria-de-videojuegos-en-2026-y-lanzamientos-relevantes",
-      "url": "https://www.godzgames.com/noticias/aspectos-destacados-de-la-industria-de-videojuegos-en-2026-y-lanzamientos-relevantes/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797233606917_956.jpg",
-      "link": "https://mashable.com/entertainment/10-best-video-games-of-2026",
+      "slug": "lady-gaga-confirma-papel-en-captura-de-movimiento-como-aurelia-en-the-witcher-4",
+      "url": "https://www.godzgames.com/noticias/lady-gaga-confirma-papel-en-captura-de-movimiento-como-aurelia-en-the-witcher-4/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328390649_311.jpg",
+      "link": "https://www.billboard.com/music/music-news/lady-gaga-witcher-4-aurelia-eating-human-flesh-singing-1236406222/",
       "en": {
-        "title": "2026 Video Game Industry Highlights and Notable Releases",
-        "description": "The year 2026 featured a mix of significant developments and challenges within the video game sector. Multiple titles were launched, while the indu...",
-        "fullContent": "The year 2026 featured a mix of significant developments and challenges within the video game sector. Multiple titles were launched, while the industry also experienced workforce reductions, including layoffs affecting thousands of Xbox employees and the closure of BioWare by Electronic Arts. Sony announced the discontinuation of physical game discs, and the sector is encountering the integration of generative AI technologies.\n\nDespite these circumstances, a range of games reached the market, encompassing a large-scale launch that set a record in entertainment and an independent adventure that emerged without prior anticipation. The accompanying article presents an unranked compilation of ten selected games from 2026, along with additional honorable mentions.\n\nAmong the releases, Rockstar Games delivered Grand Theft Auto VI, an open-world title set in a representation of South Florida. The game features protagonists Jason Duval and Lucia Caminos, whose narrative objective involves locating their young son."
+        "title": "Lady Gaga Confirms Motion-Capture Role as Aurelia in The Witcher 4",
+        "description": "Pop artist Lady Gaga announced that she will portray the character Aurelia, described as a shape‑shifting woman‑creature, in the upcoming video gam...",
+        "fullContent": "Pop artist Lady Gaga announced that she will portray the character Aurelia, described as a shape‑shifting woman‑creature, in the upcoming video game The Witcher 4. A trailer released for the game shows the character eating a human carcass and wiping blood from her face while delivering the line, “We must change the world, lest the horrors devour us.”\n\nIn an interview with Variety published on December 14, Gaga said she performed the scene through motion‑capture technology, describing the process as “like dance” and noting that it differs from film or stage performance. She referred to Aurelia as a “bold and powerful ruler” and responded that details about any additional contributions, such as singing, will be revealed later. The Witcher 4, based on Andrzej Sapkowski’s novels, is scheduled for release in 2028, and Gaga mentioned she has previously played The Witcher games, watched the Netflix series, and is familiar with the franchise’s fan community."
       },
       "es": {
-        "title": "Aspectos Destacados de la Industria de Videojuegos en 2026 y Lanzamientos Relevantes",
-        "description": "El año 2026 presentó una combinación de desarrollos importantes y desafíos dentro del sector de los videojuegos. Se lanzaron múltiples títulos, al ...",
-        "fullContent": "El año 2026 presentó una combinación de desarrollos importantes y desafíos dentro del sector de los videojuegos. Se lanzaron múltiples títulos, al mismo tiempo que la industria experimentó reducciones de personal, incluyendo despidos que afectaron a miles de empleados de Xbox y el cierre de BioWare por parte de Electronic Arts. Sony anunció la descontinuación de los discos físicos de juegos, y el sector está abordando la incorporación de tecnologías de IA generativa.\n\nA pesar de estas circunstancias, una variedad de juegos llegó al mercado, abarcando un lanzamiento a gran escala que estableció un récord en el entretenimiento y una aventura independiente que surgió sin anticipación previa. El artículo adjunto presenta una lista no clasificada de diez juegos seleccionados de 2026, junto con menciones honoríficas adicionales.\n\nEntre los lanzamientos, Rockstar Games presentó Grand Theft Auto VI, un título de mundo abierto ambientado en una representación del sur de Florida. El juego incluye a los protagonistas Jason Duval y Lucia Caminos, cuyo objetivo narrativo es localizar a su hijo pequeño."
+        "title": "Lady Gaga confirma papel en captura de movimiento como Aurelia en The Witcher 4",
+        "description": "La cantante Lady Gaga anunció que interpretará a Aurelia, una criatura femenina con capacidad de cambiar de forma, en el próximo videojuego The Wit...",
+        "fullContent": "La cantante Lady Gaga anunció que interpretará a Aurelia, una criatura femenina con capacidad de cambiar de forma, en el próximo videojuego The Witcher 4. Un tráiler del proyecto muestra al personaje consumiendo un cadáver humano y limpiándose la sangre del rostro mientras pronuncia la frase: “We must change the world, lest the horrors devour us.”\n\nEn una entrevista concedida a Variety y publicada el 14 de diciembre, Gaga explicó que la escena se realizó mediante tecnología de captura de movimiento, describiendo la experiencia como “similar a la danza” y señalando que difiere de la actuación en cine o en el escenario. Definió a Aurelia como una “gobernante audaz y poderosa” y comentó que se revelarán más detalles sobre su posible participación vocal en el futuro. The Witcher 4, basado en los libros de Andrzej Sapkowski, tiene previsto su lanzamiento en 2028; Gaga añadió que ha jugado a entregas anteriores de la saga, ha visto la serie de Netflix y conoce la comunidad de seguidores del juego."
       }
     },
     {
-      "id": "0d70c855879a3de306ea81208ce1d2f1",
+      "id": "0a4d66f6ab12560ee5a8cf800d7b85a6",
       "tag": "NEWS",
-      "slug": "opciones-de-videojuegos-familiares-para-la-temporada-navidena",
-      "url": "https://www.godzgames.com/noticias/opciones-de-videojuegos-familiares-para-la-temporada-navidena/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797233610104_680.jpg",
-      "link": "https://www.npr.org/2026/12/13/nx-s1-6069524/video-games-can-bring-the-whole-family-together-this-holiday-season",
+      "slug": "sargento-de-la-policia-de-leicestershire-detenido-por-descargar-imagenes-de-abuso-infantil-y-videojuegos-con-tematica-de-incesto",
+      "url": "https://www.godzgames.com/noticias/sargento-de-la-policia-de-leicestershire-detenido-por-descargar-imagenes-de-abuso-infantil-y-videojuegos-con-tematica-de-incesto/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328394522_886.jpg",
+      "link": "https://www.bbc.com/news/articles/c32l582gv7zjo",
       "en": {
-        "title": "Family-friendly video game options highlighted for holiday gatherings",
-        "description": "NPR compiled a list of games of the year, and gaming editor James Mastromarino identified several titles that can be played by families during the ...",
-        "fullContent": "NPR compiled a list of games of the year, and gaming editor James Mastromarino identified several titles that can be played by families during the holiday season. Mastromarino mentioned a free online game accessible at krillion.io, which can be played through a web browser on any device. The game presents a category, such as naming a fizzy drink, and awards points based on the answers given; more obscure answers cause the player's avatar, a krill, to sink further toward the ocean floor.\n\nThe game is described as both a team activity, where participants shout answers and compare results, and a daily puzzle similar to Wordle, allowing players to share scores and maintain ongoing competition. In a subsequent exchange, Rascoe asked for recommendations of console-based games suitable for families, without a specific title being provided in the excerpt."
+        "title": "Leicestershire police sergeant charged with downloading child sexual abuse images and incest-themed video games",
+        "description": "A sergeant of Leicestershire Police was arrested in July 2023 following an investigation led by Merseyside Police. The investigation identified tha...",
+        "fullContent": "A sergeant of Leicestershire Police was arrested in July 2023 following an investigation led by Merseyside Police. The investigation identified that multiple devices seized from the officer's residence contained attempts to download or actual downloads of Category A indecent images of children, as well as video games featuring incest themes. Detectives also reported that the devices employed sophisticated encryption and that the officer did not provide passwords when requested.\n\nA misconduct hearing was held at the force's headquarters in Enderby on Monday. Lorena Veale, speaking on behalf of the force, confirmed that intelligence from Merseyside Police traced an IP address to the officer's home in 2023. The panel concluded that, had the sergeant not resigned from the force, the appropriate outcome would have been dismissal without notice."
       },
       "es": {
-        "title": "Opciones de videojuegos familiares para la temporada navideña",
-        "description": "NPR elaboró una lista de juegos del año y el editor de videojuegos James Mastromarino señaló varios títulos que pueden ser jugados por familias dur...",
-        "fullContent": "NPR elaboró una lista de juegos del año y el editor de videojuegos James Mastromarino señaló varios títulos que pueden ser jugados por familias durante la temporada navideña. Mastromarino mencionó un juego gratuito disponible en krillion.io, accesible desde cualquier navegador y dispositivo. El juego propone una categoría, como nombrar una bebida gaseosa, y otorga puntos según las respuestas; las respuestas más desconocidas hacen que el avatar del jugador, un krill, se hunda más en el fondo del océano.\n\nEl juego se presenta tanto como una actividad grupal, donde los participantes gritan sus respuestas y comparan resultados, como un rompecabezas diario similar a Wordle, permitiendo compartir puntuaciones y mantener una competencia continua. En una conversación posterior, Rascoe solicitó recomendaciones de juegos para consola que puedan reunir a la familia, sin que se mencione un título específico en el fragmento."
+        "title": "Sargento de la Policía de Leicestershire detenido por descargar imágenes de abuso infantil y videojuegos con temática de incesto",
+        "description": "Un sargento de la Policía de Leicestershire fue arrestado en julio de 2023 tras una investigación dirigida por la Policía de Merseyside. La investi...",
+        "fullContent": "Un sargento de la Policía de Leicestershire fue arrestado en julio de 2023 tras una investigación dirigida por la Policía de Merseyside. La investigación determinó que varios dispositivos incautados en la residencia del agente contenían intentos de descargar o descargas efectivas de imágenes indecentes de categoría A que involucraban a menores, así como videojuegos con temática de incesto. Los detectives también señalaron que los dispositivos utilizaban cifrado sofisticado y que el agente no facilitó las contraseñas solicitadas.\n\nUna audiencia de conducta se celebró el lunes en la sede de la fuerza en Enderby. Lorena Veale, en representación de la policía, confirmó que la inteligencia de Merseyside Police vinculó una dirección IP al domicilio del agente en 2023. El panel determinó que, de no haber renunciado, la medida correspondiente habría sido el despido sin preaviso."
+      }
+    },
+    {
+      "id": "990f07d4d399106cb76d128347346d45",
+      "tag": "NEWS",
+      "slug": "krillion-ofrece-respuestas-one-in-a-krillion-para-el-14-de-diciembre-de-2026",
+      "url": "https://www.godzgames.com/noticias/krillion-ofrece-respuestas-one-in-a-krillion-para-el-14-de-diciembre-de-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328396918_62.jpg",
+      "link": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-14-2026",
+      "en": {
+        "title": "Krillion provides \"One in a Krillion\" answers for December 14, 2026",
+        "description": "Krillion, a daily online game that asks players to supply the rarest possible answers to a series of prompts, has released the \"One in a Krillion\" ...",
+        "fullContent": "Krillion, a daily online game that asks players to supply the rarest possible answers to a series of prompts, has released the \"One in a Krillion\" answers for December 14, 2026. Each session, referred to as a dive, measures depth according to how uncommon the submitted answers are, and the resulting scores are compared with those of other users. The platform also hosts an endless‑run mode and a multiplayer variant called Puffer Party.\n\nAccording to the Krillion website, answers are collected from multiple online sources and are sometimes verified manually to assess rarity. The highest‑scoring answer for a prompt is labeled the \"One in a Krillion,\" a designation that may consider factors beyond pure rarity, such as fun. The game’s creator, identified as a 23‑year‑old American computer‑science graduate using the pseudonym \"kp,\" disclosed this information to address claims by impostors and to correct AI‑generated attributions that mistakenly credit a Krillion clone’s developer as the original author."
+      },
+      "es": {
+        "title": "Krillion ofrece respuestas \"One in a Krillion\" para el 14 de diciembre de 2026",
+        "description": "Krillion, un juego en línea diario que reta a los jugadores a proporcionar las respuestas más raras posibles a una serie de preguntas, ha publicado...",
+        "fullContent": "Krillion, un juego en línea diario que reta a los jugadores a proporcionar las respuestas más raras posibles a una serie de preguntas, ha publicado las respuestas \"One in a Krillion\" correspondientes al 14 de diciembre de 2026. Cada partida, denominada inmersión, mide la profundidad según la rareza de las respuestas y luego compara los resultados con los de otros usuarios. La plataforma también incluye un modo de ejecución infinita y una variante multijugador llamada Puffer Party.\n\nSegún la página oficial de Krillion, las respuestas se extraen de diversas fuentes en línea y, en ocasiones, se revisan manualmente para determinar su rareza. La respuesta con mayor puntuación para cada pregunta recibe la etiqueta \"One in a Krillion\", que puede considerar aspectos adicionales a la simple rareza, como el factor de diversión. El creador del juego, un graduado estadounidense de 23 años en ciencias de la computación que utiliza el seudónimo \"kp\", proporcionó estos datos para contrarrestar a quienes se hacen pasar por su autor y para corregir atribuciones erróneas generadas por inteligencias artificiales que señalaban a los creadores de copias como los originales."
+      }
+    },
+    {
+      "id": "d38577205e8d7edbfc36f4a6d381d980",
+      "tag": "NEWS",
+      "slug": "juegos-de-ps5-clasificados-por-valor-de-rejugabilidad",
+      "url": "https://www.godzgames.com/noticias/juegos-de-ps5-clasificados-por-valor-de-rejugabilidad/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328401360_388.jpg",
+      "link": "https://www.svg.com/2341803/ps5-games-most-replay-value-ranked/",
+      "en": {
+        "title": "PS5 Games Ranked by Replay Value",
+        "description": "Since its launch in 2020, the PlayStation 5 has accumulated a library that includes first‑party titles remade for the console as well as multiplatf...",
+        "fullContent": "Since its launch in 2020, the PlayStation 5 has accumulated a library that includes first‑party titles remade for the console as well as multiplatform releases. Some of these games continue to offer rewarding experiences after a complete playthrough, and the article highlights those titles that provide strong replayability, presenting them in a ranked list. The selection emphasizes games that were at least timed exclusives for the PS5, focusing on titles closely linked to the console’s legacy.\n\nThe 2009 PlayStation 3 game “Demon’s Souls” received a remake that was released exclusively for the PlayStation 5 in 2020. The remake was rebuilt from the ground up, featuring technical upgrades and quality‑of‑life improvements such as additional gear and the ability to pause the game. Players can experiment with different character builds and strategies to defeat bosses, and the challenge level present in the original title remains.\n\nFighting games are also mentioned as examples of titles with strong replayability, owing to the variety of modes, characters, and competitive elements they provide."
+      },
+      "es": {
+        "title": "Juegos de PS5 clasificados por valor de rejugabilidad",
+        "description": "Desde su lanzamiento en 2020, la PlayStation 5 ha reunido una biblioteca que incluye títulos de primera parte remasterizados para la consola y lanz...",
+        "fullContent": "Desde su lanzamiento en 2020, la PlayStation 5 ha reunido una biblioteca que incluye títulos de primera parte remasterizados para la consola y lanzamientos multiplataforma. Algunos de estos juegos continúan ofreciendo experiencias gratificantes después de completar su modo principal, y el artículo destaca aquellos títulos que presentan una alta rejugabilidad, presentándolos en una lista clasificada. La selección se centra en juegos que fueron al menos exclusivos temporales para la PS5, enfocándose en títulos estrechamente vinculados al legado de la consola.\n\nEl juego de PlayStation 3 de 2009 “Demon’s Souls” recibió una remake que se lanzó exclusivamente para la PlayStation 5 en 2020. El remake se reconstruyó desde cero, incorporando mejoras técnicas y de calidad de vida, como equipamiento adicional y la opción de pausar el juego. Los jugadores pueden probar diferentes configuraciones de personajes y estrategias para derrotar a los jefes, y el nivel de desafío presente en el título original se mantiene.\n\nLos juegos de lucha también se citan como ejemplos de títulos con alta rejugabilidad, debido a la variedad de modos, personajes y elementos competitivos que ofrecen."
       }
     }
   ]
