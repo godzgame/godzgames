@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-15T09:53:21.432Z",
+  "lastUpdated": "2026-12-16T05:47:26.252Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "075eab770468a10d6e70d7aabecb57d2",
+      "tag": "NEWS",
+      "slug": "lady-gaga-confirma-papel-en-captura-de-movimiento-como-aurelia-en-the-witcher-4",
+      "url": "https://www.godzgames.com/noticias/lady-gaga-confirma-papel-en-captura-de-movimiento-como-aurelia-en-the-witcher-4/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328390649_311.jpg",
+      "link": "https://www.billboard.com/music/music-news/lady-gaga-witcher-4-aurelia-eating-human-flesh-singing-1236406222/",
+      "en": {
+        "title": "Lady Gaga Confirms Motion-Capture Role as Aurelia in The Witcher 4",
+        "description": "Pop artist Lady Gaga announced that she will portray the character Aurelia, described as a shape‑shifting woman‑creature, in the upcoming video gam...",
+        "fullContent": "Pop artist Lady Gaga announced that she will portray the character Aurelia, described as a shape‑shifting woman‑creature, in the upcoming video game The Witcher 4. A trailer released for the game shows the character eating a human carcass and wiping blood from her face while delivering the line, “We must change the world, lest the horrors devour us.”\n\nIn an interview with Variety published on December 14, Gaga said she performed the scene through motion‑capture technology, describing the process as “like dance” and noting that it differs from film or stage performance. She referred to Aurelia as a “bold and powerful ruler” and responded that details about any additional contributions, such as singing, will be revealed later. The Witcher 4, based on Andrzej Sapkowski’s novels, is scheduled for release in 2028, and Gaga mentioned she has previously played The Witcher games, watched the Netflix series, and is familiar with the franchise’s fan community."
+      },
+      "es": {
+        "title": "Lady Gaga confirma papel en captura de movimiento como Aurelia en The Witcher 4",
+        "description": "La cantante Lady Gaga anunció que interpretará a Aurelia, una criatura femenina con capacidad de cambiar de forma, en el próximo videojuego The Wit...",
+        "fullContent": "La cantante Lady Gaga anunció que interpretará a Aurelia, una criatura femenina con capacidad de cambiar de forma, en el próximo videojuego The Witcher 4. Un tráiler del proyecto muestra al personaje consumiendo un cadáver humano y limpiándose la sangre del rostro mientras pronuncia la frase: “We must change the world, lest the horrors devour us.”\n\nEn una entrevista concedida a Variety y publicada el 14 de diciembre, Gaga explicó que la escena se realizó mediante tecnología de captura de movimiento, describiendo la experiencia como “similar a la danza” y señalando que difiere de la actuación en cine o en el escenario. Definió a Aurelia como una “gobernante audaz y poderosa” y comentó que se revelarán más detalles sobre su posible participación vocal en el futuro. The Witcher 4, basado en los libros de Andrzej Sapkowski, tiene previsto su lanzamiento en 2028; Gaga añadió que ha jugado a entregas anteriores de la saga, ha visto la serie de Netflix y conoce la comunidad de seguidores del juego."
+      }
+    },
+    {
+      "id": "0a4d66f6ab12560ee5a8cf800d7b85a6",
+      "tag": "NEWS",
+      "slug": "sargento-de-la-policia-de-leicestershire-detenido-por-descargar-imagenes-de-abuso-infantil-y-videojuegos-con-tematica-de-incesto",
+      "url": "https://www.godzgames.com/noticias/sargento-de-la-policia-de-leicestershire-detenido-por-descargar-imagenes-de-abuso-infantil-y-videojuegos-con-tematica-de-incesto/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328394522_886.jpg",
+      "link": "https://www.bbc.com/news/articles/c32l582gv7zjo",
+      "en": {
+        "title": "Leicestershire police sergeant charged with downloading child sexual abuse images and incest-themed video games",
+        "description": "A sergeant of Leicestershire Police was arrested in July 2023 following an investigation led by Merseyside Police. The investigation identified tha...",
+        "fullContent": "A sergeant of Leicestershire Police was arrested in July 2023 following an investigation led by Merseyside Police. The investigation identified that multiple devices seized from the officer's residence contained attempts to download or actual downloads of Category A indecent images of children, as well as video games featuring incest themes. Detectives also reported that the devices employed sophisticated encryption and that the officer did not provide passwords when requested.\n\nA misconduct hearing was held at the force's headquarters in Enderby on Monday. Lorena Veale, speaking on behalf of the force, confirmed that intelligence from Merseyside Police traced an IP address to the officer's home in 2023. The panel concluded that, had the sergeant not resigned from the force, the appropriate outcome would have been dismissal without notice."
+      },
+      "es": {
+        "title": "Sargento de la Policía de Leicestershire detenido por descargar imágenes de abuso infantil y videojuegos con temática de incesto",
+        "description": "Un sargento de la Policía de Leicestershire fue arrestado en julio de 2023 tras una investigación dirigida por la Policía de Merseyside. La investi...",
+        "fullContent": "Un sargento de la Policía de Leicestershire fue arrestado en julio de 2023 tras una investigación dirigida por la Policía de Merseyside. La investigación determinó que varios dispositivos incautados en la residencia del agente contenían intentos de descargar o descargas efectivas de imágenes indecentes de categoría A que involucraban a menores, así como videojuegos con temática de incesto. Los detectives también señalaron que los dispositivos utilizaban cifrado sofisticado y que el agente no facilitó las contraseñas solicitadas.\n\nUna audiencia de conducta se celebró el lunes en la sede de la fuerza en Enderby. Lorena Veale, en representación de la policía, confirmó que la inteligencia de Merseyside Police vinculó una dirección IP al domicilio del agente en 2023. El panel determinó que, de no haber renunciado, la medida correspondiente habría sido el despido sin preaviso."
+      }
+    },
+    {
+      "id": "990f07d4d399106cb76d128347346d45",
+      "tag": "NEWS",
+      "slug": "krillion-ofrece-respuestas-one-in-a-krillion-para-el-14-de-diciembre-de-2026",
+      "url": "https://www.godzgames.com/noticias/krillion-ofrece-respuestas-one-in-a-krillion-para-el-14-de-diciembre-de-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328396918_62.jpg",
+      "link": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-14-2026",
+      "en": {
+        "title": "Krillion provides \"One in a Krillion\" answers for December 14, 2026",
+        "description": "Krillion, a daily online game that asks players to supply the rarest possible answers to a series of prompts, has released the \"One in a Krillion\" ...",
+        "fullContent": "Krillion, a daily online game that asks players to supply the rarest possible answers to a series of prompts, has released the \"One in a Krillion\" answers for December 14, 2026. Each session, referred to as a dive, measures depth according to how uncommon the submitted answers are, and the resulting scores are compared with those of other users. The platform also hosts an endless‑run mode and a multiplayer variant called Puffer Party.\n\nAccording to the Krillion website, answers are collected from multiple online sources and are sometimes verified manually to assess rarity. The highest‑scoring answer for a prompt is labeled the \"One in a Krillion,\" a designation that may consider factors beyond pure rarity, such as fun. The game’s creator, identified as a 23‑year‑old American computer‑science graduate using the pseudonym \"kp,\" disclosed this information to address claims by impostors and to correct AI‑generated attributions that mistakenly credit a Krillion clone’s developer as the original author."
+      },
+      "es": {
+        "title": "Krillion ofrece respuestas \"One in a Krillion\" para el 14 de diciembre de 2026",
+        "description": "Krillion, un juego en línea diario que reta a los jugadores a proporcionar las respuestas más raras posibles a una serie de preguntas, ha publicado...",
+        "fullContent": "Krillion, un juego en línea diario que reta a los jugadores a proporcionar las respuestas más raras posibles a una serie de preguntas, ha publicado las respuestas \"One in a Krillion\" correspondientes al 14 de diciembre de 2026. Cada partida, denominada inmersión, mide la profundidad según la rareza de las respuestas y luego compara los resultados con los de otros usuarios. La plataforma también incluye un modo de ejecución infinita y una variante multijugador llamada Puffer Party.\n\nSegún la página oficial de Krillion, las respuestas se extraen de diversas fuentes en línea y, en ocasiones, se revisan manualmente para determinar su rareza. La respuesta con mayor puntuación para cada pregunta recibe la etiqueta \"One in a Krillion\", que puede considerar aspectos adicionales a la simple rareza, como el factor de diversión. El creador del juego, un graduado estadounidense de 23 años en ciencias de la computación que utiliza el seudónimo \"kp\", proporcionó estos datos para contrarrestar a quienes se hacen pasar por su autor y para corregir atribuciones erróneas generadas por inteligencias artificiales que señalaban a los creadores de copias como los originales."
+      }
+    },
+    {
+      "id": "d38577205e8d7edbfc36f4a6d381d980",
+      "tag": "NEWS",
+      "slug": "juegos-de-ps5-clasificados-por-valor-de-rejugabilidad",
+      "url": "https://www.godzgames.com/noticias/juegos-de-ps5-clasificados-por-valor-de-rejugabilidad/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328401360_388.jpg",
+      "link": "https://www.svg.com/2341803/ps5-games-most-replay-value-ranked/",
+      "en": {
+        "title": "PS5 Games Ranked by Replay Value",
+        "description": "Since its launch in 2020, the PlayStation 5 has accumulated a library that includes first‑party titles remade for the console as well as multiplatf...",
+        "fullContent": "Since its launch in 2020, the PlayStation 5 has accumulated a library that includes first‑party titles remade for the console as well as multiplatform releases. Some of these games continue to offer rewarding experiences after a complete playthrough, and the article highlights those titles that provide strong replayability, presenting them in a ranked list. The selection emphasizes games that were at least timed exclusives for the PS5, focusing on titles closely linked to the console’s legacy.\n\nThe 2009 PlayStation 3 game “Demon’s Souls” received a remake that was released exclusively for the PlayStation 5 in 2020. The remake was rebuilt from the ground up, featuring technical upgrades and quality‑of‑life improvements such as additional gear and the ability to pause the game. Players can experiment with different character builds and strategies to defeat bosses, and the challenge level present in the original title remains.\n\nFighting games are also mentioned as examples of titles with strong replayability, owing to the variety of modes, characters, and competitive elements they provide."
+      },
+      "es": {
+        "title": "Juegos de PS5 clasificados por valor de rejugabilidad",
+        "description": "Desde su lanzamiento en 2020, la PlayStation 5 ha reunido una biblioteca que incluye títulos de primera parte remasterizados para la consola y lanz...",
+        "fullContent": "Desde su lanzamiento en 2020, la PlayStation 5 ha reunido una biblioteca que incluye títulos de primera parte remasterizados para la consola y lanzamientos multiplataforma. Algunos de estos juegos continúan ofreciendo experiencias gratificantes después de completar su modo principal, y el artículo destaca aquellos títulos que presentan una alta rejugabilidad, presentándolos en una lista clasificada. La selección se centra en juegos que fueron al menos exclusivos temporales para la PS5, enfocándose en títulos estrechamente vinculados al legado de la consola.\n\nEl juego de PlayStation 3 de 2009 “Demon’s Souls” recibió una remake que se lanzó exclusivamente para la PlayStation 5 en 2020. El remake se reconstruyó desde cero, incorporando mejoras técnicas y de calidad de vida, como equipamiento adicional y la opción de pausar el juego. Los jugadores pueden probar diferentes configuraciones de personajes y estrategias para derrotar a los jefes, y el nivel de desafío presente en el título original se mantiene.\n\nLos juegos de lucha también se citan como ejemplos de títulos con alta rejugabilidad, debido a la variedad de modos, personajes y elementos competitivos que ofrecen."
+      }
+    },
     {
       "id": "0d5232781e70b182d499ca0e2c6187c7",
       "tag": "NEWS",

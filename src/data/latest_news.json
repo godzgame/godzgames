@@ -1,94 +1,94 @@
 {
-  "updatedAt": 1797328401437,
+  "updatedAt": 1797400046256,
   "articles": [
+    {
+      "id": "08451c7d09c67fb72f03b2a300dd5908",
+      "tag": "NEWS",
+      "slug": "resumen-de-2026-nuevos-lanzamientos-y-propuestas-de-remake-para-juegos-clasicos",
+      "url": "https://www.godzgames.com/noticias/resumen-de-2026-nuevos-lanzamientos-y-propuestas-de-remake-para-juegos-clasicos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797400030084_930.jpg",
+      "link": "https://www.gq.com/story/video-games-remake-list",
+      "en": {
+        "title": "2026 Highlights Include New Releases and Calls for Remakes of Classic Games",
+        "description": "In 2026, several high‑profile video game releases were announced. Rockstar Games launched Grand Theft Auto VI, revisiting the Vice City setting. Ni...",
+        "fullContent": "In 2026, several high‑profile video game releases were announced. Rockstar Games launched Grand Theft Auto VI, revisiting the Vice City setting. Nintendo released a version of The Legend of Zelda: Ocarina of Time for the Switch 2, and an updated version of Halo titled Halo: Campaign Evolved was made available earlier in the year.\n\nGQ editors reflected on titles from their youth and identified a number of games that could be considered for remakes, mentioning franchises such as Final Fantasy, Dark Souls, Kingdom Hearts and Jet Set Radio among others.\n\nThe article quotes author Chris Panicker, who describes Kingdom Hearts as \"a triumph of experimentation and creative talent,\" noting the collaboration between Disney animation and the Final Fantasy aesthetic, the series' visual style, soundtrack, and storyline. Panicker also mentions the upcoming release of Kingdom Hearts 4 and the possibility of a Kingdom Hearts 1 remake with modern enhancements. Regarding Final Fantasy VIII, Panicker states that the game has received criticism compared with other entries in the series, highlights its graphical advancements, complex gameplay systems, narrative twists, sci‑fi setting, and the recurring appearance of the protagonist Squall in numerous spin‑off titles."
+      },
+      "es": {
+        "title": "Resumen de 2026: Nuevos lanzamientos y propuestas de remake para juegos clásicos",
+        "description": "En 2026 se anunciaron varios lanzamientos de gran relevancia en la industria del videojuego. Rockstar Games presentó Grand Theft Auto VI, retomando...",
+        "fullContent": "En 2026 se anunciaron varios lanzamientos de gran relevancia en la industria del videojuego. Rockstar Games presentó Grand Theft Auto VI, retomando la ambientación de Vice City. Nintendo lanzó una versión de The Legend of Zelda: Ocarina of Time para la Switch 2, y se puso a disposición una versión actualizada de Halo, titulada Halo: Campaign Evolved, a principios del año.\n\nEditores de GQ revisaron los títulos de su juventud y señalaron una serie de juegos que podrían considerarse para remakes, entre ellos franquicias como Final Fantasy, Dark Souls, Kingdom Hearts y Jet Set Radio.\n\nEl artículo cita a Chris Panicker, quien describe a Kingdom Hearts como \"un triunfo de experimentación y talento creativo\", menciona la combinación de animación de Disney con la estética de Final Fantasy, el estilo visual, la banda sonora y la narrativa de la serie. Panicker también indica que, con el próximo lanzamiento de Kingdom Hearts 4, existe la posibilidad de un remake de Kingdom Hearts 1 con mejoras modernas. En cuanto a Final Fantasy VIII, Panicker señala que el juego ha recibido críticas en comparación con otras entregas, destaca sus avances gráficos, sistemas de juego complejos, giros narrativos, ambientación de ciencia ficción y la presencia recurrente del protagonista Squall en numerosos títulos derivados."
+      }
+    },
+    {
+      "id": "476669f775f2c84bb944dfc4f51a17fa",
+      "tag": "NEWS",
+      "slug": "ocho-juegos-de-espacio-y-ciencia-ficcion-para-nintendo-switch-2",
+      "url": "https://www.godzgames.com/noticias/ocho-juegos-de-espacio-y-ciencia-ficcion-para-nintendo-switch-2/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797400035522_388.jpg",
+      "link": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-on-nintendo-switch-2",
+      "en": {
+        "title": "Eight Space and Sci‑Fi Games Available on Nintendo Switch 2",
+        "description": "The article presents a list of eight space and science‑fiction titles that require the Nintendo Switch 2 console. It notes that the list is not ord...",
+        "fullContent": "The article presents a list of eight space and science‑fiction titles that require the Nintendo Switch 2 console. It notes that the list is not ordered by rank and that the website may receive an affiliate commission when purchases are made through the links provided.\n\nThe piece references Nintendo’s own science‑fiction franchises, Metroid and Star Fox, indicating that a Star Fox title is included while Metroid Prime 4 is not recommended for inclusion. It also mentions that several third‑party developers have contributed titles to the selection, expanding the range of space‑themed games available on the Switch 2."
+      },
+      "es": {
+        "title": "Ocho juegos de espacio y ciencia ficción para Nintendo Switch 2",
+        "description": "El artículo presenta una lista de ocho títulos de espacio y ciencia ficción que requieren la consola Nintendo Switch 2. Señala que la lista no está...",
+        "fullContent": "El artículo presenta una lista de ocho títulos de espacio y ciencia ficción que requieren la consola Nintendo Switch 2. Señala que la lista no está ordenada por clasificación y que el sitio web puede recibir una comisión de afiliado cuando se realizan compras a través de los enlaces proporcionados.\n\nEl texto menciona las franquicias de ciencia ficción de Nintendo, Metroid y Star Fox, indicando que un título de Star Fox está incluido mientras que Metroid Prime 4 no se recomienda para la lista. También indica que varios desarrolladores externos han aportado títulos, ampliando la oferta de juegos con temática espacial disponible en la Switch 2."
+      }
+    },
     {
       "id": "ca2112e0e39099d79a0cc9b55e56aa30",
       "tag": "NEWS",
-      "slug": "jugadores-informan-conductas-de-conduccion-en-la-vida-real-tras-jugar-gta-vi",
-      "url": "https://www.godzgames.com/noticias/jugadores-informan-conductas-de-conduccion-en-la-vida-real-tras-jugar-gta-vi/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328387640_496.jpg",
+      "slug": "jugadores-informan-sensaciones-al-conducir-en-la-vida-real-tras-jugar-gta-vi",
+      "url": "https://www.godzgames.com/noticias/jugadores-informan-sensaciones-al-conducir-en-la-vida-real-tras-jugar-gta-vi/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797400037581_536.jpg",
       "link": "https://slate.com/technology/2026/12/gta-6-video-game-psychosis.html",
       "en": {
-        "title": "Players Report Real-World Driving Behaviors After Playing GTA VI",
-        "description": "After a few days of home maintenance, a couple completed repairs, painted a bathroom, and one partner drove to a convenience store, where the vehic...",
-        "fullContent": "After a few days of home maintenance, a couple completed repairs, painted a bathroom, and one partner drove to a convenience store, where the vehicle collided with oncoming traffic and pedestrians while attempting to reach the store. The couple later paused playing Grand Theft Auto VI and one of them reminded the other not to rear‑end anyone on the way to dinner.\n\nSubsequently, a TikTok video was posted that described the feeling of driving in real life after a week of playing GTA. The creator narrated thoughts about wanting to hit orange plastic bollards, acknowledging that real‑life actions have real‑life consequences."
+        "title": "Players Report Real-World Driving Sensations After Playing GTA VI",
+        "description": "After several days of home maintenance, a couple finished their repairs and paused Grand Theft Auto VI before heading to their car. The woman remin...",
+        "fullContent": "After several days of home maintenance, a couple finished their repairs and paused Grand Theft Auto VI before heading to their car. The woman reminded her partner not to rear‑end anyone on the way to dinner.\n\nLater that night, the woman saw a TikTok video that described the feeling of driving in real life after a week of playing GTA. In the clip, the creator narrates a focus on stoplights and fences, mentions an urge to hit orange plastic bollards, and acknowledges the existence of real‑life consequences."
       },
       "es": {
-        "title": "Jugadores Informan Conductas de Conducción en la Vida Real Tras Jugar GTA VI",
-        "description": "Después de varios días de mantenimiento en una vivienda, una pareja terminó reparaciones, pintó el baño y uno de los integrantes condujo a una tien...",
-        "fullContent": "Después de varios días de mantenimiento en una vivienda, una pareja terminó reparaciones, pintó el baño y uno de los integrantes condujo a una tienda de conveniencia, donde el vehículo colisionó con tráfico en sentido contrario y peatones mientras intentaba llegar al establecimiento. Posteriormente, la pareja pausó la partida de Grand Theft Auto VI y uno de ellos le recordó al otro que no chocara a nadie de camino a la cena.\n\nMás tarde, se difundió un video en TikTok que describía la sensación de conducir en la vida real después de una semana jugando GTA. El creador narró pensamientos sobre el impulso de golpear bolardos de plástico naranja, reconociendo que las acciones en la vida real conllevan consecuencias reales."
+        "title": "Jugadores Informan Sensaciones al Conducir en la Vida Real Tras Jugar GTA VI",
+        "description": "Tras varios días de mantenimiento en el hogar, una pareja terminó sus reparaciones y pausó Grand Theft Auto VI antes de dirigirse al coche. La muje...",
+        "fullContent": "Tras varios días de mantenimiento en el hogar, una pareja terminó sus reparaciones y pausó Grand Theft Auto VI antes de dirigirse al coche. La mujer le recordó a su pareja que no chocara a nadie en el camino a la cena.\n\nMás tarde, esa misma noche, la mujer vio un video en TikTok que describía la sensación de conducir en la vida real después de una semana jugando GTA. En el clip, el creador narra su atención a los semáforos y cercas, menciona el impulso de golpear bolardos de plástico naranja y reconoce la existencia de consecuencias reales."
       }
     },
     {
-      "id": "075eab770468a10d6e70d7aabecb57d2",
+      "id": "1af3c94445d2e67c9244555cf5679f49",
       "tag": "NEWS",
-      "slug": "lady-gaga-confirma-papel-en-captura-de-movimiento-como-aurelia-en-the-witcher-4",
-      "url": "https://www.godzgames.com/noticias/lady-gaga-confirma-papel-en-captura-de-movimiento-como-aurelia-en-the-witcher-4/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328390649_311.jpg",
-      "link": "https://www.billboard.com/music/music-news/lady-gaga-witcher-4-aurelia-eating-human-flesh-singing-1236406222/",
+      "slug": "los-objetos-de-la-ultimate-edition-pueden-desaparecer-al-usar-quick-resume-en-xbox-con-gta-6",
+      "url": "https://www.godzgames.com/noticias/los-objetos-de-la-ultimate-edition-pueden-desaparecer-al-usar-quick-resume-en-xbox-con-gta-6/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797400039787_80.jpg",
+      "link": "https://mashable.com/entertainment/gta-grand-theft-auto-6-xbox-quick-resume-ultimate-edition-bug",
       "en": {
-        "title": "Lady Gaga Confirms Motion-Capture Role as Aurelia in The Witcher 4",
-        "description": "Pop artist Lady Gaga announced that she will portray the character Aurelia, described as a shape‑shifting woman‑creature, in the upcoming video gam...",
-        "fullContent": "Pop artist Lady Gaga announced that she will portray the character Aurelia, described as a shape‑shifting woman‑creature, in the upcoming video game The Witcher 4. A trailer released for the game shows the character eating a human carcass and wiping blood from her face while delivering the line, “We must change the world, lest the horrors devour us.”\n\nIn an interview with Variety published on December 14, Gaga said she performed the scene through motion‑capture technology, describing the process as “like dance” and noting that it differs from film or stage performance. She referred to Aurelia as a “bold and powerful ruler” and responded that details about any additional contributions, such as singing, will be revealed later. The Witcher 4, based on Andrzej Sapkowski’s novels, is scheduled for release in 2028, and Gaga mentioned she has previously played The Witcher games, watched the Netflix series, and is familiar with the franchise’s fan community."
+        "title": "Ultimate Edition items may disappear after using Xbox Quick Resume in GTA 6",
+        "description": "Multiple users on Reddit have reported that activating the Quick Resume feature on Xbox Series consoles can cause the clothing and vehicle items in...",
+        "fullContent": "Multiple users on Reddit have reported that activating the Quick Resume feature on Xbox Series consoles can cause the clothing and vehicle items included in the Grand Theft Auto VI Ultimate Edition to disappear temporarily when the game is resumed. The same posts also mention occasional graphical and scripting irregularities after using Quick Resume, though the cause of those issues has not been confirmed.\n\nThe reports indicate that fully exiting GTA VI through the Xbox guide menu restores the missing items, provided the player saves beforehand. An April 2026 system update also allows Quick Resume to be disabled for individual games; the option can be accessed in the console settings. The author of the original note plays on a PlayStation 5 and has not experienced the behavior personally."
       },
       "es": {
-        "title": "Lady Gaga confirma papel en captura de movimiento como Aurelia en The Witcher 4",
-        "description": "La cantante Lady Gaga anunció que interpretará a Aurelia, una criatura femenina con capacidad de cambiar de forma, en el próximo videojuego The Wit...",
-        "fullContent": "La cantante Lady Gaga anunció que interpretará a Aurelia, una criatura femenina con capacidad de cambiar de forma, en el próximo videojuego The Witcher 4. Un tráiler del proyecto muestra al personaje consumiendo un cadáver humano y limpiándose la sangre del rostro mientras pronuncia la frase: “We must change the world, lest the horrors devour us.”\n\nEn una entrevista concedida a Variety y publicada el 14 de diciembre, Gaga explicó que la escena se realizó mediante tecnología de captura de movimiento, describiendo la experiencia como “similar a la danza” y señalando que difiere de la actuación en cine o en el escenario. Definió a Aurelia como una “gobernante audaz y poderosa” y comentó que se revelarán más detalles sobre su posible participación vocal en el futuro. The Witcher 4, basado en los libros de Andrzej Sapkowski, tiene previsto su lanzamiento en 2028; Gaga añadió que ha jugado a entregas anteriores de la saga, ha visto la serie de Netflix y conoce la comunidad de seguidores del juego."
+        "title": "Los objetos de la Ultimate Edition pueden desaparecer al usar Quick Resume en Xbox con GTA 6",
+        "description": "Varios usuarios en Reddit han informado que al activar la función Quick Resume en consolas Xbox Series, la ropa y los vehículos incluidos en la Ult...",
+        "fullContent": "Varios usuarios en Reddit han informado que al activar la función Quick Resume en consolas Xbox Series, la ropa y los vehículos incluidos en la Ultimate Edition de Grand Theft Auto VI desaparecen temporalmente al reanudar el juego. En los mismos mensajes también se mencionan irregularidades gráficas y de scripting después de usar Quick Resume, sin que se haya confirmado su origen.\n\nLos informes indican que cerrar completamente GTA VI mediante el menú de la guía de Xbox devuelve los objetos perdidos, siempre que el jugador haya guardado antes. Una actualización del sistema de abril de 2026 permite desactivar Quick Resume para juegos individuales; la opción se encuentra en la configuración de la consola. El autor de la nota original juega en una PlayStation 5 y no ha experimentado este comportamiento de forma directa."
       }
     },
     {
-      "id": "0a4d66f6ab12560ee5a8cf800d7b85a6",
+      "id": "48fdba71b582b2658220b6f861eb607f",
       "tag": "NEWS",
-      "slug": "sargento-de-la-policia-de-leicestershire-detenido-por-descargar-imagenes-de-abuso-infantil-y-videojuegos-con-tematica-de-incesto",
-      "url": "https://www.godzgames.com/noticias/sargento-de-la-policia-de-leicestershire-detenido-por-descargar-imagenes-de-abuso-infantil-y-videojuegos-con-tematica-de-incesto/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328394522_886.jpg",
-      "link": "https://www.bbc.com/news/articles/c32l582gv7zjo",
+      "slug": "autor-aconseja-a-los-jugadores-dedicar-las-primeras-horas-a-queens-domain-antes-de-opinar",
+      "url": "https://www.godzgames.com/noticias/autor-aconseja-a-los-jugadores-dedicar-las-primeras-horas-a-queens-domain-antes-de-opinar/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797400046159_394.jpg",
+      "link": "https://kotaku.com/look-trust-me-you-just-gotta-get-through-the-first-two-hours-of-queens-domain-2001008665",
       "en": {
-        "title": "Leicestershire police sergeant charged with downloading child sexual abuse images and incest-themed video games",
-        "description": "A sergeant of Leicestershire Police was arrested in July 2023 following an investigation led by Merseyside Police. The investigation identified tha...",
-        "fullContent": "A sergeant of Leicestershire Police was arrested in July 2023 following an investigation led by Merseyside Police. The investigation identified that multiple devices seized from the officer's residence contained attempts to download or actual downloads of Category A indecent images of children, as well as video games featuring incest themes. Detectives also reported that the devices employed sophisticated encryption and that the officer did not provide passwords when requested.\n\nA misconduct hearing was held at the force's headquarters in Enderby on Monday. Lorena Veale, speaking on behalf of the force, confirmed that intelligence from Merseyside Police traced an IP address to the officer's home in 2023. The panel concluded that, had the sergeant not resigned from the force, the appropriate outcome would have been dismissal without notice."
+        "title": "Author Advises Players to Spend Initial Hours in Queen’s Domain Before Forming Opinion",
+        "description": "The author notes that a month and a half ago a short preview of the indie title Queen’s Domain was published, in which the game was compared to Fro...",
+        "fullContent": "The author notes that a month and a half ago a short preview of the indie title Queen’s Domain was published, in which the game was compared to FromSoftware’s King’s Field series. In that preview, the author identified several design elements that resemble those earlier titles.\n\nAccording to the author, some players discontinue playing within the first hour. The author encourages readers to continue for one to two hours, specifically recommending that they acquire the in‑game item referred to as the Cool Sword before deciding whether to keep playing.\n\nThe author describes the opening segment of Queen’s Domain as featuring slow progress, combat that is characterized as clunky, and enemies described as brutal, while also noting that the game provides minimal explicit guidance to the player."
       },
       "es": {
-        "title": "Sargento de la Policía de Leicestershire detenido por descargar imágenes de abuso infantil y videojuegos con temática de incesto",
-        "description": "Un sargento de la Policía de Leicestershire fue arrestado en julio de 2023 tras una investigación dirigida por la Policía de Merseyside. La investi...",
-        "fullContent": "Un sargento de la Policía de Leicestershire fue arrestado en julio de 2023 tras una investigación dirigida por la Policía de Merseyside. La investigación determinó que varios dispositivos incautados en la residencia del agente contenían intentos de descargar o descargas efectivas de imágenes indecentes de categoría A que involucraban a menores, así como videojuegos con temática de incesto. Los detectives también señalaron que los dispositivos utilizaban cifrado sofisticado y que el agente no facilitó las contraseñas solicitadas.\n\nUna audiencia de conducta se celebró el lunes en la sede de la fuerza en Enderby. Lorena Veale, en representación de la policía, confirmó que la inteligencia de Merseyside Police vinculó una dirección IP al domicilio del agente en 2023. El panel determinó que, de no haber renunciado, la medida correspondiente habría sido el despido sin preaviso."
-      }
-    },
-    {
-      "id": "990f07d4d399106cb76d128347346d45",
-      "tag": "NEWS",
-      "slug": "krillion-ofrece-respuestas-one-in-a-krillion-para-el-14-de-diciembre-de-2026",
-      "url": "https://www.godzgames.com/noticias/krillion-ofrece-respuestas-one-in-a-krillion-para-el-14-de-diciembre-de-2026/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328396918_62.jpg",
-      "link": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-14-2026",
-      "en": {
-        "title": "Krillion provides \"One in a Krillion\" answers for December 14, 2026",
-        "description": "Krillion, a daily online game that asks players to supply the rarest possible answers to a series of prompts, has released the \"One in a Krillion\" ...",
-        "fullContent": "Krillion, a daily online game that asks players to supply the rarest possible answers to a series of prompts, has released the \"One in a Krillion\" answers for December 14, 2026. Each session, referred to as a dive, measures depth according to how uncommon the submitted answers are, and the resulting scores are compared with those of other users. The platform also hosts an endless‑run mode and a multiplayer variant called Puffer Party.\n\nAccording to the Krillion website, answers are collected from multiple online sources and are sometimes verified manually to assess rarity. The highest‑scoring answer for a prompt is labeled the \"One in a Krillion,\" a designation that may consider factors beyond pure rarity, such as fun. The game’s creator, identified as a 23‑year‑old American computer‑science graduate using the pseudonym \"kp,\" disclosed this information to address claims by impostors and to correct AI‑generated attributions that mistakenly credit a Krillion clone’s developer as the original author."
-      },
-      "es": {
-        "title": "Krillion ofrece respuestas \"One in a Krillion\" para el 14 de diciembre de 2026",
-        "description": "Krillion, un juego en línea diario que reta a los jugadores a proporcionar las respuestas más raras posibles a una serie de preguntas, ha publicado...",
-        "fullContent": "Krillion, un juego en línea diario que reta a los jugadores a proporcionar las respuestas más raras posibles a una serie de preguntas, ha publicado las respuestas \"One in a Krillion\" correspondientes al 14 de diciembre de 2026. Cada partida, denominada inmersión, mide la profundidad según la rareza de las respuestas y luego compara los resultados con los de otros usuarios. La plataforma también incluye un modo de ejecución infinita y una variante multijugador llamada Puffer Party.\n\nSegún la página oficial de Krillion, las respuestas se extraen de diversas fuentes en línea y, en ocasiones, se revisan manualmente para determinar su rareza. La respuesta con mayor puntuación para cada pregunta recibe la etiqueta \"One in a Krillion\", que puede considerar aspectos adicionales a la simple rareza, como el factor de diversión. El creador del juego, un graduado estadounidense de 23 años en ciencias de la computación que utiliza el seudónimo \"kp\", proporcionó estos datos para contrarrestar a quienes se hacen pasar por su autor y para corregir atribuciones erróneas generadas por inteligencias artificiales que señalaban a los creadores de copias como los originales."
-      }
-    },
-    {
-      "id": "d38577205e8d7edbfc36f4a6d381d980",
-      "tag": "NEWS",
-      "slug": "juegos-de-ps5-clasificados-por-valor-de-rejugabilidad",
-      "url": "https://www.godzgames.com/noticias/juegos-de-ps5-clasificados-por-valor-de-rejugabilidad/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797328401360_388.jpg",
-      "link": "https://www.svg.com/2341803/ps5-games-most-replay-value-ranked/",
-      "en": {
-        "title": "PS5 Games Ranked by Replay Value",
-        "description": "Since its launch in 2020, the PlayStation 5 has accumulated a library that includes first‑party titles remade for the console as well as multiplatf...",
-        "fullContent": "Since its launch in 2020, the PlayStation 5 has accumulated a library that includes first‑party titles remade for the console as well as multiplatform releases. Some of these games continue to offer rewarding experiences after a complete playthrough, and the article highlights those titles that provide strong replayability, presenting them in a ranked list. The selection emphasizes games that were at least timed exclusives for the PS5, focusing on titles closely linked to the console’s legacy.\n\nThe 2009 PlayStation 3 game “Demon’s Souls” received a remake that was released exclusively for the PlayStation 5 in 2020. The remake was rebuilt from the ground up, featuring technical upgrades and quality‑of‑life improvements such as additional gear and the ability to pause the game. Players can experiment with different character builds and strategies to defeat bosses, and the challenge level present in the original title remains.\n\nFighting games are also mentioned as examples of titles with strong replayability, owing to the variety of modes, characters, and competitive elements they provide."
-      },
-      "es": {
-        "title": "Juegos de PS5 clasificados por valor de rejugabilidad",
-        "description": "Desde su lanzamiento en 2020, la PlayStation 5 ha reunido una biblioteca que incluye títulos de primera parte remasterizados para la consola y lanz...",
-        "fullContent": "Desde su lanzamiento en 2020, la PlayStation 5 ha reunido una biblioteca que incluye títulos de primera parte remasterizados para la consola y lanzamientos multiplataforma. Algunos de estos juegos continúan ofreciendo experiencias gratificantes después de completar su modo principal, y el artículo destaca aquellos títulos que presentan una alta rejugabilidad, presentándolos en una lista clasificada. La selección se centra en juegos que fueron al menos exclusivos temporales para la PS5, enfocándose en títulos estrechamente vinculados al legado de la consola.\n\nEl juego de PlayStation 3 de 2009 “Demon’s Souls” recibió una remake que se lanzó exclusivamente para la PlayStation 5 en 2020. El remake se reconstruyó desde cero, incorporando mejoras técnicas y de calidad de vida, como equipamiento adicional y la opción de pausar el juego. Los jugadores pueden probar diferentes configuraciones de personajes y estrategias para derrotar a los jefes, y el nivel de desafío presente en el título original se mantiene.\n\nLos juegos de lucha también se citan como ejemplos de títulos con alta rejugabilidad, debido a la variedad de modos, personajes y elementos competitivos que ofrecen."
+        "title": "Autor aconseja a los jugadores dedicar las primeras horas a Queen’s Domain antes de opinar",
+        "description": "El autor indica que, hace aproximadamente mes y medio, se publicó una breve reseña de la producción indie Queen’s Domain, en la que se comparó el j...",
+        "fullContent": "El autor indica que, hace aproximadamente mes y medio, se publicó una breve reseña de la producción indie Queen’s Domain, en la que se comparó el juego con la serie King’s Field de FromSoftware. En esa reseña se señalaron varios elementos de diseño que recuerdan a esos títulos anteriores.\n\nSegún el autor, algunos jugadores abandonan el juego dentro de la primera hora. El autor recomienda a los lectores que continúen jugando durante una o dos horas, sugiriendo específicamente que obtengan el objeto llamado Cool Sword antes de decidir si siguen o no.\n\nEl autor describe la fase inicial de Queen’s Domain como de progreso lento, con combates que califica de “clonky” y enemigos descritos como brutales, además de observar que el juego ofrece poca orientación explícita al jugador."
       }
     }
   ]
