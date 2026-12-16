@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-16T16:56:36.468Z",
+  "lastUpdated": "2026-12-16T23:54:43.640Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "8ab32b9035b817379204434c633176f1",
+      "tag": "NEWS",
+      "slug": "jugadores-informan-psicosis-gta-tras-el-lanzamiento-de-gta-6-psicologa-la-vincula-a-fenomenos-de-transferencia-de-juego",
+      "url": "https://www.godzgames.com/noticias/jugadores-informan-psicosis-gta-tras-el-lanzamiento-de-gta-6-psicologa-la-vincula-a-fenomenos-de-transferencia-de-juego/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797440177035_528.jpg",
+      "link": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/gta-6-video-game-psychosis",
+      "en": {
+        "title": "Players Report 'GTA Psychosis' After GTA 6 Release, Psychologist Links to Game Transfer Phenomena",
+        "description": "A month after Rockstar Games released GTA 6, some players have described experiencing intrusive thoughts while driving, altered perception of every...",
+        "fullContent": "A month after Rockstar Games released GTA 6, some players have described experiencing intrusive thoughts while driving, altered perception of everyday interactions, and brief confusion between real life and the game's mechanics. The reports have been collectively referred to on social media as “GTA psychosis.”\n\nUniversity of Bergen psychologist Angélica B. Ortiz de Gortari told Slate that the described experiences match the concept of game transfer phenomena (GTP), a term she introduced in 2010 to denote temporary influence of video‑game elements on a person’s thoughts, perceptions and behavior outside of play sessions. She noted that such moments are usually transient and do not imply a sustained loss of contact with reality.\n\nThe topic has generated a number of TikTok videos, Instagram posts and Reddit discussions. Some users mentioned having to remind themselves that real‑world driving carries consequences not present in Vice City, while others reported feeling more motivated to exercise after interacting with the game's fitness features."
+      },
+      "es": {
+        "title": "Jugadores informan 'psicosis GTA' tras el lanzamiento de GTA 6, psicóloga la vincula a fenómenos de transferencia de juego",
+        "description": "Un mes después del lanzamiento de GTA 6 por Rockstar Games, algunos jugadores describieron experiencias que incluyen pensamientos intrusivos mientr...",
+        "fullContent": "Un mes después del lanzamiento de GTA 6 por Rockstar Games, algunos jugadores describieron experiencias que incluyen pensamientos intrusivos mientras conducen, percepciones alteradas de interacciones cotidianas y confusión momentánea entre la vida real y la mecánica del juego. En las redes sociales, estos reportes se han agrupado bajo el término “psicosis GTA”.\n\nLa psicóloga Angélica B. Ortiz de Gortari, de la Universidad de Bergen, explicó a Slate que dichos episodios se alinean con el concepto de fenómenos de transferencia de juego (GTP), término que ella acuñó en 2010 para describir la influencia temporal de elementos de videojuegos en los pensamientos, percepciones y conductas de una persona fuera de la sesión de juego. Señaló que estos momentos suelen ser transitorios y no conllevan una pérdida sostenida del contacto con la realidad.\n\nEl tema ha generado videos en TikTok, publicaciones en Instagram y discusiones en Reddit. Algunos usuarios comentaron que deben recordarse a sí mismos que las consecuencias de conducir en la vida real son distintas a las del juego, mientras que otros reportaron un aumento de motivación para hacer ejercicio después de interactuar con las mecánicas de fitness del juego."
+      }
+    },
+    {
+      "id": "e7f1c397ac0e62fd9230d137bb4c2c65",
+      "tag": "NEWS",
+      "slug": "remake-de-star-wars-knights-of-the-old-republic-presentado-en-the-game-awards-2026",
+      "url": "https://www.godzgames.com/noticias/remake-de-star-wars-knights-of-the-old-republic-presentado-en-the-game-awards-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797440192730_676.jpg",
+      "link": "https://gameinformer.com/preview/2026/12/15/making-the-old-republic-feel-new-again",
+      "en": {
+        "title": "Star Wars: Knights of the Old Republic Remake Presented at The Game Awards 2026",
+        "description": "BioWare, recognized for the Mass Effect and Dragon Age series, released Star Wars: Knights of the Old Republic in 2003, a role‑playing game that al...",
+        "fullContent": "BioWare, recognized for the Mass Effect and Dragon Age series, released Star Wars: Knights of the Old Republic in 2003, a role‑playing game that allowed players to make moral choices as a Jedi in the Old Republic era. In 2021, Aspyr and PlayStation announced a remake of the title, later noting development challenges that led to Saber Interactive assuming production responsibilities. The remake was also confirmed for multiple platforms, including PlayStation 5, Xbox Series X/S, Switch 2, and PC, extending beyond the initially planned PlayStation exclusivity.\n\nDuring The Game Awards 2026, the remake was shown publicly for the first time, featuring updated visuals such as larger starships, expanded environments, refined character models, and facial animation. Game director Ivan Zorkić commented that advances in technology affect both graphics and narrative presentation, citing improvements in dialogue integration and overall fidelity compared to the original release."
+      },
+      "es": {
+        "title": "Remake de Star Wars: Knights of the Old Republic presentado en The Game Awards 2026",
+        "description": "BioWare, conocida por las series Mass Effect y Dragon Age, lanzó en 2003 Star Wars: Knights of the Old Republic, un RPG que permitía a los jugadore...",
+        "fullContent": "BioWare, conocida por las series Mass Effect y Dragon Age, lanzó en 2003 Star Wars: Knights of the Old Republic, un RPG que permitía a los jugadores tomar decisiones morales como Jedi en la era de la Antigua República. En 2021, Aspyr y PlayStation anunciaron la remake del juego, y posteriormente informaron sobre obstáculos en el desarrollo que llevaron a Saber Interactive a asumir la producción. También se confirmó que el remake saldría para varias plataformas, incluyendo PlayStation 5, Xbox Series X/S, Switch 2 y PC, ampliando su disponibilidad más allá de una exclusividad para PlayStation.\n\nEn The Game Awards 2026 se mostró por primera vez la remake, presentando mejoras visuales como naves espaciales de mayor tamaño, entornos más extensos, modelos de personajes más detallados y animación facial. El director del proyecto, Ivan Zorkić, señaló que los avances tecnológicos influyen tanto en los gráficos como en la presentación de la narrativa, destacando la integración de diálogos y una mayor fidelidad respecto a la versión original."
+      }
+    },
     {
       "id": "08451c7d09c67fb72f03b2a300dd5908",
       "tag": "NEWS",
