@@ -1,8 +1,98 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-16T05:47:26.252Z",
+  "lastUpdated": "2026-12-16T16:56:36.468Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "08451c7d09c67fb72f03b2a300dd5908",
+      "tag": "NEWS",
+      "slug": "resumen-de-2026-nuevos-lanzamientos-y-propuestas-de-remake-para-juegos-clasicos",
+      "url": "https://www.godzgames.com/noticias/resumen-de-2026-nuevos-lanzamientos-y-propuestas-de-remake-para-juegos-clasicos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797400030084_930.jpg",
+      "link": "https://www.gq.com/story/video-games-remake-list",
+      "en": {
+        "title": "2026 Highlights Include New Releases and Calls for Remakes of Classic Games",
+        "description": "In 2026, several high‑profile video game releases were announced. Rockstar Games launched Grand Theft Auto VI, revisiting the Vice City setting. Ni...",
+        "fullContent": "In 2026, several high‑profile video game releases were announced. Rockstar Games launched Grand Theft Auto VI, revisiting the Vice City setting. Nintendo released a version of The Legend of Zelda: Ocarina of Time for the Switch 2, and an updated version of Halo titled Halo: Campaign Evolved was made available earlier in the year.\n\nGQ editors reflected on titles from their youth and identified a number of games that could be considered for remakes, mentioning franchises such as Final Fantasy, Dark Souls, Kingdom Hearts and Jet Set Radio among others.\n\nThe article quotes author Chris Panicker, who describes Kingdom Hearts as \"a triumph of experimentation and creative talent,\" noting the collaboration between Disney animation and the Final Fantasy aesthetic, the series' visual style, soundtrack, and storyline. Panicker also mentions the upcoming release of Kingdom Hearts 4 and the possibility of a Kingdom Hearts 1 remake with modern enhancements. Regarding Final Fantasy VIII, Panicker states that the game has received criticism compared with other entries in the series, highlights its graphical advancements, complex gameplay systems, narrative twists, sci‑fi setting, and the recurring appearance of the protagonist Squall in numerous spin‑off titles."
+      },
+      "es": {
+        "title": "Resumen de 2026: Nuevos lanzamientos y propuestas de remake para juegos clásicos",
+        "description": "En 2026 se anunciaron varios lanzamientos de gran relevancia en la industria del videojuego. Rockstar Games presentó Grand Theft Auto VI, retomando...",
+        "fullContent": "En 2026 se anunciaron varios lanzamientos de gran relevancia en la industria del videojuego. Rockstar Games presentó Grand Theft Auto VI, retomando la ambientación de Vice City. Nintendo lanzó una versión de The Legend of Zelda: Ocarina of Time para la Switch 2, y se puso a disposición una versión actualizada de Halo, titulada Halo: Campaign Evolved, a principios del año.\n\nEditores de GQ revisaron los títulos de su juventud y señalaron una serie de juegos que podrían considerarse para remakes, entre ellos franquicias como Final Fantasy, Dark Souls, Kingdom Hearts y Jet Set Radio.\n\nEl artículo cita a Chris Panicker, quien describe a Kingdom Hearts como \"un triunfo de experimentación y talento creativo\", menciona la combinación de animación de Disney con la estética de Final Fantasy, el estilo visual, la banda sonora y la narrativa de la serie. Panicker también indica que, con el próximo lanzamiento de Kingdom Hearts 4, existe la posibilidad de un remake de Kingdom Hearts 1 con mejoras modernas. En cuanto a Final Fantasy VIII, Panicker señala que el juego ha recibido críticas en comparación con otras entregas, destaca sus avances gráficos, sistemas de juego complejos, giros narrativos, ambientación de ciencia ficción y la presencia recurrente del protagonista Squall en numerosos títulos derivados."
+      }
+    },
+    {
+      "id": "476669f775f2c84bb944dfc4f51a17fa",
+      "tag": "NEWS",
+      "slug": "ocho-juegos-de-espacio-y-ciencia-ficcion-para-nintendo-switch-2",
+      "url": "https://www.godzgames.com/noticias/ocho-juegos-de-espacio-y-ciencia-ficcion-para-nintendo-switch-2/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797400035522_388.jpg",
+      "link": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-on-nintendo-switch-2",
+      "en": {
+        "title": "Eight Space and Sci‑Fi Games Available on Nintendo Switch 2",
+        "description": "The article presents a list of eight space and science‑fiction titles that require the Nintendo Switch 2 console. It notes that the list is not ord...",
+        "fullContent": "The article presents a list of eight space and science‑fiction titles that require the Nintendo Switch 2 console. It notes that the list is not ordered by rank and that the website may receive an affiliate commission when purchases are made through the links provided.\n\nThe piece references Nintendo’s own science‑fiction franchises, Metroid and Star Fox, indicating that a Star Fox title is included while Metroid Prime 4 is not recommended for inclusion. It also mentions that several third‑party developers have contributed titles to the selection, expanding the range of space‑themed games available on the Switch 2."
+      },
+      "es": {
+        "title": "Ocho juegos de espacio y ciencia ficción para Nintendo Switch 2",
+        "description": "El artículo presenta una lista de ocho títulos de espacio y ciencia ficción que requieren la consola Nintendo Switch 2. Señala que la lista no está...",
+        "fullContent": "El artículo presenta una lista de ocho títulos de espacio y ciencia ficción que requieren la consola Nintendo Switch 2. Señala que la lista no está ordenada por clasificación y que el sitio web puede recibir una comisión de afiliado cuando se realizan compras a través de los enlaces proporcionados.\n\nEl texto menciona las franquicias de ciencia ficción de Nintendo, Metroid y Star Fox, indicando que un título de Star Fox está incluido mientras que Metroid Prime 4 no se recomienda para la lista. También indica que varios desarrolladores externos han aportado títulos, ampliando la oferta de juegos con temática espacial disponible en la Switch 2."
+      }
+    },
+    {
+      "id": "ca2112e0e39099d79a0cc9b55e56aa30",
+      "tag": "NEWS",
+      "slug": "jugadores-informan-sensaciones-al-conducir-en-la-vida-real-tras-jugar-gta-vi",
+      "url": "https://www.godzgames.com/noticias/jugadores-informan-sensaciones-al-conducir-en-la-vida-real-tras-jugar-gta-vi/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797400037581_536.jpg",
+      "link": "https://slate.com/technology/2026/12/gta-6-video-game-psychosis.html",
+      "en": {
+        "title": "Players Report Real-World Driving Sensations After Playing GTA VI",
+        "description": "After several days of home maintenance, a couple finished their repairs and paused Grand Theft Auto VI before heading to their car. The woman remin...",
+        "fullContent": "After several days of home maintenance, a couple finished their repairs and paused Grand Theft Auto VI before heading to their car. The woman reminded her partner not to rear‑end anyone on the way to dinner.\n\nLater that night, the woman saw a TikTok video that described the feeling of driving in real life after a week of playing GTA. In the clip, the creator narrates a focus on stoplights and fences, mentions an urge to hit orange plastic bollards, and acknowledges the existence of real‑life consequences."
+      },
+      "es": {
+        "title": "Jugadores Informan Sensaciones al Conducir en la Vida Real Tras Jugar GTA VI",
+        "description": "Tras varios días de mantenimiento en el hogar, una pareja terminó sus reparaciones y pausó Grand Theft Auto VI antes de dirigirse al coche. La muje...",
+        "fullContent": "Tras varios días de mantenimiento en el hogar, una pareja terminó sus reparaciones y pausó Grand Theft Auto VI antes de dirigirse al coche. La mujer le recordó a su pareja que no chocara a nadie en el camino a la cena.\n\nMás tarde, esa misma noche, la mujer vio un video en TikTok que describía la sensación de conducir en la vida real después de una semana jugando GTA. En el clip, el creador narra su atención a los semáforos y cercas, menciona el impulso de golpear bolardos de plástico naranja y reconoce la existencia de consecuencias reales."
+      }
+    },
+    {
+      "id": "1af3c94445d2e67c9244555cf5679f49",
+      "tag": "NEWS",
+      "slug": "los-objetos-de-la-ultimate-edition-pueden-desaparecer-al-usar-quick-resume-en-xbox-con-gta-6",
+      "url": "https://www.godzgames.com/noticias/los-objetos-de-la-ultimate-edition-pueden-desaparecer-al-usar-quick-resume-en-xbox-con-gta-6/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797400039787_80.jpg",
+      "link": "https://mashable.com/entertainment/gta-grand-theft-auto-6-xbox-quick-resume-ultimate-edition-bug",
+      "en": {
+        "title": "Ultimate Edition items may disappear after using Xbox Quick Resume in GTA 6",
+        "description": "Multiple users on Reddit have reported that activating the Quick Resume feature on Xbox Series consoles can cause the clothing and vehicle items in...",
+        "fullContent": "Multiple users on Reddit have reported that activating the Quick Resume feature on Xbox Series consoles can cause the clothing and vehicle items included in the Grand Theft Auto VI Ultimate Edition to disappear temporarily when the game is resumed. The same posts also mention occasional graphical and scripting irregularities after using Quick Resume, though the cause of those issues has not been confirmed.\n\nThe reports indicate that fully exiting GTA VI through the Xbox guide menu restores the missing items, provided the player saves beforehand. An April 2026 system update also allows Quick Resume to be disabled for individual games; the option can be accessed in the console settings. The author of the original note plays on a PlayStation 5 and has not experienced the behavior personally."
+      },
+      "es": {
+        "title": "Los objetos de la Ultimate Edition pueden desaparecer al usar Quick Resume en Xbox con GTA 6",
+        "description": "Varios usuarios en Reddit han informado que al activar la función Quick Resume en consolas Xbox Series, la ropa y los vehículos incluidos en la Ult...",
+        "fullContent": "Varios usuarios en Reddit han informado que al activar la función Quick Resume en consolas Xbox Series, la ropa y los vehículos incluidos en la Ultimate Edition de Grand Theft Auto VI desaparecen temporalmente al reanudar el juego. En los mismos mensajes también se mencionan irregularidades gráficas y de scripting después de usar Quick Resume, sin que se haya confirmado su origen.\n\nLos informes indican que cerrar completamente GTA VI mediante el menú de la guía de Xbox devuelve los objetos perdidos, siempre que el jugador haya guardado antes. Una actualización del sistema de abril de 2026 permite desactivar Quick Resume para juegos individuales; la opción se encuentra en la configuración de la consola. El autor de la nota original juega en una PlayStation 5 y no ha experimentado este comportamiento de forma directa."
+      }
+    },
+    {
+      "id": "48fdba71b582b2658220b6f861eb607f",
+      "tag": "NEWS",
+      "slug": "autor-aconseja-a-los-jugadores-dedicar-las-primeras-horas-a-queens-domain-antes-de-opinar",
+      "url": "https://www.godzgames.com/noticias/autor-aconseja-a-los-jugadores-dedicar-las-primeras-horas-a-queens-domain-antes-de-opinar/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797400046159_394.jpg",
+      "link": "https://kotaku.com/look-trust-me-you-just-gotta-get-through-the-first-two-hours-of-queens-domain-2001008665",
+      "en": {
+        "title": "Author Advises Players to Spend Initial Hours in Queen’s Domain Before Forming Opinion",
+        "description": "The author notes that a month and a half ago a short preview of the indie title Queen’s Domain was published, in which the game was compared to Fro...",
+        "fullContent": "The author notes that a month and a half ago a short preview of the indie title Queen’s Domain was published, in which the game was compared to FromSoftware’s King’s Field series. In that preview, the author identified several design elements that resemble those earlier titles.\n\nAccording to the author, some players discontinue playing within the first hour. The author encourages readers to continue for one to two hours, specifically recommending that they acquire the in‑game item referred to as the Cool Sword before deciding whether to keep playing.\n\nThe author describes the opening segment of Queen’s Domain as featuring slow progress, combat that is characterized as clunky, and enemies described as brutal, while also noting that the game provides minimal explicit guidance to the player."
+      },
+      "es": {
+        "title": "Autor aconseja a los jugadores dedicar las primeras horas a Queen’s Domain antes de opinar",
+        "description": "El autor indica que, hace aproximadamente mes y medio, se publicó una breve reseña de la producción indie Queen’s Domain, en la que se comparó el j...",
+        "fullContent": "El autor indica que, hace aproximadamente mes y medio, se publicó una breve reseña de la producción indie Queen’s Domain, en la que se comparó el juego con la serie King’s Field de FromSoftware. En esa reseña se señalaron varios elementos de diseño que recuerdan a esos títulos anteriores.\n\nSegún el autor, algunos jugadores abandonan el juego dentro de la primera hora. El autor recomienda a los lectores que continúen jugando durante una o dos horas, sugiriendo específicamente que obtengan el objeto llamado Cool Sword antes de decidir si siguen o no.\n\nEl autor describe la fase inicial de Queen’s Domain como de progreso lento, con combates que califica de “clonky” y enemigos descritos como brutales, además de observar que el juego ofrece poca orientación explícita al jugador."
+      }
+    },
     {
       "id": "075eab770468a10d6e70d7aabecb57d2",
       "tag": "NEWS",
