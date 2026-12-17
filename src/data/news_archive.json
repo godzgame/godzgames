@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-17T12:43:08.534Z",
+  "lastUpdated": "2026-12-17T21:55:48.230Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "a215596a63a70093957fdb043a0b6744",
+      "tag": "NEWS",
+      "slug": "geoff-keighley-supuestamente-solicito-pago-a-saber-interactive-tras-fuga-del-trailer-de-kotor-remake",
+      "url": "https://www.godzgames.com/noticias/geoff-keighley-supuestamente-solicito-pago-a-saber-interactive-tras-fuga-del-trailer-de-kotor-remake/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797511381553_862.jpg",
+      "link": "https://80.lv/articles/geoff-keighley-reportedly-asked-saber-to-pay-for-kotor-remake-s-game-awards-spot-after-leak",
+      "en": {
+        "title": "Geoff Keighley Allegedly Requested Payment from Saber Interactive After KOTOR Remake Trailer Leak",
+        "description": "According to Bloomberg reporting, the remake of Star Wars: Knights of the Old Republic was scheduled to be the final, complimentary world premiere ...",
+        "fullContent": "According to Bloomberg reporting, the remake of Star Wars: Knights of the Old Republic was scheduled to be the final, complimentary world premiere at The Game Awards 2026. The trailer appeared on the Xbox Store before the event, prompting Geoff Keighley to contact Saber Interactive's marketing team in Los Angeles on the evening of December 9, the day before the ceremony, and inform them that the video would be withdrawn.\n\nSources close to the situation say that Keighley and Saber representatives met in the lobby bar of the JW Marriott to discuss the matter. After several conversations, a request for a payment was conveyed to Saber, which had prepared developers and voice actors for the presentation. The slot originally intended for the trailer was to be shown second to last, ahead of the Game of the Year award. While trailer slots at the awards can run into the hundreds of thousands of dollars, Bloomberg notes that a three‑minute spot at the 2025 ceremony was reported to exceed one million dollars; the specific amount requested in this case was not disclosed."
+      },
+      "es": {
+        "title": "Geoff Keighley supuestamente solicitó pago a Saber Interactive tras fuga del tráiler de KOTOR Remake",
+        "description": "Según informó Bloomberg, el remake de Star Wars: Knights of the Old Republic estaba previsto para ser el último estreno mundial gratuito durante Th...",
+        "fullContent": "Según informó Bloomberg, el remake de Star Wars: Knights of the Old Republic estaba previsto para ser el último estreno mundial gratuito durante The Game Awards 2026. El tráiler se filtró en la tienda de Xbox antes del evento, lo que llevó a Geoff Keighley a contactar al departamento de marketing de Saber Interactive en Los Ángeles la noche del 9 de diciembre, día anterior a la ceremonia, y comunicarles que retiraría el video.\n\nFuentes cercanas al asunto relatan que Keighley y representantes de Saber se reunieron en el bar del vestíbulo del JW Marriott para tratar la situación. Tras varias conversaciones, se transmitió a Saber una solicitud de pago, a pesar de que la compañía había reunido a desarrolladores y actores de voz para la presentación. El espacio previsto para el tráiler debía mostrarse como penúltimo, antes del premio al Juego del Año. Bloomberg indica que los espacios para tráileres en los premios pueden costar varios cientos de miles de dólares; por ejemplo, un segmento de tres minutos en la edición de 2025 se reportó por encima del millón de dólares, aunque no se reveló la cifra exacta solicitada en este caso."
+      }
+    },
+    {
+      "id": "f783b1285e7beaac700975ac93d28110",
+      "tag": "NEWS",
+      "slug": "fondo-de-inversion-publico-crea-savvy-entertainment-fusionando-savvy-games-group-con-electronic-arts-bajo-la-direccion-de-andrew-wilson",
+      "url": "https://www.godzgames.com/noticias/fondo-de-inversion-publico-crea-savvy-entertainment-fusionando-savvy-games-group-con-electronic-arts-bajo-la-direccion-de-andrew-wilson/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797511386381_99.jpg",
+      "link": "https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095/",
+      "en": {
+        "title": "Public Investment Fund creates Savvy Entertainment, merging Savvy Games Group with Electronic Arts under CEO Andrew Wilson",
+        "description": "Saudi Arabia’s Public Investment Fund (PIF) announced the formation of Savvy Entertainment, a media company that will bring together the fund’s Sav...",
+        "fullContent": "Saudi Arabia’s Public Investment Fund (PIF) announced the formation of Savvy Entertainment, a media company that will bring together the fund’s Savvy Games Group and video game publisher Electronic Arts (EA). The new entity will be headed by EA’s long‑time chief executive Andrew Wilson, while EA will continue to operate as a separate company and brand within the structure.\n\nPIF acquired a controlling stake of more than 93 percent in EA in August through a $55 billion leveraged buyout that also involved minority investors Silver Lake and Jared Kushner’s Affinity Partners. Since the transaction closed, EA has reduced its workforce by 3 percent of roughly 14,500 employees and has discontinued operations at BioWare, the studio behind the Mass Effect series.\n\nSubject to regulatory approval, the reorganization places EA in a portfolio that already includes Savvy Games Group assets such as Monopoly Go, the mobile game developer Scopely (acquired in 2023), and the esports organization ESL FACEIT Group (acquired in 2022). PIF stated that the companies in Savvy Entertainment will retain their creative identities and operating autonomy while exploring commercial collaboration across their intellectual property, technology and creative capabilities. The potential combination was first reported by the Financial Times."
+      },
+      "es": {
+        "title": "Fondo de Inversión Público crea Savvy Entertainment, fusionando Savvy Games Group con Electronic Arts bajo la dirección de Andrew Wilson",
+        "description": "El Fondo de Inversión Público de Arabia Saudí (PIF) anunció la creación de Savvy Entertainment, una compañía de medios que integrará el grupo Savvy...",
+        "fullContent": "El Fondo de Inversión Público de Arabia Saudí (PIF) anunció la creación de Savvy Entertainment, una compañía de medios que integrará el grupo Savvy Games y el editor de videojuegos Electronic Arts (EA). La nueva entidad será dirigida por Andrew Wilson, director ejecutivo de EA, mientras que EA seguirá operando como una empresa y marca independientes dentro de la estructura.\n\nPIF obtuvo una participación mayoritaria de más del 93 % en EA en agosto mediante una compra apalancada de 55 mil millones de dólares que también incluyó a los inversores minoritarios Silver Lake y Affinity Partners, la firma de Jared Kushner. Desde el cierre del acuerdo, EA ha reducido su plantilla en un 3 % de aproximadamente 14 500 empleados y ha cerrado la desarrolladora BioWare, responsable de la serie Mass Effect.\n\nSujeta a la aprobación regulatoria, la reorganización incorporará a EA en un portafolio que ya incluye marcas del Savvy Games Group, como Monopoly Go, el desarrollador de juegos móviles Scopely (adquirido en 2023) y la empresa de esports ESL FACEIT Group (adquirida en 2022). Según el PIF, las compañías de Savvy Entertainment mantendrán sus identidades creativas y autonomía operativa, al tiempo que buscarán oportunidades de colaboración comercial entre sus propiedades intelectuales, tecnología y capacidades creativas. La posible combinación fue reportada inicialmente por el Financial Times."
+      }
+    },
+    {
+      "id": "8587fd2d640375a1894666786cdb0509",
+      "tag": "NEWS",
+      "slug": "electronic-arts-se-fusiona-con-savvy-games-de-arabia-saudita-y-crea-savvy-entertainment",
+      "url": "https://www.godzgames.com/noticias/electronic-arts-se-fusiona-con-savvy-games-de-arabia-saudita-y-crea-savvy-entertainment/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797511388486_963.jpg",
+      "link": "https://deadline.com/2026/12/electronic-arts-merging-saudi-savvy-entertainment-1237251996/",
+      "en": {
+        "title": "Electronic Arts to Merge with Saudi Arabia's Savvy Games, Forming Savvy Entertainment",
+        "description": "Electronic Arts announced a merger with Saudi Arabia's Savvy Games, resulting in the creation of a new entity called Savvy Entertainment. The combi...",
+        "fullContent": "Electronic Arts announced a merger with Saudi Arabia's Savvy Games, resulting in the creation of a new entity called Savvy Entertainment. The combined organization will operate across console, PC, mobile gaming and esports, and will include franchises such as MONOPOLY GO!, Pokémon Go, EA SportsFC, Madden NFL, The Sims and Battlefield. Andrew Wilson, CEO of EA, will lead Savvy Entertainment while retaining his role at EA, and Stuart Canfield will serve as chief financial officer for the new company while continuing as EA's CFO.\n\nThe Public Investment Fund (PIF) stated that the companies within Savvy Entertainment will keep their individual creative identities and operational autonomy under the established governance framework. The merger aligns with Saudi Arabia's economic diversification strategy, and PIF's deputy governor Turqi Alnowaiser highlighted the focus on entertainment and sports as strategic investment areas, emphasizing the potential for collaboration across the portfolio's intellectual property, technology and creative capabilities."
+      },
+      "es": {
+        "title": "Electronic Arts se fusiona con Savvy Games de Arabia Saudita y crea Savvy Entertainment",
+        "description": "Electronic Arts informó que se fusionará con Savvy Games, la empresa saudí, para crear una nueva entidad denominada Savvy Entertainment. La organiz...",
+        "fullContent": "Electronic Arts informó que se fusionará con Savvy Games, la empresa saudí, para crear una nueva entidad denominada Savvy Entertainment. La organización combinada abarcará juegos de consola, PC, móvil y esports, e incluirá franquicias como MONOPOLY GO!, Pokémon Go, EA SportsFC, Madden NFL, The Sims y Battlefield. Andrew Wilson, CEO de EA, encabezará Savvy Entertainment manteniendo su cargo en EA, y Stuart Canfield asumirá la función de director financiero del nuevo grupo sin dejar su puesto de CFO en EA.\n\nEl Fondo de Inversión Pública (PIF) indicó que las compañías que forman parte de Savvy Entertainment conservarán sus identidades creativas y autonomía operativa dentro del marco de gobernanza establecido. La fusión se inscribe en la estrategia saudí de diversificación económica, y Turqi Alnowaiser, vicegobernador del PIF, subrayó la importancia de los sectores de entretenimiento y deportes como áreas de inversión estratégica, señalando la posibilidad de colaboración entre la propiedad intelectual, la tecnología y las capacidades creativas del portafolio."
+      }
+    },
     {
       "id": "43ea6d0941e0c7818e04945dfecb352c",
       "tag": "NEWS",
