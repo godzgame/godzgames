@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-16T23:54:43.640Z",
+  "lastUpdated": "2026-12-17T05:22:52.210Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "9437f760fab9e3c537d61d130b70a9ef",
+      "tag": "NEWS",
+      "slug": "diez-juegos-similares-a-castlevania-belmonts-curse",
+      "url": "https://www.godzgames.com/noticias/diez-juegos-similares-a-castlevania-belmonts-curse/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797465268885_815.jpg",
+      "link": "https://lifehacker.com/entertainment/best-video-games-for-fans-of-castlevania-belmonts-curse",
+      "en": {
+        "title": "Ten Games Similar to Castlevania: Belmont’s Curse",
+        "description": "The Castlevania franchise is marking its 40th anniversary, and Castlevania: Belmont’s Curse, developed by Evil Empire, incorporates series elements...",
+        "fullContent": "The Castlevania franchise is marking its 40th anniversary, and Castlevania: Belmont’s Curse, developed by Evil Empire, incorporates series elements while adding gameplay updates that place it within the modern metroidvania classification. The article provides a list of ten video games that share gameplay, tone, or story aspects with Belmont’s Curse.\n\nAmong the titles mentioned are Well Dweller, in which the player controls a bird named Glimmer on a mission to rescue his family from a queen who intends to use their feathers for clothing; the game features side‑scrolling visuals and a quest for seven golden feathers, with challenges described as oriented toward casual enjoyment. The list also references Castlevania: Symphony of the Night (1997), often cited as one of the first true metroidvania games, and notes that its age may affect accessibility. Bloodstained: Ritual of the Night is identified as a modern metroidvania with mechanics comparable to classic Castlevania entries, and Prince of Persia: The Lost Crown is highlighted for its expansive, interconnected map, a playable character named Sargon, and detailed art design, with particular attention to the complexity of its map layout."
+      },
+      "es": {
+        "title": "Diez juegos similares a Castlevania: Belmont’s Curse",
+        "description": "La franquicia Castlevania celebra su 40.º aniversario, y Castlevania: Belmont’s Curse, desarrollado por Evil Empire, incluye elementos característi...",
+        "fullContent": "La franquicia Castlevania celebra su 40.º aniversario, y Castlevania: Belmont’s Curse, desarrollado por Evil Empire, incluye elementos característicos de la serie y actualizaciones de jugabilidad que lo ubican dentro de la categoría de metroidvania moderna. El artículo presenta una lista de diez videojuegos que comparten aspectos de jugabilidad, tono o historia con Belmont’s Curse.\n\nEntre los títulos señalados se encuentra Well Dweller, donde el jugador controla a un ave llamada Glimmer que debe rescatar a su familia de una reina que pretende usar sus plumas para confeccionar ropa; el juego presenta una estética side‑scroll y una búsqueda de siete plumas doradas, con desafíos descritos como orientados a un enfoque más lúdico. También se menciona Castlevania: Symphony of the Night (1997), frecuentemente citado como uno de los primeros metroidvania auténticos, y se indica que su antigüedad puede dificultar su jugabilidad. Bloodstained: Ritual of the Night se describe como un metroidvania contemporáneo con mecánicas similares a los Castlevania clásicos, y Prince of Persia: The Lost Crown se destaca por su mapa amplio e interconectado, un personaje jugable llamado Sargon y un diseño artístico detallado, haciendo hincapié en la complejidad de su estructura de mapas."
+      }
+    },
+    {
+      "id": "036f10c66a3598060d35248850b4a96e",
+      "tag": "NEWS",
+      "slug": "creadora-propone-que-los-novios-financien-viajes-de-spa-al-jugar-gta-vi",
+      "url": "https://www.godzgames.com/noticias/creadora-propone-que-los-novios-financien-viajes-de-spa-al-jugar-gta-vi/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797465283558_121.jpg",
+      "link": "https://www.yahoo.com/entertainment/articles/woman-calls-gaming-embarrassing-jokes-213957710.html",
+      "en": {
+        "title": "Creator Suggests Boyfriends Fund Spa Trips When Playing GTA VI",
+        "description": "On December 14, content creator Tyler Bender uploaded a YouTube video that revisits reactions from before and after the release of Grand Theft Auto...",
+        "fullContent": "On December 14, content creator Tyler Bender uploaded a YouTube video that revisits reactions from before and after the release of Grand Theft Auto VI on November 19. In the video she presents a proposal that boyfriends who plan to spend a weekend playing the game could pay for spa trips for their girlfriends.\n\nBender states that she has not played GTA VI, although she tried the previous installment, GTA V. She recounts an experience with an ex‑boyfriend whose gaming schedule made her feel she had to compete for his attention, a situation that eventually led to a breakup. She also acknowledges that gaming can be an acceptable hobby and a way to spend time with friends, and she encourages partners to let someone enjoy a game they have been anticipating for years.\n\nThe proposal is delivered as a joke at the end of the discussion, referencing childhood rules that made gaming a reward for completing homework or chores, and suggesting a brief period of gameplay before the couple returns to their usual routine."
+      },
+      "es": {
+        "title": "Creadora Propone que los Novios Financien Viajes de Spa al Jugar GTA VI",
+        "description": "El 14 de diciembre, la creadora de contenido Tyler Bender subió a YouTube un video que revisa reacciones antes y después del lanzamiento de Grand T...",
+        "fullContent": "El 14 de diciembre, la creadora de contenido Tyler Bender subió a YouTube un video que revisa reacciones antes y después del lanzamiento de Grand Theft Auto VI el 19 de noviembre. En el video plantea una propuesta según la cual los novios que planeen pasar un fin de semana jugando el título podrían pagar viajes de spa para sus parejas.\n\nBender indica que no ha jugado GTA VI, aunque probó la entrega anterior, GTA V. Describe una experiencia con un ex‑novio cuyo hábito de juego le hizo sentir que debía competir por su atención, lo que finalmente condujo a la ruptura. También reconoce que los videojuegos pueden ser un pasatiempo aceptable y una forma de compartir tiempo con amigos, y anima a los socios a permitir que alguien disfrute un juego que ha esperado durante años.\n\nLa propuesta se presenta como una broma al final de la discusión, aludiendo a reglas de la infancia que convertían el juego en una recompensa por terminar tareas o deberes, y sugiere un breve periodo de juego antes de que la pareja retome su rutina habitual."
+      }
+    },
     {
       "id": "8ab32b9035b817379204434c633176f1",
       "tag": "NEWS",
