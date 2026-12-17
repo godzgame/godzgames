@@ -1,8 +1,26 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-17T05:22:52.210Z",
+  "lastUpdated": "2026-12-17T12:43:08.534Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "43ea6d0941e0c7818e04945dfecb352c",
+      "tag": "NEWS",
+      "slug": "los-mejores-juegos-de-2026",
+      "url": "https://www.godzgames.com/noticias/los-mejores-juegos-de-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797484972164_845.jpg",
+      "link": "https://www.avclub.com/best-video-games-2026",
+      "en": {
+        "title": "The best games of 2026",
+        "description": "The A.V. Club published a list of the year’s best games, noting that some titles have budgets comparable to the gross domestic product of small Pac...",
+        "fullContent": "The A.V. Club published a list of the year’s best games, noting that some titles have budgets comparable to the gross domestic product of small Pacific island nations and development teams whose size matches the populations of those islands, while other titles were created by one- or two‑person teams. According to the list, both large‑scale and small‑scale projects share an approach that avoids conventional design paths.\n\nThe games on the list address themes that involve humanity’s relationship with technology, including scenarios where players can purchase flowers for a girlfriend during a murder spree, or are prompted to consider communication methods for solving problems. Each title requires players to engage with various considerations, such as historical context, combat timing, or performing stunts like riding a motorcycle off a collapsing building in a zombie apocalypse.\n\nThe list also references Fire Emblem: Fortune’s Weave, stating that while the series is known for its strategy mechanics, the game’s outcome is influenced by its character roster. The title features four interconnected campaigns starring a plucky child, a borderline psychopathic knight, a traveling musician seeking vengeance, and an additional protagonist."
+      },
+      "es": {
+        "title": "Los mejores juegos de 2026",
+        "description": "The A.V. Club publicó una lista de los mejores juegos del año, señalando que algunos títulos cuentan con presupuestos comparables al producto inter...",
+        "fullContent": "The A.V. Club publicó una lista de los mejores juegos del año, señalando que algunos títulos cuentan con presupuestos comparables al producto interno bruto de pequeñas naciones insulares del Pacífico y con equipos de desarrollo cuyo tamaño equivale a la población de esas islas, mientras que otros fueron creados por equipos de una o dos personas. Según la lista, tanto los proyectos de gran escala como los de pequeña escala comparten una metodología que evita los caminos de diseño convencionales.\n\nLos juegos incluidos en la lista abordan temáticas relacionadas con la relación de la humanidad con la tecnología, incluyendo situaciones en las que los jugadores pueden comprar flores para una novia durante una masacre, o se les invita a reflexionar sobre métodos de comunicación para resolver problemas. Cada título requiere que los jugadores consideren distintos aspectos, como el contexto histórico, el tiempo de los combates o la realización de acrobacias como lanzar una motocicleta desde un edificio que se está derrumbando en medio de un apocalipsis zombi.\n\nLa lista también menciona a Fire Emblem: Fortune’s Weave, indicando que, aunque la serie se reconoce por sus mecánicas de estrategia, el resultado del juego depende de su elenco de personajes. El título presenta cuatro campañas interconectadas protagonizadas por un niño valiente, un caballero con tendencias psicopáticas, un músico itinerante en busca de venganza y un quinto protagonista."
+      }
+    },
     {
       "id": "9437f760fab9e3c537d61d130b70a9ef",
       "tag": "NEWS",
