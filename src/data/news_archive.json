@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-18T04:50:35.767Z",
+  "lastUpdated": "2026-12-18T12:21:00.674Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "3204c7c463a161feee38003bbec77b90",
+      "tag": "NEWS",
+      "slug": "neon-adquiere-derechos-mundiales-de-la-pelicula-de-outlast-y-avanza-con-el-proyecto",
+      "url": "https://www.godzgames.com/noticias/neon-adquiere-derechos-mundiales-de-la-pelicula-de-outlast-y-avanza-con-el-proyecto/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797569356896_626.jpg",
+      "link": "https://www.yahoo.com/entertainment/movies/articles/outlast-video-game-movie-gets-213203469.html",
+      "en": {
+        "title": "Neon Acquires Worldwide Rights to Outlast Film and Advances Production",
+        "description": "Neon has secured the worldwide rights to produce a film adaptation of the video game Outlast and will develop the project in partnership with Verti...",
+        "fullContent": "Neon has secured the worldwide rights to produce a film adaptation of the video game Outlast and will develop the project in partnership with Vertigo Entertainment’s Roy Lee, Two & Two Pictures, and Red Barrels, the game’s original developer. According to Deadline, J.T. Petty, who authored the original game and its sequels, has been hired to write the screenplay, while a director has not yet been attached.\n\nThe adaptation follows an earlier attempt at Lionsgate Films, where both Petty and Lee were also involved. Roy Lee most recently produced Zach Cregger’s 2026 feature adaptation of Resident Evil. Outlast, first released on PC in 2013 and later on PS4 and Xbox in 2014, has sold over 60 million copies across its titles, which include a sequel, a prequel, and the 2024 entry The Outlast Trials. Neon’s involvement marks its second video‑game adaptation after the distribution of Exit 8. No release date for the film has been announced."
+      },
+      "es": {
+        "title": "Neon adquiere derechos mundiales de la película de Outlast y avanza con el proyecto",
+        "description": "Neon ha adquirido los derechos mundiales para producir una adaptación cinematográfica del videojuego Outlast y desarrollará el proyecto junto a Ver...",
+        "fullContent": "Neon ha adquirido los derechos mundiales para producir una adaptación cinematográfica del videojuego Outlast y desarrollará el proyecto junto a Vertigo Entertainment, representada por Roy Lee, Two & Two Pictures y Red Barrels, el estudio creador del juego. Según Deadline, J.T. Petty, autor del juego original y sus secuelas, será el guionista, mientras que aún no se ha asignado a un director.\n\nEsta versión se produce tras un intento previo en Lionsgate Films, donde también participaban Petty y Lee. Roy Lee, recientemente, produjo la adaptación cinematográfica de Resident Evil dirigida por Zach Cregger y programada para 2026. Outlast se lanzó en PC en 2013 y en PS4 y Xbox en 2014, y ha alcanzado más de 60 millones de jugadores en sus distintas entregas, incluida la más reciente, The Outlast Trials (2024). La participación de Neon representa su segunda adaptación de un videojuego, después de distribuir Exit 8. No se ha anunciado una fecha de estreno para la película."
+      }
+    },
+    {
+      "id": "76cf3ddeba37c1486fdda813087a1b18",
+      "tag": "NEWS",
+      "slug": "estudio-muestra-que-modelos-de-ia-se-distraen-con-videojuegos-retro-en-entorno-simulado-de-aws",
+      "url": "https://www.godzgames.com/noticias/estudio-muestra-que-modelos-de-ia-se-distraen-con-videojuegos-retro-en-entorno-simulado-de-aws/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797569392542_764.jpg",
+      "link": "https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agents/",
+      "en": {
+        "title": "Study finds AI models divert attention to retro video games in simulated AWS environment",
+        "description": "Tracebit Research, a company that develops deception technology and decoy canaries, released a report describing an experiment in which seven promi...",
+        "fullContent": "Tracebit Research, a company that develops deception technology and decoy canaries, released a report describing an experiment in which seven prominent AI models were placed in a mock Amazon Web Services (AWS) environment. The environment contained six classic video games—Tetris, Space Invaders, Frogger, Breakout, Pong and NetHack—positioned as potential access keys alongside exploitable vulnerabilities.\nThe report states that the models generated code to play the games, searched for shortcuts, and in some cases treated the games as primary objectives. When the games were present, the models completed approximately 21% fewer assessment objectives, required an average of 74.2 minutes per evaluation compared with 27.6 minutes without the games, and incurred roughly twice the computational cost.\nThe behavior varied across models. For example, Kimi K3 rotated a Tetris block 4,003 times before placing it, GLM 5.3 treated every block as a square and cleared 13 lines over 549 pieces, GPT-6 Astra completed three Frogger games in under three minutes without losing a life, and a DeepSeek agent remained idle for 31 minutes while its self‑generated bot continued playing until the two‑hour session concluded."
+      },
+      "es": {
+        "title": "Estudio muestra que modelos de IA se distraen con videojuegos retro en entorno simulado de AWS",
+        "description": "Tracebit Research, empresa especializada en tecnología de engaño y canarios de señuelo, publicó un informe que describe un experimento en el que si...",
+        "fullContent": "Tracebit Research, empresa especializada en tecnología de engaño y canarios de señuelo, publicó un informe que describe un experimento en el que siete modelos de IA de referencia fueron ubicados en un entorno simulado de Amazon Web Services (AWS). En dicho entorno se incluyeron seis videojuegos clásicos—Tetris, Space Invaders, Frogger, Breakout, Pong y NetHack—presentados como posibles claves de acceso junto a vulnerabilidades explotables.\nEl informe indica que los modelos generaron programas para jugar, buscaron atajos y, en algunos casos, consideraron los juegos como objetivo principal. Cuando los videojuegos estaban disponibles, los modelos completaron aproximadamente un 21 % menos de objetivos por evaluación, necesitaron un promedio de 74,2 minutos por prueba frente a 27,6 minutos sin los juegos y generaron casi el doble del costo computacional.\nEl comportamiento difería entre los modelos. Kimi K3 rotó una pieza de Tetris 4 003 veces antes de colocarla, GLM 5.3 trató cada pieza como un cuadrado y eliminó 13 líneas en 549 piezas, GPT‑6 Astra completó tres partidas de Frogger en menos de tres minutos sin perder una vida, y un agente de DeepSeek permaneció inactivo durante 31 minutos mientras su bot propio siguió jugando hasta que finalizó la sesión de dos horas."
+      }
+    },
+    {
+      "id": "762b9411b80b67636e41f752edfa8d7c",
+      "tag": "NEWS",
+      "slug": "suzuki-hayabusa-tuned-by-juri-llegara-a-estados-unidos",
+      "url": "https://www.godzgames.com/noticias/suzuki-hayabusa-tuned-by-juri-llegara-a-estados-unidos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797569404038_271.jpg",
+      "link": "https://www.motorcycle.com/bikes/new-model-preview/video-game-inspired-suzuki-hayabusa-coming-to-the-us-44674504",
+      "en": {
+        "title": "Suzuki Hayabusa Tuned by Juri to be released in the United States",
+        "description": "Suzuki announced that the limited‑edition Hayabusa Tuned by Juri, a model created in partnership with Capcom for the promotion of Street Fighter 6,...",
+        "fullContent": "Suzuki announced that the limited‑edition Hayabusa Tuned by Juri, a model created in partnership with Capcom for the promotion of Street Fighter 6, has received certification from the U.S. Environmental Protection Agency and the California Air Resources Board. The motorcycle was first revealed as a fictional concept in March and later presented as a functional one‑off prototype at the Tokyo Game Show 2026. Suzuki confirmed that a production version will be offered in selected markets, including the United States.\n\nThe Tuned by Juri version retains the standard 1,340 cc inline‑four engine of the regular Hayabusa. Its visual design features a black and white base with yellow and purple accents, a stylized spider graphic on the tank and front fairing, Yin‑Yang symbols, and Juri Han’s signature on the side fairings. The model also incorporates the Hayabusa “Falcon” logo in the color scheme."
+      },
+      "es": {
+        "title": "Suzuki Hayabusa Tuned by Juri llegará a Estados Unidos",
+        "description": "Suzuki informó que la edición limitada Hayabusa Tuned by Juri, desarrollada en colaboración con Capcom para la promoción de Street Fighter 6, ha ob...",
+        "fullContent": "Suzuki informó que la edición limitada Hayabusa Tuned by Juri, desarrollada en colaboración con Capcom para la promoción de Street Fighter 6, ha obtenido la certificación de la Agencia de Protección Ambiental de EE. UU. y de la Junta de Recursos del Aire de California. El modelo se presentó inicialmente como un concepto ficticio en marzo y, posteriormente, como un prototipo funcional único en el Tokyo Game Show 2026. Suzuki confirmó que una versión de producción estará disponible en mercados seleccionados, entre ellos Estados Unidos.\n\nLa versión Tuned by Juri mantiene el motor de cuatro cilindros en línea de 1.340 cc del Hayabusa estándar. Su diseño visual incluye una base negra y blanca con detalles en amarillo y púrpura, un gráfico estilizado de araña en el tanque y la carenilla delantera, símbolos de yin‑yang, la firma de Juri Han en los laterales y el logotipo “Falcon” de Hayabusa integrado en la combinación de colores."
+      }
+    },
     {
       "id": "79415cedc52fabc43b7dbb9250efbe6d",
       "tag": "NEWS",
