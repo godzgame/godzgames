@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-19T11:45:17.979Z",
+  "lastUpdated": "2026-12-19T16:49:34.179Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "145d6a5e1608288a4451c175eb139a95",
+      "tag": "NEWS",
+      "slug": "amazon-mgm-studios-anuncia-secuela-del-videojuego-007-first-light",
+      "url": "https://www.godzgames.com/noticias/amazon-mgm-studios-anuncia-secuela-del-videojuego-007-first-light/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797680710716_887.jpg",
+      "link": "https://www.hollywoodreporter.com/business/digital/new-james-bond-007-first-light-video-game-coming-1236780043/",
+      "en": {
+        "title": "Amazon MGM Studios Announces Sequel to 007 First Light Video Game",
+        "description": "Amazon MGM Studios confirmed that a new James Bond video game is in development, serving as a sequel to the 2023 release 007 First Light. The seque...",
+        "fullContent": "Amazon MGM Studios confirmed that a new James Bond video game is in development, serving as a sequel to the 2023 release 007 First Light. The sequel will also be created by IO Interactive, the studio known for the Hitman series. No launch window has been disclosed, which is typical for projects of this scope.\n\n007 First Light, announced in 2020, has sold more than five million copies according to the companies involved. The game places players in the role of a young, inexperienced James Bond, portrayed by actor Patrick Gibson, and presents an original storyline rather than adapting a film.\n\nAmazon MGM Studios is simultaneously producing the first James Bond film under its ownership, starring Robert Pattinson and directed by Denis Villeneuve. Michelle Rothman, vice‑president of Amazon MGM Studios, said the partnership with IO Interactive has been “outstanding” and expressed confidence in the upcoming title."
+      },
+      "es": {
+        "title": "Amazon MGM Studios anuncia secuela del videojuego 007 First Light",
+        "description": "Amazon MGM Studios confirmó que está en desarrollo un nuevo videojuego de James Bond, que será la secuela del lanzamiento de 2023, 007 First Light....",
+        "fullContent": "Amazon MGM Studios confirmó que está en desarrollo un nuevo videojuego de James Bond, que será la secuela del lanzamiento de 2023, 007 First Light. La secuela también será creada por IO Interactive, el estudio conocido por la serie Hitman. No se ha anunciado una fecha de lanzamiento, lo cual es habitual en proyectos de esta envergadura.\n\n007 First Light, anunciado en 2020, ha vendido más de cinco millones de copias según indican las compañías involucradas. El juego permite a los jugadores asumir el papel de un James Bond joven, inexperto y temerario, interpretado por el actor Patrick Gibson, y presenta una historia original sin basarse en una película.\n\nAmazon MGM Studios, por su parte, está produciendo la primera película de James Bond bajo su gestión, con Robert Pattinson como protagonista y dirigida por Denis Villeneuve. Michelle Rothman, vicepresidenta de Amazon MGM Studios, declaró que la colaboración con IO Interactive ha sido \"sobresaliente\" y manifestó confianza en el próximo título."
+      }
+    },
+    {
+      "id": "f5e71d78203c968b0408678e9d73769e",
+      "tag": "NEWS",
+      "slug": "rockstar-games-entrega-los-archivos-de-desarrollo-de-grand-theft-auto-vi-a-la-biblioteca-nacional-de-francia",
+      "url": "https://www.godzgames.com/noticias/rockstar-games-entrega-los-archivos-de-desarrollo-de-grand-theft-auto-vi-a-la-biblioteca-nacional-de-francia/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797680715711_302.jpg",
+      "link": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
+      "en": {
+        "title": "Rockstar Games donates Grand Theft Auto VI development archives to France's National Library",
+        "description": "The Bibliothèque nationale de France (BNF), which holds around 40 million items including historic manuscripts and artworks, announced that it has ...",
+        "fullContent": "The Bibliothèque nationale de France (BNF), which holds around 40 million items including historic manuscripts and artworks, announced that it has received a collection of sketches, documents and drafts related to the development of Rockstar Games' latest title, Grand Theft Auto VI (GTA VI). According to director general Philippe Lonné, this is the first instance of a studio of Rockstar's stature providing internal design materials—such as intermediate stages, sketches and working versions—to a heritage institution.\n\nGTA VI was released last month after several years of anticipation. On its opening day it generated $3.79 billion in sales and subsequently received the Game of the Year award along with seven additional categories at the annual Game Awards. The open‑world game follows two protagonists, Lucia and Jason, as they navigate the fictional city of Vice City. Development of the title spanned 13 years and involved an estimated budget of $1 billion."
+      },
+      "es": {
+        "title": "Rockstar Games entrega los archivos de desarrollo de Grand Theft Auto VI a la Biblioteca Nacional de Francia",
+        "description": "La Bibliothèque nationale de France (BNF), que cuenta con aproximadamente 40 millones de objetos, entre manuscritos históricos y obras de arte, inf...",
+        "fullContent": "La Bibliothèque nationale de France (BNF), que cuenta con aproximadamente 40 millones de objetos, entre manuscritos históricos y obras de arte, informó que ha recibido una colección de bocetos, documentos y borradores vinculados al desarrollo del último título de Rockstar Games, Grand Theft Auto VI (GTA VI). Según el director general Philippe Lonné, es la primera vez que un estudio del nivel de Rockstar entrega materiales internos de diseño—etapas intermedias, bocetos y versiones de trabajo—a una institución patrimonial.\n\nGTA VI se lanzó el mes pasado tras varios años de expectativa. En su primer día de venta alcanzó $3,79 mil millones y, poco después, obtuvo el premio Game of the Year y siete categorías adicionales en los Game Awards. El juego de mundo abierto sigue a los personajes Lucia y Jason mientras recorren la ciudad ficticia de Vice City. Su desarrollo se extendió durante 13 años y contó con un presupuesto estimado en $1 mil millones."
+      }
+    },
+    {
+      "id": "6507b59a438f77a1aca1736bcca19779",
+      "tag": "NEWS",
+      "slug": "juegos-similares-a-starfield-presentados",
+      "url": "https://www.godzgames.com/noticias/juegos-similares-a-starfield-presentados/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797680717848_455.jpg",
+      "link": "https://www.svg.com/2343821/best-video-games-like-starfield/",
+      "en": {
+        "title": "Games Comparable to Starfield Listed",
+        "description": "Starfield, developed by Bethesda, includes mechanics such as combat, exploration, base building, multiple questlines, companion recruitment, and sp...",
+        "fullContent": "Starfield, developed by Bethesda, includes mechanics such as combat, exploration, base building, multiple questlines, companion recruitment, and spaceship customization. Some players reported frustration with the implementation of interstellar travel, while others indicated a desire for additional content after completing the game.\n\nSeveral science‑fiction titles released by other developers are presented as alternatives that focus on specific aspects such as deep space exploration, combat systems, or narrative choices that affect outcomes.\n\nOne of the titles mentioned is Star Wars: Knights of the Old Republic, created by BioWare and released in 2003. The game is set approximately 4,000 years before the original Star Wars trilogy, allows players to create a character, choose between Light or Dark side alignments, acquire Force abilities, and engage in a turn‑based combat system with pause functionality. Travel to different planets and interaction with non‑player characters are also part of the experience."
+      },
+      "es": {
+        "title": "Juegos Similares a Starfield Presentados",
+        "description": "Starfield, desarrollado por Bethesda, incorpora mecánicas de combate, exploración, construcción de bases, múltiples líneas de misiones, reclutamien...",
+        "fullContent": "Starfield, desarrollado por Bethesda, incorpora mecánicas de combate, exploración, construcción de bases, múltiples líneas de misiones, reclutamiento de compañeros y personalización de naves espaciales. Algunos jugadores manifestaron frustración con la forma en que se gestiona el viaje interestelar, mientras que otros expresaron el deseo de contar con contenido adicional tras finalizar el juego.\n\nSe citan varios títulos de ciencia ficción de otros estudios como alternativas que se centran en aspectos específicos, como la exploración profunda del espacio, sistemas de combate o decisiones narrativas que modifican el desarrollo de la historia.\n\nEntre los juegos mencionados se encuentra Star Wars: Knights of the Old Republic, desarrollado por BioWare y lanzado en 2003. La historia se sitúa aproximadamente 4.000 años antes de la trilogía original de Star Wars, permite la creación de un personaje, la elección entre alineaciones de Luz o Sombra, la obtención de habilidades de la Fuerza y un sistema de combate por turnos con opción de pausa. El juego también incluye desplazamiento a distintos planetas y la interacción con personajes no jugables."
+      }
+    },
     {
       "id": "81cca0df22e698a6194eb267c1b29fe1",
       "tag": "NEWS",

@@ -1,94 +1,94 @@
 {
-  "updatedAt": 1797680717984,
+  "updatedAt": 1797698974183,
   "articles": [
+    {
+      "id": "a71cb28134be029acf6067bc16cab22f",
+      "tag": "NEWS",
+      "slug": "grand-theft-auto-vi-lidera-el-mercado-de-videojuegos-en-2026-y-aparece-en-la-lista-de-los-mejores-juegos",
+      "url": "https://www.godzgames.com/noticias/grand-theft-auto-vi-lidera-el-mercado-de-videojuegos-en-2026-y-aparece-en-la-lista-de-los-mejores-juegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797698966415_785.jpg",
+      "link": "https://www.latimes.com/entertainment-arts/list/best-video-games-of-2026-where-to-play-them-gta-6",
+      "en": {
+        "title": "Grand Theft Auto VI leads 2026 video game market and appears on top‑games list",
+        "description": "Grand Theft Auto VI was identified as the leading title in the interactive entertainment market for 2026. The game recorded pre‑release sales of mo...",
+        "fullContent": "Grand Theft Auto VI was identified as the leading title in the interactive entertainment market for 2026. The game recorded pre‑release sales of more than 30 million copies before its official launch.\n\nFollowing its release, the game generated significant activity on social media platforms, including a series of memes that feature its protagonists Jason and Lucia. The author of the source notes personal engagement with the game’s open world.\n\nThe article also references broader industry conditions, mentioning recent layoffs, studio closures, and reports that the cost of upcoming console generations may be high for many consumers. Grand Theft Auto VI is included in the author’s list of favorite games of the year, alongside titles ranging from a narrative road‑trip experience to a Star Wars‑themed racing game."
+      },
+      "es": {
+        "title": "Grand Theft Auto VI lidera el mercado de videojuegos en 2026 y aparece en la lista de los mejores juegos",
+        "description": "Grand Theft Auto VI se señaló como el título dominante en el sector del entretenimiento interactivo durante 2026. El juego alcanzó ventas previas a...",
+        "fullContent": "Grand Theft Auto VI se señaló como el título dominante en el sector del entretenimiento interactivo durante 2026. El juego alcanzó ventas previas al lanzamiento superiores a 30 millones de copias.\n\nTras su salida, el juego generó una notable actividad en redes sociales, incluyendo una serie de memes que presentan a los protagonistas Jason y Lucia. El autor del texto menciona su propia interacción con el mundo abierto del juego.\n\nEl artículo también menciona el contexto de la industria, al referirse a despidos recientes, cierres de estudios y a informes que indican que el costo de las próximas generaciones de consolas podría resultar elevado para muchos consumidores. Grand Theft Auto VI se incluye en la lista de juegos favoritos del autor del año, junto a títulos que van desde una historia de viaje por carretera hasta un juego de carreras ambientado en el universo de Star Wars."
+      }
+    },
     {
       "id": "3897ed5ffc8e70ca0eaf5061dc7c2aaf",
       "tag": "NEWS",
-      "slug": "game-informer-publica-lista-de-las-10-mejores-introducciones-de-videojuegos",
-      "url": "https://www.godzgames.com/noticias/game-informer-publica-lista-de-las-10-mejores-introducciones-de-videojuegos/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797680707385_226.jpg",
+      "slug": "game-informer-publica-lista-de-los-10-mejores-intros-de-videojuegos",
+      "url": "https://www.godzgames.com/noticias/game-informer-publica-lista-de-los-10-mejores-intros-de-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797698968351_456.jpg",
       "link": "https://gameinformer.com/feature/2026/12/18/the-top-10-best-video-game-intros-of-all-time",
       "en": {
-        "title": "Game Informer publishes list of top 10 video game intros",
-        "description": "Game Informer’s editorial team convened to discuss, debate, and eventually agree on a ranking of the ten video game introductions they consider mos...",
-        "fullContent": "Game Informer’s editorial team convened to discuss, debate, and eventually agree on a ranking of the ten video game introductions they consider most notable. The staff did not establish strict parameters for what qualifies as an intro or where it ends, but they focused on moments occurring within roughly the first hour of play, whether presented as a brief cut‑scene or an extended playable segment, that have remained memorable after the credits.\n\nThe selected games are ordered chronologically by their release dates. The article invites readers to share opinions about possible omissions or disagreements in the comments. One of the entries described is the opening of The Legend of Zelda: A Link to the Past, which begins with a short narrative setup followed by immediate gameplay during a storm, leading the player toward Hyrule Castle."
+        "title": "Game Informer publishes list of the top 10 video game intros",
+        "description": "The editorial team at Game Informer convened to discuss and reach a consensus on what they consider the top 10 best video game introductions of all...",
+        "fullContent": "The editorial team at Game Informer convened to discuss and reach a consensus on what they consider the top 10 best video game introductions of all time. The selection criteria focus on the first hour of gameplay, encompassing brief scenes or longer playable sequences that introduce the experience. No specific rules were set regarding where an intro ends, but the emphasis is on moments that remain memorable after the credits roll.\n\nThe games are presented in chronological order of their original release dates. The article invites readers to share their opinions on potential omissions or disagreements in the comments section.\n\nOne of the entries highlighted is the opening of A Link to the Past. The description notes a brief setup that establishes the legend of Hyrule, followed by Link waking on a stormy night at Princess Zelda’s request. The narrative continues with Link’s uncle departing with the sword and shield, prompting the player to disobey and explore a weather‑affected world, eventually leading to Hyrule Castle."
       },
       "es": {
-        "title": "Game Informer publica lista de las 10 mejores introducciones de videojuegos",
-        "description": "El equipo editorial de Game Informer se reunió para debatir y llegar a un consenso sobre una clasificación de las diez introducciones de videojuego...",
-        "fullContent": "El equipo editorial de Game Informer se reunió para debatir y llegar a un consenso sobre una clasificación de las diez introducciones de videojuegos que consideran más destacadas. No se establecieron reglas estrictas sobre qué se considera una introducción o cuándo termina, pero se centraron en los momentos que ocurren dentro de la primera hora aproximada del juego, ya sea como una breve escena o una secuencia jugable más extensa, y que siguen siendo recordados tras los créditos.\n\nLos juegos seleccionados se presentan en orden cronológico según su fecha de lanzamiento. El artículo invita a los lectores a comentar sobre posibles omisiones o desacuerdos. Uno de los ejemplos descritos es la apertura de The Legend of Zelda: A Link to the Past, que inicia con una breve presentación narrativa y continúa con una jugabilidad inmediata bajo una tormenta, conduciendo al jugador hacia el Castillo de Hyrule."
+        "title": "Game Informer publica lista de los 10 mejores intros de videojuegos",
+        "description": "El equipo editorial de Game Informer se reunió para debatir y llegar a un consenso sobre lo que consideran los 10 mejores intros de videojuegos de ...",
+        "fullContent": "El equipo editorial de Game Informer se reunió para debatir y llegar a un consenso sobre lo que consideran los 10 mejores intros de videojuegos de todos los tiempos. Los criterios de selección se centran en la primera hora de juego, abarcando escenas breves o secuencias jugables que introducen la experiencia. No se establecieron reglas estrictas sobre dónde termina una intro, pero se priorizan los momentos que siguen siendo recordables después de los créditos.\n\nLos juegos se presentan en orden cronológico según su fecha de lanzamiento original. El artículo invita a los lectores a comentar sobre posibles omisiones o desacuerdos.\n\nUna de las entradas destacadas es la apertura de A Link to the Past. La descripción menciona un breve contexto que establece la leyenda de Hyrule, seguido del despertar de Link en una noche tormentosa a petición de la princesa Zelda. Continúa con el tío de Link que se marcha con la espada y el escudo, incitando al jugador a desobedecer y explorar un mundo afectado por la lluvia, llegando eventualmente al castillo de Hyrule."
       }
     },
     {
       "id": "b191a548c6ce2d8e71085a773c85d23f",
       "tag": "NEWS",
-      "slug": "musica-de-los-hermanos-galeses-incluida-en-el-menu-de-pausa-de-grand-theft-auto-6",
-      "url": "https://www.godzgames.com/noticias/musica-de-los-hermanos-galeses-incluida-en-el-menu-de-pausa-de-grand-theft-auto-6/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797680708909_466.jpg",
+      "slug": "duo-electronico-gales-overmono-compuso-la-musica-de-grand-theft-auto-6",
+      "url": "https://www.godzgames.com/noticias/duo-electronico-gales-overmono-compuso-la-musica-de-grand-theft-auto-6/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797698970314_59.jpg",
       "link": "https://www.bbc.com/news/articles/c539gd1rwjveo",
       "en": {
-        "title": "Welsh brothers' music featured on Grand Theft Auto 6 pause menu",
-        "description": "Brothers Tom and Ed Russell, who produce electronic music under the name Overmono, have contributed more than 50 tracks to Grand Theft Auto 6. Amon...",
-        "fullContent": "Brothers Tom and Ed Russell, who produce electronic music under the name Overmono, have contributed more than 50 tracks to Grand Theft Auto 6. Among the compositions is the pause‑menu song \"Welcome to Leonida,\" which was created after three and a half years of work on the game’s soundtrack.\n\nThe developers noted that the scale of Grand Theft Auto 6’s launch exceeded their expectations; the title generated $3.8 billion (£2.9 billion) in revenue on its first day, making it the largest entertainment launch in history. The release also contributed to an increase in UK retail sales, according to recent data.\n\nOvermono was formed in 2015 and has released two studio albums. The duo said that hearing their music reach a broader audience through the video game was a notable experience for them."
+        "title": "Welsh electronic duo Overmono composed music for Grand Theft Auto 6",
+        "description": "Brothers Tom and Ed Russell, who perform as the electronic duo Overmono, created more than 50 tracks for the video game Grand Theft Auto 6 (GTA 6)....",
+        "fullContent": "Brothers Tom and Ed Russell, who perform as the electronic duo Overmono, created more than 50 tracks for the video game Grand Theft Auto 6 (GTA 6). The pair worked on the soundtrack for three and a half years, including the pause‑menu piece titled \"Welcome to Leonida.\" Overmono, formed in 2015 and previously releasing two studio albums, noted that the scale of the game's launch exceeded their expectations and described it as a \"wild feeling\" that a larger audience is now hearing their music through the game.\n\nGTA 6 achieved the status of the biggest entertainment launch in history, generating $3.8 billion (£2.9 billion) on its release day and contributing to higher retail sales in the United Kingdom, according to recent figures."
       },
       "es": {
-        "title": "Música de los hermanos galeses incluida en el menú de pausa de Grand Theft Auto 6",
-        "description": "Los hermanos Tom y Ed Russell, que producen música electrónica bajo el nombre Overmono, han aportado más de 50 pistas a Grand Theft Auto 6. Entre l...",
-        "fullContent": "Los hermanos Tom y Ed Russell, que producen música electrónica bajo el nombre Overmono, han aportado más de 50 pistas a Grand Theft Auto 6. Entre las composiciones se encuentra la canción del menú de pausa \"Welcome to Leonida\", creada tras tres años y medio de trabajo en la banda sonora del juego.\n\nLos creadores señalaron que la magnitud del lanzamiento de Grand Theft Auto 6 superó sus expectativas; el título generó 3.800 millones de dólares (2.900 millones de libras) en su primer día, convirtiéndose en el mayor lanzamiento de entretenimiento de la historia. El estreno también impulsó las ventas minoristas en el Reino Unido, según datos recientes.\n\nOvermono se formó en 2015 y ha publicado dos álbumes de estudio. El dúo comentó que escuchar su música llegar a una audiencia más amplia a través del videojuego representó una experiencia destacada para ellos."
+        "title": "Dúo electrónico galés Overmono compuso la música de Grand Theft Auto 6",
+        "description": "Los hermanos Tom y Ed Russell, conocidos como el dúo electrónico Overmono, produjeron más de 50 piezas musicales para el videojuego Grand Theft Aut...",
+        "fullContent": "Los hermanos Tom y Ed Russell, conocidos como el dúo electrónico Overmono, produjeron más de 50 piezas musicales para el videojuego Grand Theft Auto 6 (GTA 6). Trabajaron en la banda sonora durante tres años y medio, incluida la canción del menú de pausa titulada \"Welcome to Leonida\". Overmono, formado en 2015 y con dos álbumes de estudio publicados, comentó que la magnitud del lanzamiento del juego superó sus expectativas y describió la situación como una \"sensación salvaje\" al saber que más personas están escuchando su música a través del juego.\n\nGTA 6 se convirtió en el mayor lanzamiento de entretenimiento de la historia, generando 3.800 millones de dólares (£2.900 millones) en su primer día y contribuyendo al aumento de las ventas minoristas en el Reino Unido, según datos recientes."
       }
     },
     {
-      "id": "145d6a5e1608288a4451c175eb139a95",
+      "id": "d66321bf5f6667d28829d8f5c1b41d4b",
       "tag": "NEWS",
-      "slug": "amazon-mgm-studios-anuncia-secuela-del-videojuego-007-first-light",
-      "url": "https://www.godzgames.com/noticias/amazon-mgm-studios-anuncia-secuela-del-videojuego-007-first-light/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797680710716_887.jpg",
-      "link": "https://www.hollywoodreporter.com/business/digital/new-james-bond-007-first-light-video-game-coming-1236780043/",
+      "slug": "la-ia-no-puede-crear-gta-vi-segun-publicacion-reciente",
+      "url": "https://www.godzgames.com/noticias/la-ia-no-puede-crear-gta-vi-segun-publicacion-reciente/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797698971973_124.jpg",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "en": {
-        "title": "Amazon MGM Studios Announces Sequel to 007 First Light Video Game",
-        "description": "Amazon MGM Studios confirmed that a new James Bond video game is in development, serving as a sequel to the 2023 release 007 First Light. The seque...",
-        "fullContent": "Amazon MGM Studios confirmed that a new James Bond video game is in development, serving as a sequel to the 2023 release 007 First Light. The sequel will also be created by IO Interactive, the studio known for the Hitman series. No launch window has been disclosed, which is typical for projects of this scope.\n\n007 First Light, announced in 2020, has sold more than five million copies according to the companies involved. The game places players in the role of a young, inexperienced James Bond, portrayed by actor Patrick Gibson, and presents an original storyline rather than adapting a film.\n\nAmazon MGM Studios is simultaneously producing the first James Bond film under its ownership, starring Robert Pattinson and directed by Denis Villeneuve. Michelle Rothman, vice‑president of Amazon MGM Studios, said the partnership with IO Interactive has been “outstanding” and expressed confidence in the upcoming title."
+        "title": "AI Cannot Create GTA VI, According to Recent Post",
+        "description": "A post titled \"Of course AI can’t make GTA VI\" was published, stating that AI boosters lack the elements that make titles such as GTA and Nolan’s O...",
+        "fullContent": "A post titled \"Of course AI can’t make GTA VI\" was published, stating that AI boosters lack the elements that make titles such as GTA and Nolan’s Odyssey resonate with audiences. The text of the post includes multiple notices indicating that posts from the topic will be added to the daily email digest and the homepage feed.\n\nThe repeated notices appear three times in the content, each specifying that the posts will be included in the user's daily email summary and on the homepage feed."
       },
       "es": {
-        "title": "Amazon MGM Studios anuncia secuela del videojuego 007 First Light",
-        "description": "Amazon MGM Studios confirmó que está en desarrollo un nuevo videojuego de James Bond, que será la secuela del lanzamiento de 2023, 007 First Light....",
-        "fullContent": "Amazon MGM Studios confirmó que está en desarrollo un nuevo videojuego de James Bond, que será la secuela del lanzamiento de 2023, 007 First Light. La secuela también será creada por IO Interactive, el estudio conocido por la serie Hitman. No se ha anunciado una fecha de lanzamiento, lo cual es habitual en proyectos de esta envergadura.\n\n007 First Light, anunciado en 2020, ha vendido más de cinco millones de copias según indican las compañías involucradas. El juego permite a los jugadores asumir el papel de un James Bond joven, inexperto y temerario, interpretado por el actor Patrick Gibson, y presenta una historia original sin basarse en una película.\n\nAmazon MGM Studios, por su parte, está produciendo la primera película de James Bond bajo su gestión, con Robert Pattinson como protagonista y dirigida por Denis Villeneuve. Michelle Rothman, vicepresidenta de Amazon MGM Studios, declaró que la colaboración con IO Interactive ha sido \"sobresaliente\" y manifestó confianza en el próximo título."
+        "title": "La IA no puede crear GTA VI, según publicación reciente",
+        "description": "Se publicó un mensaje con el título \"Of course AI can’t make GTA VI\" en el que se afirma que los impulsores de IA no poseen los elementos que hacen...",
+        "fullContent": "Se publicó un mensaje con el título \"Of course AI can’t make GTA VI\" en el que se afirma que los impulsores de IA no poseen los elementos que hacen que obras como GTA y la Odisea de Nolan conecten con el público. El texto del mensaje incluye varias menciones de que las publicaciones del tema se añadirán al resumen diario de correo electrónico y al feed de la página principal.\n\nEstas notificaciones aparecen tres veces en el contenido, indicando que las publicaciones serán incluidas en el digest diario del usuario y en la página de inicio."
       }
     },
     {
-      "id": "f5e71d78203c968b0408678e9d73769e",
+      "id": "79415cedc52fabc43b7dbb9250efbe6d",
       "tag": "NEWS",
-      "slug": "rockstar-games-entrega-los-archivos-de-desarrollo-de-grand-theft-auto-vi-a-la-biblioteca-nacional-de-francia",
-      "url": "https://www.godzgames.com/noticias/rockstar-games-entrega-los-archivos-de-desarrollo-de-grand-theft-auto-vi-a-la-biblioteca-nacional-de-francia/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797680715711_302.jpg",
-      "link": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
+      "slug": "neon-adquiere-derechos-mundiales-para-producir-adaptacion-cinematografica-de-outlast",
+      "url": "https://www.godzgames.com/noticias/neon-adquiere-derechos-mundiales-para-producir-adaptacion-cinematografica-de-outlast/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797698974120_959.jpg",
+      "link": "https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215/",
       "en": {
-        "title": "Rockstar Games donates Grand Theft Auto VI development archives to France's National Library",
-        "description": "The Bibliothèque nationale de France (BNF), which holds around 40 million items including historic manuscripts and artworks, announced that it has ...",
-        "fullContent": "The Bibliothèque nationale de France (BNF), which holds around 40 million items including historic manuscripts and artworks, announced that it has received a collection of sketches, documents and drafts related to the development of Rockstar Games' latest title, Grand Theft Auto VI (GTA VI). According to director general Philippe Lonné, this is the first instance of a studio of Rockstar's stature providing internal design materials—such as intermediate stages, sketches and working versions—to a heritage institution.\n\nGTA VI was released last month after several years of anticipation. On its opening day it generated $3.79 billion in sales and subsequently received the Game of the Year award along with seven additional categories at the annual Game Awards. The open‑world game follows two protagonists, Lucia and Jason, as they navigate the fictional city of Vice City. Development of the title spanned 13 years and involved an estimated budget of $1 billion."
+        "title": "Neon Acquires Worldwide Rights to Produce Outlast Film Adaptation",
+        "description": "Neon has obtained the worldwide rights to produce a feature‑length film based on the Outlast survival‑horror video game franchise created by the Ca...",
+        "fullContent": "Neon has obtained the worldwide rights to produce a feature‑length film based on the Outlast survival‑horror video game franchise created by the Canadian studio Red Barrels. The production will be carried out in partnership with Roy Lee of Vertigo Entertainment, whose recent credit includes the Resident Evil adaptation directed by Zach Cregger, and Lucan Toh of Two & Two Pictures, known for projects such as Your Mother Your Mother Your Mother and Under the Shadow, together with Red Barrels.\n\nThe screenplay will be written by JT Petty, the writer of the original Outlast game and its sequels. No director has been announced at this time. This effort follows an earlier attempt to develop an Outlast film that was reported to be in development at Lionsgate in 2024.\n\nSince its debut in 2013, the Outlast series has reportedly reached more than 60 million players worldwide and has expanded to include the downloadable content Outlast: Whistleblower (2014), the sequel Outlast 2 (2017), the multiplayer title The Outlast Trials (2024), as well as a line of comic books. Neon’s recent film slate includes Exit 8, a psychological‑horror adaptation of a Japanese video game, and other horror titles such as Alpha, Hokum and Leviticu."
       },
       "es": {
-        "title": "Rockstar Games entrega los archivos de desarrollo de Grand Theft Auto VI a la Biblioteca Nacional de Francia",
-        "description": "La Bibliothèque nationale de France (BNF), que cuenta con aproximadamente 40 millones de objetos, entre manuscritos históricos y obras de arte, inf...",
-        "fullContent": "La Bibliothèque nationale de France (BNF), que cuenta con aproximadamente 40 millones de objetos, entre manuscritos históricos y obras de arte, informó que ha recibido una colección de bocetos, documentos y borradores vinculados al desarrollo del último título de Rockstar Games, Grand Theft Auto VI (GTA VI). Según el director general Philippe Lonné, es la primera vez que un estudio del nivel de Rockstar entrega materiales internos de diseño—etapas intermedias, bocetos y versiones de trabajo—a una institución patrimonial.\n\nGTA VI se lanzó el mes pasado tras varios años de expectativa. En su primer día de venta alcanzó $3,79 mil millones y, poco después, obtuvo el premio Game of the Year y siete categorías adicionales en los Game Awards. El juego de mundo abierto sigue a los personajes Lucia y Jason mientras recorren la ciudad ficticia de Vice City. Su desarrollo se extendió durante 13 años y contó con un presupuesto estimado en $1 mil millones."
-      }
-    },
-    {
-      "id": "6507b59a438f77a1aca1736bcca19779",
-      "tag": "NEWS",
-      "slug": "juegos-similares-a-starfield-presentados",
-      "url": "https://www.godzgames.com/noticias/juegos-similares-a-starfield-presentados/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797680717848_455.jpg",
-      "link": "https://www.svg.com/2343821/best-video-games-like-starfield/",
-      "en": {
-        "title": "Games Comparable to Starfield Listed",
-        "description": "Starfield, developed by Bethesda, includes mechanics such as combat, exploration, base building, multiple questlines, companion recruitment, and sp...",
-        "fullContent": "Starfield, developed by Bethesda, includes mechanics such as combat, exploration, base building, multiple questlines, companion recruitment, and spaceship customization. Some players reported frustration with the implementation of interstellar travel, while others indicated a desire for additional content after completing the game.\n\nSeveral science‑fiction titles released by other developers are presented as alternatives that focus on specific aspects such as deep space exploration, combat systems, or narrative choices that affect outcomes.\n\nOne of the titles mentioned is Star Wars: Knights of the Old Republic, created by BioWare and released in 2003. The game is set approximately 4,000 years before the original Star Wars trilogy, allows players to create a character, choose between Light or Dark side alignments, acquire Force abilities, and engage in a turn‑based combat system with pause functionality. Travel to different planets and interaction with non‑player characters are also part of the experience."
-      },
-      "es": {
-        "title": "Juegos Similares a Starfield Presentados",
-        "description": "Starfield, desarrollado por Bethesda, incorpora mecánicas de combate, exploración, construcción de bases, múltiples líneas de misiones, reclutamien...",
-        "fullContent": "Starfield, desarrollado por Bethesda, incorpora mecánicas de combate, exploración, construcción de bases, múltiples líneas de misiones, reclutamiento de compañeros y personalización de naves espaciales. Algunos jugadores manifestaron frustración con la forma en que se gestiona el viaje interestelar, mientras que otros expresaron el deseo de contar con contenido adicional tras finalizar el juego.\n\nSe citan varios títulos de ciencia ficción de otros estudios como alternativas que se centran en aspectos específicos, como la exploración profunda del espacio, sistemas de combate o decisiones narrativas que modifican el desarrollo de la historia.\n\nEntre los juegos mencionados se encuentra Star Wars: Knights of the Old Republic, desarrollado por BioWare y lanzado en 2003. La historia se sitúa aproximadamente 4.000 años antes de la trilogía original de Star Wars, permite la creación de un personaje, la elección entre alineaciones de Luz o Sombra, la obtención de habilidades de la Fuerza y un sistema de combate por turnos con opción de pausa. El juego también incluye desplazamiento a distintos planetas y la interacción con personajes no jugables."
+        "title": "Neon adquiere derechos mundiales para producir adaptación cinematográfica de Outlast",
+        "description": "Neon ha obtenido los derechos mundiales para producir una película basada en la franquicia de videojuegos de terror supervivencia Outlast, desarrol...",
+        "fullContent": "Neon ha obtenido los derechos mundiales para producir una película basada en la franquicia de videojuegos de terror supervivencia Outlast, desarrollada por el estudio canadiense independiente Red Barrels. La producción se realizará en colaboración con Roy Lee de Vertigo Entertainment, cuyo último proyecto incluye la adaptación de Resident Evil dirigida por Zach Cregger, y Lucan Toh de Two & Two Pictures, con créditos como Your Mother Your Mother Your Mother y Under the Shadow, en asociación con Red Barrels.\n\nEl guion será escrito por JT Petty, autor del juego original de Outlast y sus entregas posteriores. Por el momento no se ha anunciado a ningún director. Este proyecto sigue a un intento anterior de adaptar Outlast que, según se informó, estaba en marcha en Lionsgate en 2024.\n\nDesde su lanzamiento en 2013, la serie Outlast ha alcanzado más de 60 millones de jugadores a nivel mundial y se ha ampliado con el contenido descargable Outlast: Whistleblower (2014), la secuela Outlast 2 (2017), el título multijugador The Outlast Trials (2024) y una serie de cómics. La programación reciente de Neon incluye Exit 8, una película de terror psicológico basada en un videojuego japonés, así como otros filmes de terror como Alpha, Hokum y Leviticu."
       }
     }
   ]
