@@ -1,8 +1,26 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-19T04:40:32.837Z",
+  "lastUpdated": "2026-12-19T11:45:17.979Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "81cca0df22e698a6194eb267c1b29fe1",
+      "tag": "NEWS",
+      "slug": "io-interactive-y-amazon-mgm-studios-anuncian-el-desarrollo-de-una-secuela-de-007-first-light",
+      "url": "https://www.godzgames.com/noticias/io-interactive-y-amazon-mgm-studios-anuncian-el-desarrollo-de-una-secuela-de-007-first-light/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797655230804_718.jpg",
+      "link": "https://gameinformer.com/2026/12/18/007-first-light-is-officially-getting-a-sequel-from-io-interactive",
+      "en": {
+        "title": "IO Interactive and Amazon MGM Studios Announce Development of 007 First Light Sequel",
+        "description": "IO Interactive and Amazon MGM Studios confirmed that work has begun on a sequel to 007 First Light, the James Bond video game released earlier this...",
+        "fullContent": "IO Interactive and Amazon MGM Studios confirmed that work has begun on a sequel to 007 First Light, the James Bond video game released earlier this year. The press release states that the upcoming title will build on elements highlighted in the first game, including a globe‑spanning cinematic narrative, recurring characters, action set‑pieces, gadgets and the creative approach that underpins the gameplay.\n\nThe original game received four nominations at this year’s Game Awards and has sold more than five million copies. In an interview with IGN, IO Interactive CEO Hakan Abrak discussed the studio’s plans and confirmed that actor Patrick Gibson will reprise his role as James Bond in the sequel.\n\nA recent free update for 007 First Light, titled \"You Only Live Once,\" introduced roguelike and permadeath modes along with additional cosmetics. At the Game Awards, singer Doja Cat announced the next DLC pack, \"Crown of Aleph,\" in which she appears as Neenee, the head of security for the character Bawma."
+      },
+      "es": {
+        "title": "IO Interactive y Amazon MGM Studios anuncian el desarrollo de una secuela de 007 First Light",
+        "description": "IO Interactive y Amazon MGM Studios confirmaron que han iniciado el desarrollo de una secuela de 007 First Light, el videojuego de James Bond lanza...",
+        "fullContent": "IO Interactive y Amazon MGM Studios confirmaron que han iniciado el desarrollo de una secuela de 007 First Light, el videojuego de James Bond lanzado a principios de año. El comunicado de prensa indica que el nuevo título ampliará los aspectos destacados del primero, como una historia cinematográfica con alcance global, personajes recurrentes, secuencias de acción, gadgets y el enfoque creativo que sustenta la jugabilidad.\n\nEl juego original recibió cuatro nominaciones en los Game Awards de este año y ha superado los cinco millones de copias vendidas. En una entrevista con IGN, el director ejecutivo de IO Interactive, Hakan Abrak, habló sobre los planes del estudio y confirmó que el actor Patrick Gibson volverá a interpretar a James Bond en la secuela.\n\nUna actualización gratuita reciente, titulada \"You Only Live Once\", añadió modos roguelike y de muerte permanente, además de nuevos cosméticos. En los Game Awards, la cantante Doja Cat anunció el próximo paquete DLC, \"Crown of Aleph\", en el que aparece como Neenee, jefa de seguridad del personaje Bawma."
+      }
+    },
     {
       "id": "2af66d1d8ed6974e15e612d84cdfc6af",
       "tag": "NEWS",
