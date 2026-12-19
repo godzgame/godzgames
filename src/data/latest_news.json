@@ -1,94 +1,94 @@
 {
-  "updatedAt": 1797698974183,
+  "updatedAt": 1797714248302,
   "articles": [
     {
       "id": "a71cb28134be029acf6067bc16cab22f",
       "tag": "NEWS",
-      "slug": "grand-theft-auto-vi-lidera-el-mercado-de-videojuegos-en-2026-y-aparece-en-la-lista-de-los-mejores-juegos",
-      "url": "https://www.godzgames.com/noticias/grand-theft-auto-vi-lidera-el-mercado-de-videojuegos-en-2026-y-aparece-en-la-lista-de-los-mejores-juegos/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797698966415_785.jpg",
+      "slug": "grand-theft-auto-vi-domina-los-lanzamientos-de-videojuegos-en-2026",
+      "url": "https://www.godzgames.com/noticias/grand-theft-auto-vi-domina-los-lanzamientos-de-videojuegos-en-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797714240000_988.jpg",
       "link": "https://www.latimes.com/entertainment-arts/list/best-video-games-of-2026-where-to-play-them-gta-6",
       "en": {
-        "title": "Grand Theft Auto VI leads 2026 video game market and appears on top‑games list",
-        "description": "Grand Theft Auto VI was identified as the leading title in the interactive entertainment market for 2026. The game recorded pre‑release sales of mo...",
-        "fullContent": "Grand Theft Auto VI was identified as the leading title in the interactive entertainment market for 2026. The game recorded pre‑release sales of more than 30 million copies before its official launch.\n\nFollowing its release, the game generated significant activity on social media platforms, including a series of memes that feature its protagonists Jason and Lucia. The author of the source notes personal engagement with the game’s open world.\n\nThe article also references broader industry conditions, mentioning recent layoffs, studio closures, and reports that the cost of upcoming console generations may be high for many consumers. Grand Theft Auto VI is included in the author’s list of favorite games of the year, alongside titles ranging from a narrative road‑trip experience to a Star Wars‑themed racing game."
+        "title": "Grand Theft Auto VI dominates 2026 video game releases",
+        "description": "Grand Theft Auto VI was the most prominent video game of 2026, with more than 30 million copies sold before its release and a notable presence in c...",
+        "fullContent": "Grand Theft Auto VI was the most prominent video game of 2026, with more than 30 million copies sold before its release and a notable presence in cultural conversations. After launch, players continued to engage with the title, and memes featuring its lead characters Jason and Lucia spread across social media.\nThe release occurred amid reports of layoffs and studio closures in the industry, and analysts noted that the cost of upcoming console generations could limit consumer access. The author placed GTA VI among a list of ten games for the year, which also includes a grief‑focused road‑trip narrative and a Star Wars‑themed racing game."
       },
       "es": {
-        "title": "Grand Theft Auto VI lidera el mercado de videojuegos en 2026 y aparece en la lista de los mejores juegos",
-        "description": "Grand Theft Auto VI se señaló como el título dominante en el sector del entretenimiento interactivo durante 2026. El juego alcanzó ventas previas a...",
-        "fullContent": "Grand Theft Auto VI se señaló como el título dominante en el sector del entretenimiento interactivo durante 2026. El juego alcanzó ventas previas al lanzamiento superiores a 30 millones de copias.\n\nTras su salida, el juego generó una notable actividad en redes sociales, incluyendo una serie de memes que presentan a los protagonistas Jason y Lucia. El autor del texto menciona su propia interacción con el mundo abierto del juego.\n\nEl artículo también menciona el contexto de la industria, al referirse a despidos recientes, cierres de estudios y a informes que indican que el costo de las próximas generaciones de consolas podría resultar elevado para muchos consumidores. Grand Theft Auto VI se incluye en la lista de juegos favoritos del autor del año, junto a títulos que van desde una historia de viaje por carretera hasta un juego de carreras ambientado en el universo de Star Wars."
+        "title": "Grand Theft Auto VI domina los lanzamientos de videojuegos en 2026",
+        "description": "Grand Theft Auto VI fue el videojuego más mencionado en 2026, con más de 30 millones de copias vendidas antes de su lanzamiento y una presencia not...",
+        "fullContent": "Grand Theft Auto VI fue el videojuego más mencionado en 2026, con más de 30 millones de copias vendidas antes de su lanzamiento y una presencia notable en la conversación cultural. Tras su salida, los jugadores continuaron interactuando con el título, y memes con los personajes principales, Jason y Lucia, se difundieron en las redes sociales.\nEl lanzamiento coincidió con informes de despidos y cierres de estudios en la industria, y con observaciones sobre que el costo de las próximas generaciones de consolas podría limitar el acceso de los consumidores. El autor incluyó GTA VI en una lista de diez juegos del año, que también contiene una historia de carretera centrada en el duelo y un juego de carreras ambientado en el universo de Star Wars."
       }
     },
     {
       "id": "3897ed5ffc8e70ca0eaf5061dc7c2aaf",
       "tag": "NEWS",
-      "slug": "game-informer-publica-lista-de-los-10-mejores-intros-de-videojuegos",
-      "url": "https://www.godzgames.com/noticias/game-informer-publica-lista-de-los-10-mejores-intros-de-videojuegos/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797698968351_456.jpg",
+      "slug": "game-informer-presenta-lista-de-los-10-mejores-intros-de-videojuegos",
+      "url": "https://www.godzgames.com/noticias/game-informer-presenta-lista-de-los-10-mejores-intros-de-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797714242194_977.jpg",
       "link": "https://gameinformer.com/feature/2026/12/18/the-top-10-best-video-game-intros-of-all-time",
       "en": {
-        "title": "Game Informer publishes list of the top 10 video game intros",
-        "description": "The editorial team at Game Informer convened to discuss and reach a consensus on what they consider the top 10 best video game introductions of all...",
-        "fullContent": "The editorial team at Game Informer convened to discuss and reach a consensus on what they consider the top 10 best video game introductions of all time. The selection criteria focus on the first hour of gameplay, encompassing brief scenes or longer playable sequences that introduce the experience. No specific rules were set regarding where an intro ends, but the emphasis is on moments that remain memorable after the credits roll.\n\nThe games are presented in chronological order of their original release dates. The article invites readers to share their opinions on potential omissions or disagreements in the comments section.\n\nOne of the entries highlighted is the opening of A Link to the Past. The description notes a brief setup that establishes the legend of Hyrule, followed by Link waking on a stormy night at Princess Zelda’s request. The narrative continues with Link’s uncle departing with the sword and shield, prompting the player to disobey and explore a weather‑affected world, eventually leading to Hyrule Castle."
+        "title": "Game Informer Presents List of Top 10 Video Game Intros",
+        "description": "Game Informer staff convened to discuss and reach a consensus on the ten video game introductions they consider the best of all time. The team did ...",
+        "fullContent": "Game Informer staff convened to discuss and reach a consensus on the ten video game introductions they consider the best of all time. The team did not establish strict criteria for what qualifies as an intro, but focused on sequences occurring within roughly the first hour of gameplay that are remembered after completing the title. The selected games are presented in chronological order of release, and readers are invited to submit comments regarding any omissions or disagreements.\n\nThe article cites the opening of *The Legend of Zelda: A Link to the Past* as an example. After a brief narrative establishing the legend of Hyrule, the player’s character awakens at home during a storm after receiving a telepathic message from Princess Zelda. The character’s uncle departs, taking the sword and shield and instructing the character to stay. The player can choose to leave, encountering the storm, and proceeds to Hyrule Castle where the unfolding situation becomes apparent."
       },
       "es": {
-        "title": "Game Informer publica lista de los 10 mejores intros de videojuegos",
-        "description": "El equipo editorial de Game Informer se reunió para debatir y llegar a un consenso sobre lo que consideran los 10 mejores intros de videojuegos de ...",
-        "fullContent": "El equipo editorial de Game Informer se reunió para debatir y llegar a un consenso sobre lo que consideran los 10 mejores intros de videojuegos de todos los tiempos. Los criterios de selección se centran en la primera hora de juego, abarcando escenas breves o secuencias jugables que introducen la experiencia. No se establecieron reglas estrictas sobre dónde termina una intro, pero se priorizan los momentos que siguen siendo recordables después de los créditos.\n\nLos juegos se presentan en orden cronológico según su fecha de lanzamiento original. El artículo invita a los lectores a comentar sobre posibles omisiones o desacuerdos.\n\nUna de las entradas destacadas es la apertura de A Link to the Past. La descripción menciona un breve contexto que establece la leyenda de Hyrule, seguido del despertar de Link en una noche tormentosa a petición de la princesa Zelda. Continúa con el tío de Link que se marcha con la espada y el escudo, incitando al jugador a desobedecer y explorar un mundo afectado por la lluvia, llegando eventualmente al castillo de Hyrule."
+        "title": "Game Informer presenta lista de los 10 mejores intros de videojuegos",
+        "description": "El personal de Game Informer se reunió para debatir y llegar a un consenso sobre los diez inicios de videojuegos que consideran los mejores de todo...",
+        "fullContent": "El personal de Game Informer se reunió para debatir y llegar a un consenso sobre los diez inicios de videojuegos que consideran los mejores de todos los tiempos. No se establecieron reglas estrictas sobre qué se considera un intro, pero se centraron en secuencias que ocurren dentro de la primera hora aproximadamente del juego y que permanecen en la memoria después de completar el título. Los juegos seleccionados se enumeran en orden cronológico de lanzamiento, y se invita a los lectores a comentar sobre posibles ausencias o desacuerdos.\n\nEl artículo menciona la apertura de *The Legend of Zelda: A Link to the Past* como ejemplo. Tras una breve introducción que establece la leyenda de Hyrule, el personaje despierta en su hogar durante una tormenta después de recibir un mensaje telepático de la princesa Zelda. El tío del personaje se marcha, lleva la espada y el escudo y le indica que se quede. El jugador puede decidir salir, enfrentarse a la tormenta y dirigirse al castillo de Hyrule, donde se revela la situación que se está desarrollando."
       }
     },
     {
       "id": "b191a548c6ce2d8e71085a773c85d23f",
       "tag": "NEWS",
-      "slug": "duo-electronico-gales-overmono-compuso-la-musica-de-grand-theft-auto-6",
-      "url": "https://www.godzgames.com/noticias/duo-electronico-gales-overmono-compuso-la-musica-de-grand-theft-auto-6/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797698970314_59.jpg",
+      "slug": "el-duo-electronico-gales-overmono-aporto-mas-de-50-pistas-a-gta-6",
+      "url": "https://www.godzgames.com/noticias/el-duo-electronico-gales-overmono-aporto-mas-de-50-pistas-a-gta-6/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797714243750_433.jpg",
       "link": "https://www.bbc.com/news/articles/c539gd1rwjveo",
       "en": {
-        "title": "Welsh electronic duo Overmono composed music for Grand Theft Auto 6",
-        "description": "Brothers Tom and Ed Russell, who perform as the electronic duo Overmono, created more than 50 tracks for the video game Grand Theft Auto 6 (GTA 6)....",
-        "fullContent": "Brothers Tom and Ed Russell, who perform as the electronic duo Overmono, created more than 50 tracks for the video game Grand Theft Auto 6 (GTA 6). The pair worked on the soundtrack for three and a half years, including the pause‑menu piece titled \"Welcome to Leonida.\" Overmono, formed in 2015 and previously releasing two studio albums, noted that the scale of the game's launch exceeded their expectations and described it as a \"wild feeling\" that a larger audience is now hearing their music through the game.\n\nGTA 6 achieved the status of the biggest entertainment launch in history, generating $3.8 billion (£2.9 billion) on its release day and contributing to higher retail sales in the United Kingdom, according to recent figures."
+        "title": "Welsh electronic duo Overmono contributed over 50 tracks to GTA 6",
+        "description": "Tom and Ed Russell, known as the electronic duo Overmono, composed more than 50 pieces of music for the video game Grand Theft Auto 6 (GTA 6). Thei...",
+        "fullContent": "Tom and Ed Russell, known as the electronic duo Overmono, composed more than 50 pieces of music for the video game Grand Theft Auto 6 (GTA 6). Their work on the soundtrack spanned three and a half years and includes the pause‑menu track titled \"Welcome to Leonida.\" \n\nGTA 6 recorded $3.8 billion (£2.9 billion) in revenue on its first day, making it the largest entertainment launch in history, and the release contributed to higher retail sales in the United Kingdom, according to recent figures. \n\nOvermono, formed in 2015, have released two studio albums. The brothers said the experience of having a large audience hear their music through the game felt \"a wild feeling.\""
       },
       "es": {
-        "title": "Dúo electrónico galés Overmono compuso la música de Grand Theft Auto 6",
-        "description": "Los hermanos Tom y Ed Russell, conocidos como el dúo electrónico Overmono, produjeron más de 50 piezas musicales para el videojuego Grand Theft Aut...",
-        "fullContent": "Los hermanos Tom y Ed Russell, conocidos como el dúo electrónico Overmono, produjeron más de 50 piezas musicales para el videojuego Grand Theft Auto 6 (GTA 6). Trabajaron en la banda sonora durante tres años y medio, incluida la canción del menú de pausa titulada \"Welcome to Leonida\". Overmono, formado en 2015 y con dos álbumes de estudio publicados, comentó que la magnitud del lanzamiento del juego superó sus expectativas y describió la situación como una \"sensación salvaje\" al saber que más personas están escuchando su música a través del juego.\n\nGTA 6 se convirtió en el mayor lanzamiento de entretenimiento de la historia, generando 3.800 millones de dólares (£2.900 millones) en su primer día y contribuyendo al aumento de las ventas minoristas en el Reino Unido, según datos recientes."
+        "title": "El dúo electrónico galés Overmono aportó más de 50 pistas a GTA 6",
+        "description": "Tom y Ed Russell, conocidos como el dúo electrónico Overmono, compusieron más de 50 piezas musicales para el videojuego Grand Theft Auto 6 (GTA 6)....",
+        "fullContent": "Tom y Ed Russell, conocidos como el dúo electrónico Overmono, compusieron más de 50 piezas musicales para el videojuego Grand Theft Auto 6 (GTA 6). Su trabajo en la banda sonora se desarrolló durante tres años y medio e incluye la pista del menú de pausa titulada \"Welcome to Leonida\". \n\nGTA 6 generó 3.800 millones de dólares (2.900 millones de libras) en su primer día, convirtiéndose en el lanzamiento de entretenimiento más grande de la historia, y su salida impulsó el aumento de las ventas minoristas en el Reino Unido, según datos recientes. \n\nOvermono, formado en 2015, ha publicado dos álbumes de estudio. Los hermanos describieron la sensación de que una audiencia tan amplia escuchara su música a través del juego como \"un sentimiento salvaje\"."
       }
     },
     {
       "id": "d66321bf5f6667d28829d8f5c1b41d4b",
       "tag": "NEWS",
-      "slug": "la-ia-no-puede-crear-gta-vi-segun-publicacion-reciente",
-      "url": "https://www.godzgames.com/noticias/la-ia-no-puede-crear-gta-vi-segun-publicacion-reciente/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797698971973_124.jpg",
+      "slug": "el-autor-afirma-que-los-potenciadores-de-ia-carecen-de-elementos-que-hacen-resonar-a-gta-y-la-odisea-de-nolan",
+      "url": "https://www.godzgames.com/noticias/el-autor-afirma-que-los-potenciadores-de-ia-carecen-de-elementos-que-hacen-resonar-a-gta-y-la-odisea-de-nolan/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797714245141_439.jpg",
       "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "en": {
-        "title": "AI Cannot Create GTA VI, According to Recent Post",
-        "description": "A post titled \"Of course AI can’t make GTA VI\" was published, stating that AI boosters lack the elements that make titles such as GTA and Nolan’s O...",
-        "fullContent": "A post titled \"Of course AI can’t make GTA VI\" was published, stating that AI boosters lack the elements that make titles such as GTA and Nolan’s Odyssey resonate with audiences. The text of the post includes multiple notices indicating that posts from the topic will be added to the daily email digest and the homepage feed.\n\nThe repeated notices appear three times in the content, each specifying that the posts will be included in the user's daily email summary and on the homepage feed."
+        "title": "Author claims AI boosters lack elements that make GTA and Nolan's Odyssey resonate",
+        "description": "The article indicates that posts from the discussed topic will be added to the daily email digest and to the homepage feed. This information is pre...",
+        "fullContent": "The article indicates that posts from the discussed topic will be added to the daily email digest and to the homepage feed. This information is presented repeatedly in the source text.\n\nThe author states that AI boosters are missing the aspects that allow works such as Grand Theft Auto and Nolan's Odyssey to resonate with audiences."
       },
       "es": {
-        "title": "La IA no puede crear GTA VI, según publicación reciente",
-        "description": "Se publicó un mensaje con el título \"Of course AI can’t make GTA VI\" en el que se afirma que los impulsores de IA no poseen los elementos que hacen...",
-        "fullContent": "Se publicó un mensaje con el título \"Of course AI can’t make GTA VI\" en el que se afirma que los impulsores de IA no poseen los elementos que hacen que obras como GTA y la Odisea de Nolan conecten con el público. El texto del mensaje incluye varias menciones de que las publicaciones del tema se añadirán al resumen diario de correo electrónico y al feed de la página principal.\n\nEstas notificaciones aparecen tres veces en el contenido, indicando que las publicaciones serán incluidas en el digest diario del usuario y en la página de inicio."
+        "title": "El autor afirma que los potenciadores de IA carecen de elementos que hacen resonar a GTA y la Odisea de Nolan",
+        "description": "El artículo señala que las publicaciones de este tema se incluirán en el resumen diario por correo electrónico y en la sección de inicio. Esta info...",
+        "fullContent": "El artículo señala que las publicaciones de este tema se incluirán en el resumen diario por correo electrónico y en la sección de inicio. Esta información se repite varias veces en el texto original.\n\nEl autor indica que los potenciadores de IA no poseen los elementos que hacen que obras como Grand Theft Auto y la Odisea de Nolan conecten con el público."
       }
     },
     {
-      "id": "79415cedc52fabc43b7dbb9250efbe6d",
+      "id": "8abb99b1355fb409ee45d6fc2ed7efed",
       "tag": "NEWS",
-      "slug": "neon-adquiere-derechos-mundiales-para-producir-adaptacion-cinematografica-de-outlast",
-      "url": "https://www.godzgames.com/noticias/neon-adquiere-derechos-mundiales-para-producir-adaptacion-cinematografica-de-outlast/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797698974120_959.jpg",
-      "link": "https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215/",
+      "slug": "plan-de-mansion-en-los-hamptons-de-ejecutivo-de-videojuegos-enfrenta-oposicion-de-la-esposa-de-paul-mccartney",
+      "url": "https://www.godzgames.com/noticias/plan-de-mansion-en-los-hamptons-de-ejecutivo-de-videojuegos-enfrenta-oposicion-de-la-esposa-de-paul-mccartney/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797714248188_946.jpg",
+      "link": "https://nypost.com/2026/12/19/us-news/paul-mccartneys-wife-nancy-shevell-at-war-with-video-game-mogul-over-hamptons-mansion-plan/",
       "en": {
-        "title": "Neon Acquires Worldwide Rights to Produce Outlast Film Adaptation",
-        "description": "Neon has obtained the worldwide rights to produce a feature‑length film based on the Outlast survival‑horror video game franchise created by the Ca...",
-        "fullContent": "Neon has obtained the worldwide rights to produce a feature‑length film based on the Outlast survival‑horror video game franchise created by the Canadian studio Red Barrels. The production will be carried out in partnership with Roy Lee of Vertigo Entertainment, whose recent credit includes the Resident Evil adaptation directed by Zach Cregger, and Lucan Toh of Two & Two Pictures, known for projects such as Your Mother Your Mother Your Mother and Under the Shadow, together with Red Barrels.\n\nThe screenplay will be written by JT Petty, the writer of the original Outlast game and its sequels. No director has been announced at this time. This effort follows an earlier attempt to develop an Outlast film that was reported to be in development at Lionsgate in 2024.\n\nSince its debut in 2013, the Outlast series has reportedly reached more than 60 million players worldwide and has expanded to include the downloadable content Outlast: Whistleblower (2014), the sequel Outlast 2 (2017), the multiplayer title The Outlast Trials (2024), as well as a line of comic books. Neon’s recent film slate includes Exit 8, a psychological‑horror adaptation of a Japanese video game, and other horror titles such as Alpha, Hokum and Leviticu."
+        "title": "Video-game executive's Hamptons mansion plan faces opposition from Paul McCartney's wife",
+        "description": "Nancy Shevell, spouse of former Beatle Paul McCartney, expressed opposition to a development proposal submitted by Saber Interactive CEO Matthew Ka...",
+        "fullContent": "Nancy Shevell, spouse of former Beatle Paul McCartney, expressed opposition to a development proposal submitted by Saber Interactive CEO Matthew Karch. At a hearing before the East Hampton Village zoning board on December 11, attorney Jeffrey Bragman indicated that the project would require 582 dump‑truck trips on a narrow access road and could establish a precedent for larger ocean‑front residences.\n\nKarch, who bought a six‑bedroom cottage in September 2025 for $31.5 million at 33 Lily Pond Lane, seeks to demolish the existing structure and construct a three‑story, 42‑foot‑tall house. The new building would be 17 feet taller than the current home, include a basement, and provide approximately 8,000 square feet of total space, with 6,500 square feet of living area. Shevell's residence, an estimated $5 million waterfront compound on Ocean Avenue, is located about 800 feet from the proposed site."
       },
       "es": {
-        "title": "Neon adquiere derechos mundiales para producir adaptación cinematográfica de Outlast",
-        "description": "Neon ha obtenido los derechos mundiales para producir una película basada en la franquicia de videojuegos de terror supervivencia Outlast, desarrol...",
-        "fullContent": "Neon ha obtenido los derechos mundiales para producir una película basada en la franquicia de videojuegos de terror supervivencia Outlast, desarrollada por el estudio canadiense independiente Red Barrels. La producción se realizará en colaboración con Roy Lee de Vertigo Entertainment, cuyo último proyecto incluye la adaptación de Resident Evil dirigida por Zach Cregger, y Lucan Toh de Two & Two Pictures, con créditos como Your Mother Your Mother Your Mother y Under the Shadow, en asociación con Red Barrels.\n\nEl guion será escrito por JT Petty, autor del juego original de Outlast y sus entregas posteriores. Por el momento no se ha anunciado a ningún director. Este proyecto sigue a un intento anterior de adaptar Outlast que, según se informó, estaba en marcha en Lionsgate en 2024.\n\nDesde su lanzamiento en 2013, la serie Outlast ha alcanzado más de 60 millones de jugadores a nivel mundial y se ha ampliado con el contenido descargable Outlast: Whistleblower (2014), la secuela Outlast 2 (2017), el título multijugador The Outlast Trials (2024) y una serie de cómics. La programación reciente de Neon incluye Exit 8, una película de terror psicológico basada en un videojuego japonés, así como otros filmes de terror como Alpha, Hokum y Leviticu."
+        "title": "Plan de mansión en los Hamptons de ejecutivo de videojuegos enfrenta oposición de la esposa de Paul McCartney",
+        "description": "Nancy Shevell, esposa del ex‑Beatle Paul McCartney, manifestó su oposición a la propuesta de desarrollo presentada por el director ejecutivo de Sab...",
+        "fullContent": "Nancy Shevell, esposa del ex‑Beatle Paul McCartney, manifestó su oposición a la propuesta de desarrollo presentada por el director ejecutivo de Saber Interactive, Matthew Karch. En una audiencia ante la junta de zonificación del pueblo de East Hampton el 11 de diciembre, el abogado Jeffrey Bragman señaló que el proyecto requeriría 582 viajes de camiones volquete por una carretera de acceso estrecha y que podría sentar un precedente para viviendas frente al mar de mayor tamaño.\n\nKarch, quien adquirió una casa de seis habitaciones en septiembre de 2025 por 31,5 millones de dólares en el número 33 de Lily Pond Lane, planea demoler la estructura existente y construir una mansión de tres pisos con una altura de 42 pies. La nueva construcción sería 17 pies más alta que la casa actual, incluiría un sótano y ofrecería aproximadamente 8.000 pies cuadrados de espacio total, de los cuales 6.500 pies cuadrados serían área habitable. La residencia de Shevell, una propiedad frente al mar valorada en alrededor de 5 millones de dólares en Ocean Avenue, se encuentra a unos 800 pies del sitio propuesto."
       }
     }
   ]
