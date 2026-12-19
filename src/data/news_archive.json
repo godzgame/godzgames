@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-18T12:21:00.674Z",
+  "lastUpdated": "2026-12-19T04:40:32.837Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "2af66d1d8ed6974e15e612d84cdfc6af",
+      "tag": "NEWS",
+      "slug": "io-interactive-confirma-el-desarrollo-de-una-secuela-de-007-first-light",
+      "url": "https://www.godzgames.com/noticias/io-interactive-confirma-el-desarrollo-de-una-secuela-de-007-first-light/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797630380268_904.jpg",
+      "link": "https://www.bbc.com/news/articles/cxlyllyzmj93o",
+      "en": {
+        "title": "IO Interactive Confirms Development of Sequel to 007 First Light",
+        "description": "IO Interactive announced that it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios. Chi...",
+        "fullContent": "IO Interactive announced that it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios. Chief executive Hakan Abrak told the BBC that working on the first title was a great honour and that the team is very excited about the upcoming sequel.\n\nThe original 007 First Light, which portrayed a young James Bond played by Patrick Gibson in an origin story, has sold five million copies since its launch in May. Abrak said the studio would like Gibson to return and that the new game aims to feature more elaborate action set pieces while presenting another original narrative.\n\nThe title was nominated for Game of the Year at this year's Game Awards, where it was surpassed by Grand Theft Auto 6. The sequel announcement arrives after a 14‑year gap since the previous Bond game, 2012's 007 Legends."
+      },
+      "es": {
+        "title": "IO Interactive confirma el desarrollo de una secuela de 007 First Light",
+        "description": "IO Interactive anunció que está desarrollando una secuela de su videojuego de James Bond 007 First Light, en colaboración con Amazon MGM Studios. E...",
+        "fullContent": "IO Interactive anunció que está desarrollando una secuela de su videojuego de James Bond 007 First Light, en colaboración con Amazon MGM Studios. El director ejecutivo Hakan Abrak declaró a la BBC que trabajar en el primer título fue un gran honor y que el equipo está muy entusiasmado con la próxima secuela.\n\nEl 007 First Light original, que presentaba a un joven James Bond interpretado por Patrick Gibson en una historia de origen, ha vendido cinco millones de copias desde su lanzamiento en mayo. Abrak indicó que al estudio le gustaría que Gibson regresara y que el nuevo juego buscará incluir secuencias de acción más elaboradas, manteniendo una narrativa original independiente.\n\nEl juego fue nominado a Juego del Año en los Game Awards de este año, aunque fue superado por Grand Theft Auto 6. El anuncio de la secuela se produce tras un intervalo de 14 años desde el último videojuego de Bond, 007 Legends de 2012."
+      }
+    },
+    {
+      "id": "c7cb59041dde222d4ed4003c0297748c",
+      "tag": "NEWS",
+      "slug": "io-interactive-y-amazon-mgm-studios-anuncian-secuela-de-007-first-light",
+      "url": "https://www.godzgames.com/noticias/io-interactive-y-amazon-mgm-studios-anuncian-secuela-de-007-first-light/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797630383039_986.jpg",
+      "link": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
+      "en": {
+        "title": "IO Interactive and Amazon MGM Studios announce sequel to 007 First Light",
+        "description": "IO Interactive and Amazon MGM Studios confirmed that a sequel to the video game 007 First Light is in development. The companies stated that the ne...",
+        "fullContent": "IO Interactive and Amazon MGM Studios confirmed that a sequel to the video game 007 First Light is in development. The companies stated that the new title will build on the foundations of the first game, expanding the globe‑trotting cinematic story, characters, action set‑pieces, gadgets and the creative approach at the core of the gameplay.\n\nThe original 007 First Light launched on PlayStation 5, Xbox Series X|S and PC on 27 May, and according to IO Interactive it became the studio’s fastest‑selling and highest‑rated title, with sales reported to exceed five million copies.\n\nThe announcement follows recent strategic shifts at Amazon, which has reduced its involvement in triple‑A titles, closed studios and divested projects such as the forthcoming Clutch. The Bond franchise was acquired by Amazon, and the casting of Robert Pattinson as the film Bond had previously been noted as a factor that could affect discussions about video‑game adaptations."
+      },
+      "es": {
+        "title": "IO Interactive y Amazon MGM Studios anuncian secuela de 007 First Light",
+        "description": "IO Interactive y Amazon MGM Studios confirmaron que se está desarrollando una secuela del videojuego 007 First Light. Las compañías indicaron que e...",
+        "fullContent": "IO Interactive y Amazon MGM Studios confirmaron que se está desarrollando una secuela del videojuego 007 First Light. Las compañías indicaron que el nuevo título ampliará los cimientos del primero, extendiendo la historia cinematográfica de alcance global, los personajes, las secuencias de acción, los gadgets y el enfoque creativo que sustenta la jugabilidad.\n\nEl 007 First Light original se lanzó el 27 de mayo para PlayStation 5, Xbox Series X|S y PC, y según IO Interactive se convirtió en el juego más rápido en venderse y el mejor valorado de la compañía, con ventas que superan los cinco millones de copias.\n\nEl anuncio se produce tras cambios estratégicos recientes en Amazon, que ha reducido su participación en proyectos triple A, ha cerrado estudios y ha desinvertido en iniciativas como el próximo juego Clutch. La franquicia Bond fue adquirida por Amazon, y el casting de Robert Pattinson como Bond en la película había sido señalado previamente como un elemento que podría influir en las discusiones sobre adaptaciones de videojuegos."
+      }
+    },
     {
       "id": "3204c7c463a161feee38003bbec77b90",
       "tag": "NEWS",
