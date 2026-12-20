@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-20T11:52:36.388Z",
+  "lastUpdated": "2026-12-20T17:05:11.827Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "783505183f69bc2eed04b18cd690de9d",
+      "tag": "NEWS",
+      "slug": "grand-theft-auto-vi-lidera-los-lanzamientos-de-2026-autor-destaca-otros-titulos",
+      "url": "https://www.godzgames.com/noticias/grand-theft-auto-vi-lidera-los-lanzamientos-de-2026-autor-destaca-otros-titulos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797767547621_211.jpg",
+      "link": "https://www.popularmechanics.com/technology/gear/a74723184/best-video-games-2026/",
+      "en": {
+        "title": "Grand Theft Auto VI Leads 2026 Game Releases, Author Highlights Additional Titles",
+        "description": "Popular Mechanics, primarily a consumer‑technology outlet, occasionally publishes commentary on video games. In a recent piece, a former game criti...",
+        "fullContent": "Popular Mechanics, primarily a consumer‑technology outlet, occasionally publishes commentary on video games. In a recent piece, a former game critic who still plays regularly notes that he has spent at least an hour with more than 30 new games released in 2026, covering major launches, remakes, remasters and independent titles.\nThe author describes 2026 as a year of extremes, with a relatively quiet first two‑thirds followed by a surge of releases in September. He identifies Grand Theft Auto VI as the most prominent title of the year, stating that its launch set short‑term sales records across the entertainment sector. According to the author, the game’s recreation of Vice City and a depiction of the greater Miami area aim for near‑photorealism while also reflecting contemporary cultural themes.\nThe article proceeds to list nine additional games that the author considers worth playing, recommending them for readers seeking new experiences."
+      },
+      "es": {
+        "title": "Grand Theft Auto VI lidera los lanzamientos de 2026, autor destaca otros títulos",
+        "description": "Popular Mechanics, principalmente una publicación de tecnología de consumo, publica ocasionalmente comentarios sobre videojuegos. En un artículo re...",
+        "fullContent": "Popular Mechanics, principalmente una publicación de tecnología de consumo, publica ocasionalmente comentarios sobre videojuegos. En un artículo reciente, un crítico de juegos retirado que sigue jugando con regularidad indica que ha dedicado al menos una hora a más de 30 juegos nuevos lanzados en 2026, abarcando grandes estrenos, remakes, remasterizaciones y títulos independientes.\nEl autor describe 2026 como un año de extremos, con una primera parte relativamente tranquila y un aumento de lanzamientos en septiembre. Señala a Grand Theft Auto VI como el título más destacado del año, afirmando que su lanzamiento estableció récords de ventas a corto plazo en todo el sector del entretenimiento. Según el autor, la recreación de Vice City y la representación del área metropolitana de Miami buscan un nivel casi fotorrealista al tiempo que reflejan temas culturales contemporáneos.\nEl artículo continúa con una lista de nueve juegos adicionales que el autor considera dignos de jugar, recomendándolos a los lectores que buscan nuevas experiencias."
+      }
+    },
+    {
+      "id": "d0923eefc3c6245302b60af3a9b1c5f4",
+      "tag": "NEWS",
+      "slug": "actualizaciones-de-videojuegos-para-el-fin-de-semana-18-de-diciembre-de-2026",
+      "url": "https://www.godzgames.com/noticias/actualizaciones-de-videojuegos-para-el-fin-de-semana-18-de-diciembre-de-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797767549696_674.jpg",
+      "link": "https://gameinformer.com/opinion/2026/12/18/the-video-games-you-should-play-this-weekend-december-18-2026",
+      "en": {
+        "title": "Weekend Video Game Updates – December 18, 2026",
+        "description": "The article opens with a greeting that references the shared release date of *Dune: Part Three* and *Avengers: Doomsday*. It notes that, as the yea...",
+        "fullContent": "The article opens with a greeting that references the shared release date of *Dune: Part Three* and *Avengers: Doomsday*. It notes that, as the year draws to a close, the number of new video‑game releases is decreasing, but several titles remain available for play.\n\nSeason 11 of the superhero battler continues, with recent updates that include Dracula as a playable Vanguard character. The update also introduces a new PvE mode, Path to Doomsday – Avengers: Doomsday, which allows players to cooperate against waves of Sentinels and offers cosmetic rewards.\n\nMarvel Cosmic Invasion has released a paid expansion titled Siege of Castle Doom. The expansion adds a run‑based rogue‑lite mode, makes Invisible Woman and Doctor Doom playable, and features a team‑up story in which Marvel heroes confront a universe‑wide threat linked to Victor Von Doom. The article also mentions that numerous announcements were made at this year’s Game Awards."
+      },
+      "es": {
+        "title": "Actualizaciones de videojuegos para el fin de semana – 18 de diciembre de 2026",
+        "description": "El texto comienza con un saludo que menciona la fecha de estreno conjunta de *Dune: Part Three* y *Avengers: Doomsday*. Señala que, al acercarse el...",
+        "fullContent": "El texto comienza con un saludo que menciona la fecha de estreno conjunta de *Dune: Part Three* y *Avengers: Doomsday*. Señala que, al acercarse el final del año, los lanzamientos de videojuegos son menos frecuentes, aunque todavía hay varios títulos disponibles.\n\nLa temporada 11 del juego de superhéroes sigue en marcha, y las últimas actualizaciones incluyen a Drácula como personaje jugable del tipo Vanguard. Además, se ha añadido un nuevo modo PvE llamado Path to Doomsday – Avengers: Doomsday, que permite a los jugadores enfrentarse en equipo a oleadas de Sentinels y obtener recompensas cosméticas.\n\nMarvel Cosmic Invasion ha publicado una expansión de pago titulada Siege of Castle Doom. La expansión incorpora un modo rogue‑lite basado en carreras, permite jugar como Invisible Woman y Doctor Doom, y presenta una historia cooperativa en la que héroes de Marvel intentan detener una amenaza a escala universal relacionada con Victor Von Doom. El artículo también indica que se realizaron numerosos anuncios en los Game Awards de este año."
+      }
+    },
+    {
+      "id": "8a2dd50effc20cb6f9001765930a350b",
+      "tag": "NEWS",
+      "slug": "iran-prohibe-la-venta-y-distribucion-de-grand-theft-auto-vi",
+      "url": "https://www.godzgames.com/noticias/iran-prohibe-la-venta-y-distribucion-de-grand-theft-auto-vi/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797767554141_59.jpg",
+      "link": "https://www.bbc.com/news/articles/ckddd77d0769o",
+      "en": {
+        "title": "Iran bans sale and distribution of Grand Theft Auto VI",
+        "description": "Iran's National Foundation for Computer Games announced a ban on the sale and distribution of Grand Theft Auto VI, stating that the game contains v...",
+        "fullContent": "Iran's National Foundation for Computer Games announced a ban on the sale and distribution of Grand Theft Auto VI, stating that the game contains violence, nudity, sexual content, drug use and \"unconventional relationships\" that are considered unsuitable for children, according to deputy director Reza Ahmadi.\n\nThe title was released worldwide in November and recorded first‑day sales of $3.8 billion, described as the largest launch in entertainment history. Earlier in the month, Iraq also prohibited the game on grounds of public morals, and Jordan is reported to be evaluating a similar measure.\n\nThe ban was issued by Iran's Committee for Determining Instances of Criminal Content, a governmental body responsible for filtering information to the public. The committee is listed as sanctioned by the U.S. Treasury."
+      },
+      "es": {
+        "title": "Irán prohíbe la venta y distribución de Grand Theft Auto VI",
+        "description": "Irán, a través de la Fundación Nacional de Juegos de Computadora, comunicó la prohibición de la venta y distribución de Grand Theft Auto VI, indica...",
+        "fullContent": "Irán, a través de la Fundación Nacional de Juegos de Computadora, comunicó la prohibición de la venta y distribución de Grand Theft Auto VI, indicando que el juego incluye violencia, desnudez, contenido sexual, consumo de drogas y \"relaciones no convencionales\" que se consideran inapropiados para menores, según el subdirector Reza Ahmadi.\n\nEl título se lanzó a nivel mundial en noviembre y alcanzó ventas de primer día por 3.800 millones de dólares, catalogado como el mayor lanzamiento de la historia del entretenimiento. En el mismo mes, Irak también prohibió el juego por motivos de moral pública, y se informa que Jordania está considerando una medida similar.\n\nLa decisión fue tomada por el Comité para Determinar Instancias de Contenido Criminal, organismo gubernamental encargado de filtrar la información dirigida al público. Este comité está incluido en la lista de sanciones del Departamento del Tesoro de EE. UU."
+      }
+    },
+    {
+      "id": "d66321bf5f6667d28829d8f5c1b41d4b",
+      "tag": "NEWS",
+      "slug": "la-fuente-afirma-que-la-ia-no-puede-crear-gta-vi",
+      "url": "https://www.godzgames.com/noticias/la-fuente-afirma-que-la-ia-no-puede-crear-gta-vi/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797767556338_715.jpg",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "en": {
+        "title": "Source claims AI cannot develop GTA VI",
+        "description": "The source states that artificial intelligence is not capable of creating Grand Theft Auto VI. It further notes that AI boosters lack elements that...",
+        "fullContent": "The source states that artificial intelligence is not capable of creating Grand Theft Auto VI. It further notes that AI boosters lack elements that, according to the source, contribute to the resonance of works such as GTA and Nolan's Odyssey. Additionally, the source mentions that posts from this topic will be added to the daily email digest and the homepage feed."
+      },
+      "es": {
+        "title": "La fuente afirma que la IA no puede crear GTA VI",
+        "description": "La fuente indica que la inteligencia artificial no es capaz de desarrollar Grand Theft Auto VI. Además, señala que los potenciadores de IA carecen ...",
+        "fullContent": "La fuente indica que la inteligencia artificial no es capaz de desarrollar Grand Theft Auto VI. Además, señala que los potenciadores de IA carecen de aspectos que, según la fuente, hacen que obras como GTA y la Odisea de Nolan tengan resonancia. La fuente también menciona que las publicaciones de este tema se incluirán en el resumen diario de correo electrónico y en el feed de la página principal."
+      }
+    },
     {
       "id": "a71cb28134be029acf6067bc16cab22f",
       "tag": "NEWS",
