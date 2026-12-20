@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-20T17:05:11.827Z",
+  "lastUpdated": "2026-12-20T21:21:17.107Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "a82697c8fbdb93130ec9ea294ea5ee62",
+      "tag": "NEWS",
+      "slug": "diez-juegos-de-2026-destacados-por-su-diseno-visual-que-hicieron-detener-la-partida",
+      "url": "https://www.godzgames.com/noticias/diez-juegos-de-2026-destacados-por-su-diseno-visual-que-hicieron-detener-la-partida/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797786302970_807.jpg",
+      "link": "https://www.creativebloq.com/features/2026-was-a-landmark-year-for-video-game-art-here-are-10-games-that-impressed",
+      "en": {
+        "title": "Ten 2026 games highlighted for their visual design that encouraged players to pause gameplay",
+        "description": "The author identifies ten video game titles released in 2026 that prompted a pause in gameplay to examine their visual presentation. The list inclu...",
+        "fullContent": "The author identifies ten video game titles released in 2026 that prompted a pause in gameplay to examine their visual presentation. The list includes Grand Theft Auto 6, Control Resonant, Guns of Eschaton, MIO: Memories in Orbit, and Gears of War: E‑Day, among others.\n\nAccording to the article, the selected games feature a range of artistic approaches, such as painterly environments that resemble living illustrations, horror settings described as resembling twisted oil paintings, and large‑budget productions with detailed environmental storytelling. The author notes that some titles achieve their visual impact through illustration, animation, composition, colour, and unconventional design choices rather than solely through technical specifications like ray tracing or polygon count.\n\nThe piece mentions that the author conducted interviews with developers of several of the games, clarifies that the list is not limited to the most technically demanding titles, references an additional list of the best indie games of 2026, and states that affiliate commissions may be earned through purchase links on the site."
+      },
+      "es": {
+        "title": "Diez juegos de 2026 destacados por su diseño visual que hicieron detener la partida",
+        "description": "El autor señala diez títulos de videojuegos lanzados en 2026 que provocaron una pausa en la partida para observar su presentación visual. La lista ...",
+        "fullContent": "El autor señala diez títulos de videojuegos lanzados en 2026 que provocaron una pausa en la partida para observar su presentación visual. La lista incluye Grand Theft Auto 6, Control Resonant, Guns of Eschaton, MIO: Memories in Orbit y Gears of War: E‑Day, entre otros.\n\nSegún el artículo, los juegos seleccionados presentan diferentes enfoques artísticos, como entornos pictóricos que se asemejan a ilustraciones vivas, escenarios de terror descritos como pinturas al óleo distorsionadas y producciones de gran presupuesto con un detallado relato ambiental. El autor indica que algunos títulos alcanzan su impacto visual mediante ilustración, animación, composición, color y decisiones de diseño no convencionales, sin depender exclusivamente de especificaciones técnicas como trazado de rayos o recuento de polígonos.\n\nEl texto menciona que el autor realizó entrevistas con los desarrolladores de varios de los juegos, aclara que la lista no se limita a los títulos técnicamente más exigentes, remite a una lista adicional de los mejores juegos indie de 2026 y señala que pueden generarse comisiones de afiliado a través de los enlaces de compra en el sitio."
+      }
+    },
+    {
+      "id": "7dbc9b2d98e5719dc810bbd9018d9251",
+      "tag": "NEWS",
+      "slug": "iran-prohibe-grand-theft-auto-vi-por-contenido-para-adultos",
+      "url": "https://www.godzgames.com/noticias/iran-prohibe-grand-theft-auto-vi-por-contenido-para-adultos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797786309781_916.jpg",
+      "link": "https://www.yahoo.com/news/world/articles/iran-bans-grand-theft-auto-161659936.html",
+      "en": {
+        "title": "Iran bans Grand Theft Auto VI over adult content concerns",
+        "description": "Iran's Committee for Determining Instances of Criminal Content announced a ban on the sale and distribution of Grand Theft Auto VI. The decision, p...",
+        "fullContent": "Iran's Committee for Determining Instances of Criminal Content announced a ban on the sale and distribution of Grand Theft Auto VI. The decision, presented by Reza Ahmadi, deputy director of the National Foundation for Computer Games, referenced the game's depiction of violence, adult language, criminal behavior, sexual activity, unconventional relationships, and the use of drugs and alcohol.\n\nThe ban follows a similar prohibition issued by Iraq on December 9, which includes a fine of 30 million Iraqi dinars per violation. Iran previously restricted access to video games, such as the 2011 ban on Battlefield 3. Grand Theft Auto VI was released on November 19 for PlayStation 5 and Xbox Series X/S, marking the franchise's first major launch in 13 years."
+      },
+      "es": {
+        "title": "Irán prohíbe Grand Theft Auto VI por contenido para adultos",
+        "description": "El Comité para Determinar Casos de Contenido Criminal de Irán anunció la prohibición de la venta y distribución de Grand Theft Auto VI. La medida, ...",
+        "fullContent": "El Comité para Determinar Casos de Contenido Criminal de Irán anunció la prohibición de la venta y distribución de Grand Theft Auto VI. La medida, comunicada por Reza Ahmadi, subdirector de la Fundación Nacional de Juegos de Computadora, se basa en la representación de violencia, lenguaje adulto, comportamiento delictivo, actividad sexual, relaciones no convencionales y consumo de drogas y alcohol en el juego.\n\nLa decisión se produce después de que Irak prohibiera el mismo título el 9 de diciembre, estableciendo una multa de 30 millones de dinares iraquíes por cada infracción. Irán ya había restringido el acceso a videojuegos, entre ellos la prohibición de Battlefield 3 en 2011. Grand Theft Auto VI se lanzó el 19 de noviembre para PlayStation 5 y Xbox Series X/S, siendo el primer lanzamiento importante de la franquicia en 13 años."
+      }
+    },
     {
       "id": "783505183f69bc2eed04b18cd690de9d",
       "tag": "NEWS",

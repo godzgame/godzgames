@@ -1,76 +1,22 @@
 {
-  "updatedAt": 1797786311832,
+  "updatedAt": 1797801677112,
   "articles": [
     {
-      "id": "a82697c8fbdb93130ec9ea294ea5ee62",
+      "id": "8a2dd50effc20cb6f9001765930a350b",
       "tag": "NEWS",
-      "slug": "diez-juegos-de-2026-destacados-por-su-diseno-visual-que-hicieron-detener-la-partida",
-      "url": "https://www.godzgames.com/noticias/diez-juegos-de-2026-destacados-por-su-diseno-visual-que-hicieron-detener-la-partida/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797786302970_807.jpg",
-      "link": "https://www.creativebloq.com/features/2026-was-a-landmark-year-for-video-game-art-here-are-10-games-that-impressed",
+      "slug": "iran-prohibe-la-venta-y-distribucion-de-gta-6-por-violencia-y-contenido-sexual",
+      "url": "https://www.godzgames.com/noticias/iran-prohibe-la-venta-y-distribucion-de-gta-6-por-violencia-y-contenido-sexual/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797801667657_862.jpg",
+      "link": "https://www.bbc.com/news/articles/ckddd77d0769o",
       "en": {
-        "title": "Ten 2026 games highlighted for their visual design that encouraged players to pause gameplay",
-        "description": "The author identifies ten video game titles released in 2026 that prompted a pause in gameplay to examine their visual presentation. The list inclu...",
-        "fullContent": "The author identifies ten video game titles released in 2026 that prompted a pause in gameplay to examine their visual presentation. The list includes Grand Theft Auto 6, Control Resonant, Guns of Eschaton, MIO: Memories in Orbit, and Gears of War: E‑Day, among others.\n\nAccording to the article, the selected games feature a range of artistic approaches, such as painterly environments that resemble living illustrations, horror settings described as resembling twisted oil paintings, and large‑budget productions with detailed environmental storytelling. The author notes that some titles achieve their visual impact through illustration, animation, composition, colour, and unconventional design choices rather than solely through technical specifications like ray tracing or polygon count.\n\nThe piece mentions that the author conducted interviews with developers of several of the games, clarifies that the list is not limited to the most technically demanding titles, references an additional list of the best indie games of 2026, and states that affiliate commissions may be earned through purchase links on the site."
+        "title": "Iran bans sale and distribution of GTA 6 over violent and sexual content",
+        "description": "Iran's National Foundation for Computer Games announced a ban on the sale and distribution of Grand Theft Auto VI (GTA 6), citing violence, nudity,...",
+        "fullContent": "Iran's National Foundation for Computer Games announced a ban on the sale and distribution of Grand Theft Auto VI (GTA 6), citing violence, nudity, sexual content, drug use and \"unconventional relationships\" as unsuitable for children. Reza Ahmadi, deputy director of the foundation, stated that the game includes material that the regulator deems inappropriate for minors.\n\nThe title, released globally in November, recorded first‑day sales of $3.8 billion (£2.9 billion), according to the publisher. Earlier in the month, Iraq imposed a similar ban on the game for concerns about public morals, and Jordan is reportedly evaluating comparable action.\n\nThe Iranian decision was made by the Committee for Determining Instances of Criminal Content, a government body tasked with filtering information flow to the Iranian population. The U.S. Treasury lists the committee as a sanctioned entity."
       },
       "es": {
-        "title": "Diez juegos de 2026 destacados por su diseño visual que hicieron detener la partida",
-        "description": "El autor señala diez títulos de videojuegos lanzados en 2026 que provocaron una pausa en la partida para observar su presentación visual. La lista ...",
-        "fullContent": "El autor señala diez títulos de videojuegos lanzados en 2026 que provocaron una pausa en la partida para observar su presentación visual. La lista incluye Grand Theft Auto 6, Control Resonant, Guns of Eschaton, MIO: Memories in Orbit y Gears of War: E‑Day, entre otros.\n\nSegún el artículo, los juegos seleccionados presentan diferentes enfoques artísticos, como entornos pictóricos que se asemejan a ilustraciones vivas, escenarios de terror descritos como pinturas al óleo distorsionadas y producciones de gran presupuesto con un detallado relato ambiental. El autor indica que algunos títulos alcanzan su impacto visual mediante ilustración, animación, composición, color y decisiones de diseño no convencionales, sin depender exclusivamente de especificaciones técnicas como trazado de rayos o recuento de polígonos.\n\nEl texto menciona que el autor realizó entrevistas con los desarrolladores de varios de los juegos, aclara que la lista no se limita a los títulos técnicamente más exigentes, remite a una lista adicional de los mejores juegos indie de 2026 y señala que pueden generarse comisiones de afiliado a través de los enlaces de compra en el sitio."
-      }
-    },
-    {
-      "id": "c316eb62217ceda3681c694c26dfe0c3",
-      "tag": "NEWS",
-      "slug": "el-gasto-en-videojuegos-en-ee-uu-alcanza-los-714-mil-millones-en-noviembre-de-2026-impulsado-por-gta-6-y-el-remake-de-ocarina-of-time",
-      "url": "https://www.godzgames.com/noticias/el-gasto-en-videojuegos-en-ee-uu-alcanza-los-714-mil-millones-en-noviembre-de-2026-impulsado-por-gta-6-y-el-remake-de-ocarina-of-time/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797786304837_104.jpg",
-      "link": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
-      "en": {
-        "title": "US video game spending reaches $7.14 bn in November 2026, driven by GTA 6 and Ocarina of Time remake",
-        "description": "Spending on video games in the United States grew 31% year‑over‑year in November 2026, reaching a record $7.14 billion, according to data from Circ...",
-        "fullContent": "Spending on video games in the United States grew 31% year‑over‑year in November 2026, reaching a record $7.14 billion, according to data from Circana. The increase was led by sales of Grand Theft Auto VI and the remake of The Legend of Zelda: Ocarina of Time.\n\nBoth titles contributed to a $1.5 billion rise in digital premium download sales on consoles compared with the same month last year. Circana reports that GTA VI became the largest video‑game launch in U.S. history within a month of its release and was the top‑selling game on PlayStation 5 and Xbox Series consoles. The Ocarina of Time remake, launched on November 5, overtook Donkey Kong Bananza to become the best‑selling Nintendo Switch 2 game and ranked fourth on the year‑to‑date sales chart.\n\nPhysical software spending also increased, up 87% year‑over‑year, while new physical software sales for the year to date are 16% higher than the comparable period in the previous year."
-      },
-      "es": {
-        "title": "El gasto en videojuegos en EE. UU. alcanza los $7.14 mil millones en noviembre de 2026, impulsado por GTA 6 y el remake de Ocarina of Time",
-        "description": "El gasto en videojuegos en Estados Unidos creció un 31 % interanual en noviembre de 2026, alcanzando un récord de $7.14 mil millones, según datos d...",
-        "fullContent": "El gasto en videojuegos en Estados Unidos creció un 31 % interanual en noviembre de 2026, alcanzando un récord de $7.14 mil millones, según datos de Circana. El aumento estuvo liderado por las ventas de Grand Theft Auto VI y el remake de The Legend of Zelda: Ocarina of Time.\n\nAmbos títulos impulsaron un incremento de $1.5 mil millones en las ventas digitales premium por descarga en consolas respecto al mismo mes del año anterior. Circana indica que GTA VI se convirtió en el mayor lanzamiento de un videojuego en la historia de EE. UU. dentro de un mes de su salida y fue el título más vendido en consolas PlayStation 5 y Xbox Series. El remake de Ocarina of Time, lanzado el 5 de noviembre, superó a Donkey Kong Bananza para convertirse en el juego más vendido de Nintendo Switch 2 y ocupó el cuarto lugar en la lista de ventas acumuladas del año.\n\nEl gasto en software físico también aumentó, con un crecimiento del 87 % interanual, mientras que las ventas de nuevo software físico en lo que va del año son un 16 % superiores al mismo período del año anterior."
-      }
-    },
-    {
-      "id": "3897ed5ffc8e70ca0eaf5061dc7c2aaf",
-      "tag": "NEWS",
-      "slug": "game-informer-publica-lista-de-los-10-mejores-inicios-de-videojuegos",
-      "url": "https://www.godzgames.com/noticias/game-informer-publica-lista-de-los-10-mejores-inicios-de-videojuegos/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797786307214_969.jpg",
-      "link": "https://gameinformer.com/feature/2026/12/18/the-top-10-best-video-game-intros-of-all-time",
-      "en": {
-        "title": "Game Informer publishes list of the top 10 video game intros",
-        "description": "Game Informer staff gathered to discuss and select ten video game introductions they consider the most notable. The selection does not follow a str...",
-        "fullContent": "Game Informer staff gathered to discuss and select ten video game introductions they consider the most notable. The selection does not follow a strict definition of an intro; the team focused on sequences occurring within roughly the first hour of gameplay, whether brief scenes or longer playable sections, that remain memorable after completing the game. The list is presented in chronological order of the games' release dates, and readers are invited to comment with suggestions or disagreements.\nThe article cites the opening of The Legend of Zelda: A Link to the Past as an example. The player begins with a short narrative establishing Hyrule, followed by Link waking at night during a storm after receiving a telepathic message from Princess Zelda. Link's uncle departs, taking the sword and shield, and instructs Link to remain. The player is then prompted to leave despite the instruction, encounter the storm, and proceed to Hyrule Castle, where the situation is described as having deteriorated."
-      },
-      "es": {
-        "title": "Game Informer publica lista de los 10 mejores inicios de videojuegos",
-        "description": "El personal de Game Informer se reunió para debatir y seleccionar diez introducciones de videojuegos que consideran más notables. La selección no s...",
-        "fullContent": "El personal de Game Informer se reunió para debatir y seleccionar diez introducciones de videojuegos que consideran más notables. La selección no sigue una definición estricta de introducción; el equipo se centró en secuencias que ocurren dentro de aproximadamente la primera hora de juego, ya sean escenas breves o secciones jugables más largas, que permanecen en la memoria después de terminar el juego. La lista se presenta en orden cronológico según la fecha de lanzamiento de los juegos, y se invita a los lectores a comentar con sugerencias o desacuerdos.\nEl artículo menciona la apertura de The Legend of Zelda: A Link to the Past como ejemplo. El jugador comienza con una breve narrativa que establece la leyenda de Hyrule, seguida de Link despertando en una noche de tormenta tras recibir un mensaje telepático de la princesa Zelda. El tío de Link se marcha, llevándose la espada y el escudo, y le indica a Link que permanezca. El jugador es invitado a desobedecer la orden, salir bajo la tormenta y dirigirse al castillo de Hyrule, donde se describe que la situación ha empeorado."
-      }
-    },
-    {
-      "id": "7dbc9b2d98e5719dc810bbd9018d9251",
-      "tag": "NEWS",
-      "slug": "iran-prohibe-grand-theft-auto-vi-por-contenido-para-adultos",
-      "url": "https://www.godzgames.com/noticias/iran-prohibe-grand-theft-auto-vi-por-contenido-para-adultos/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797786309781_916.jpg",
-      "link": "https://www.yahoo.com/news/world/articles/iran-bans-grand-theft-auto-161659936.html",
-      "en": {
-        "title": "Iran bans Grand Theft Auto VI over adult content concerns",
-        "description": "Iran's Committee for Determining Instances of Criminal Content announced a ban on the sale and distribution of Grand Theft Auto VI. The decision, p...",
-        "fullContent": "Iran's Committee for Determining Instances of Criminal Content announced a ban on the sale and distribution of Grand Theft Auto VI. The decision, presented by Reza Ahmadi, deputy director of the National Foundation for Computer Games, referenced the game's depiction of violence, adult language, criminal behavior, sexual activity, unconventional relationships, and the use of drugs and alcohol.\n\nThe ban follows a similar prohibition issued by Iraq on December 9, which includes a fine of 30 million Iraqi dinars per violation. Iran previously restricted access to video games, such as the 2011 ban on Battlefield 3. Grand Theft Auto VI was released on November 19 for PlayStation 5 and Xbox Series X/S, marking the franchise's first major launch in 13 years."
-      },
-      "es": {
-        "title": "Irán prohíbe Grand Theft Auto VI por contenido para adultos",
-        "description": "El Comité para Determinar Casos de Contenido Criminal de Irán anunció la prohibición de la venta y distribución de Grand Theft Auto VI. La medida, ...",
-        "fullContent": "El Comité para Determinar Casos de Contenido Criminal de Irán anunció la prohibición de la venta y distribución de Grand Theft Auto VI. La medida, comunicada por Reza Ahmadi, subdirector de la Fundación Nacional de Juegos de Computadora, se basa en la representación de violencia, lenguaje adulto, comportamiento delictivo, actividad sexual, relaciones no convencionales y consumo de drogas y alcohol en el juego.\n\nLa decisión se produce después de que Irak prohibiera el mismo título el 9 de diciembre, estableciendo una multa de 30 millones de dinares iraquíes por cada infracción. Irán ya había restringido el acceso a videojuegos, entre ellos la prohibición de Battlefield 3 en 2011. Grand Theft Auto VI se lanzó el 19 de noviembre para PlayStation 5 y Xbox Series X/S, siendo el primer lanzamiento importante de la franquicia en 13 años."
+        "title": "Irán prohíbe la venta y distribución de GTA 6 por violencia y contenido sexual",
+        "description": "Irán, a través de la Fundación Nacional de Juegos de Computadora, ha prohibido la venta y distribución de Grand Theft Auto VI (GTA 6), argumentando...",
+        "fullContent": "Irán, a través de la Fundación Nacional de Juegos de Computadora, ha prohibido la venta y distribución de Grand Theft Auto VI (GTA 6), argumentando que la violencia, la desnudez, el contenido sexual, el consumo de drogas y \"relaciones no convencionales\" no son apropiados para menores. Reza Ahmadi, subdirector de la fundación, indicó que el juego contiene material que el regulador considera inadecuado para niños.\n\nEl título, lanzado a nivel mundial en noviembre, alcanzó ventas de primer día de 3.800 millones de dólares (2.900 millones de libras), según el editor. A principios de mes, Irak también prohibió el juego por motivos de moral pública, y Jordania está evaluando una medida similar.\n\nLa prohibición fue adoptada por el Comité para la Determinación de Instancias de Contenido Criminal, organismo gubernamental responsable de filtrar el flujo de información hacia la población iraní. El Departamento del Tesoro de EE. UU. incluye al comité en su lista de entidades sancionadas."
       }
     },
     {
@@ -78,17 +24,71 @@
       "tag": "NEWS",
       "slug": "iran-prohibe-la-venta-y-distribucion-de-grand-theft-auto-vi",
       "url": "https://www.godzgames.com/noticias/iran-prohibe-la-venta-y-distribucion-de-grand-theft-auto-vi/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797786311787_100.jpg",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797801670008_797.jpg",
       "link": "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl",
       "en": {
         "title": "Iran bans sale and distribution of Grand Theft Auto VI",
-        "description": "Iran's National Foundation for Computer Games announced on Sunday that the sale and distribution of Grand Theft Auto VI have been prohibited nation...",
-        "fullContent": "Iran's National Foundation for Computer Games announced on Sunday that the sale and distribution of Grand Theft Auto VI have been prohibited nationwide. Reza Ahmadi, deputy director of the foundation, stated that the game contains depictions of intense and realistic violence, adult-oriented humor and language, nudity, sexual content, and what the regulator describes as \"unconventional relationships,\" as well as portrayals of criminal activity. The regulator concluded that these elements make the title unsuitable for children and teenagers, leading to a ban on retail and online sales within the country.\n\nThe decision follows a similar prohibition issued by Iraq earlier this month, which cited scenes that simulate crimes, assaults, and acts of violence, along with material deemed contrary to public morals. Grand Theft Auto VI, the first new entry in the series in 13 years, was released in November and recorded $3.8 billion in worldwide retail sales on its first day, according to its developer Rockstar Games."
+        "description": "Iran's gaming regulator announced on Sunday that the sale and distribution of Grand Theft Auto VI have been prohibited in the country. Reza Ahmadi,...",
+        "fullContent": "Iran's gaming regulator announced on Sunday that the sale and distribution of Grand Theft Auto VI have been prohibited in the country. Reza Ahmadi, deputy director of the National Foundation for Computer Games, stated that the game contains themes such as intense and realistic violence, depictions of drug and alcohol use, adult-oriented humor and language, nudity, sexual content and relationships described as unconventional, as well as portrayals of criminal activity. According to Ahmadi, these elements make the title unsuitable for children and teenagers, leading to the ban on retail outlets and online platforms.\n\nThe decision follows a similar ban issued by Iraq earlier in the month, which referenced content that simulates crimes, assaults, violence, and material deemed to violate public morals. Grand Theft Auto VI, the first new entry in the series in 13 years, was released in November and recorded worldwide retail sales of $3.8 billion on its first day, according to its developer Rockstar Games."
       },
       "es": {
         "title": "Irán prohíbe la venta y distribución de Grand Theft Auto VI",
-        "description": "Irán ha prohibido la venta y distribución de Grand Theft Auto VI a nivel nacional, según anunció la Fundación Nacional de Juegos de Computadora el ...",
-        "fullContent": "Irán ha prohibido la venta y distribución de Grand Theft Auto VI a nivel nacional, según anunció la Fundación Nacional de Juegos de Computadora el domingo. Reza Ahmadi, subdirector de la fundación, indicó que el juego incluye representaciones de violencia intensa y realista, humor y lenguaje para adultos, desnudez, contenido sexual y lo que la autoridad define como \"relaciones no convencionales\", además de escenas que retratan actividades criminales. La entidad consideró que estos elementos lo hacen inapropiado para menores y adolescentes, lo que motivó la restricción en tiendas físicas y plataformas en línea.\n\nLa medida se produce después de que Irak impusiera una prohibición similar a principios de mes, citando contenido que simula delitos, agresiones y actos violentos, así como material que contraviene la moral pública. Grand Theft Auto VI, la primera entrega nueva de la saga en 13 años, se lanzó en noviembre y generó 3.800 millones de dólares en ventas minoristas a nivel mundial en su primer día, según su desarrollador Rockstar Games."
+        "description": "El regulador de videojuegos de Irán anunció el domingo la prohibición de la venta y distribución de Grand Theft Auto VI en el país. Reza Ahmadi, su...",
+        "fullContent": "El regulador de videojuegos de Irán anunció el domingo la prohibición de la venta y distribución de Grand Theft Auto VI en el país. Reza Ahmadi, subdirector de la Fundación Nacional de Juegos de Computadora, indicó que el juego incluye temáticas como violencia intensa y realista, consumo de drogas y alcohol, humor y lenguaje para adultos, desnudez, contenido sexual y relaciones descritas como no convencionales, así como representaciones de actividades delictivas. Ahmadi señaló que dichos elementos lo hacen inapropiado para niños y adolescentes, lo que motivó la prohibición en tiendas físicas y plataformas en línea.\n\nEsta medida se produce después de que Irak aplicara una prohibición similar a principios de mes, citando contenido que simula crímenes, agresiones, violencia y material que viola la moral pública. Grand Theft Auto VI, la primera entrega nueva de la serie en 13 años, se lanzó en noviembre y alcanzó ventas minoristas mundiales de 3.800 millones de dólares en su primer día, según su creador Rockstar Games."
+      }
+    },
+    {
+      "id": "8abb99b1355fb409ee45d6fc2ed7efed",
+      "tag": "NEWS",
+      "slug": "esposa-de-mccartney-y-ejecutivo-de-videojuegos-discrepan-sobre-proyecto-de-casa-en-la-playa-de-hamptons",
+      "url": "https://www.godzgames.com/noticias/esposa-de-mccartney-y-ejecutivo-de-videojuegos-discrepan-sobre-proyecto-de-casa-en-la-playa-de-hamptons/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797801671924_239.jpg",
+      "link": "https://nypost.com/2026/12/19/us-news/paul-mccartneys-wife-nancy-shevell-at-war-with-video-game-mogul-over-hamptons-mansion-plan/",
+      "en": {
+        "title": "McCartney's spouse and video-game executive dispute proposed Hamptons beach house",
+        "description": "Nancy Shevell, the wife of Paul McCartney, is represented by attorney Jeffrey Bragman before the East Hampton Village zoning board regarding a deve...",
+        "fullContent": "Nancy Shevell, the wife of Paul McCartney, is represented by attorney Jeffrey Bragman before the East Hampton Village zoning board regarding a development plan submitted by Matthew Karch, chief executive of Saber Interactive. The proposal seeks to replace Karch's existing six‑bedroom cottage, purchased in September 2025 for $31.5 million, with a three‑story residence measuring 42 feet in height, which is 17 feet taller than the current structure.\n\nBragman indicated that the project would require approximately 582 dump‑truck trips on a narrow access road and could set a precedent for larger oceanfront homes. The new building would contain 6,500 square feet of living space, matching the current house, and an additional 1,500 square feet in a basement, resulting in a total of about 8,000 square feet. The proposed location is at 33 Lily Pond Lane, roughly 800 feet from the McCartneys' Ocean Avenue waterfront compound, which is valued at around $5 million."
+      },
+      "es": {
+        "title": "Esposa de McCartney y ejecutivo de videojuegos discrepan sobre proyecto de casa en la playa de Hamptons",
+        "description": "Nancy Shevell, esposa de Paul McCartney, está representada por el abogado Jeffrey Bragman ante la junta de zonificación del pueblo de East Hampton ...",
+        "fullContent": "Nancy Shevell, esposa de Paul McCartney, está representada por el abogado Jeffrey Bragman ante la junta de zonificación del pueblo de East Hampton en relación con un plan de desarrollo presentado por Matthew Karch, director ejecutivo de Saber Interactive. La propuesta consiste en sustituir la cabaña de seis habitaciones que Karch adquirió en septiembre de 2025 por una residencia de tres plantas con una altura de 42 pies, 17 pies más alta que la construcción actual.\n\nBragman señaló que el proyecto requeriría aproximadamente 582 viajes de camiones de volteo por una carretera de acceso estrecha y que podría establecer un precedente para viviendas frente al mar de mayor tamaño. La nueva edificación tendría 6 500 pies cuadrados de espacio habitable, equivalente a la casa actual, y 1 500 pies cuadrados adicionales en un sótano, sumando cerca de 8 000 pies cuadrados en total. La ubicación propuesta es el 33 Lily Pond Lane, a unos 800 pies del complejo frente al mar de los McCartney en Ocean Avenue, valorado en aproximadamente 5 millones de dólares."
+      }
+    },
+    {
+      "id": "7c85b5e1bb0fd4a5277171a09ef85ffb",
+      "tag": "NEWS",
+      "slug": "cinco-videojuegos-similares-a-crimson-desert",
+      "url": "https://www.godzgames.com/noticias/cinco-videojuegos-similares-a-crimson-desert/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797801674839_298.jpg",
+      "link": "https://www.svg.com/2345999/best-video-games-like-crimson-desert/",
+      "en": {
+        "title": "Five video games similar to Crimson Desert",
+        "description": "One of the most ambitious fantasy games released in 2026 is the open‑world title \"Crimson Desert,\" developed and published by Pearl Abyss. The game...",
+        "fullContent": "One of the most ambitious fantasy games released in 2026 is the open‑world title \"Crimson Desert,\" developed and published by Pearl Abyss. The game is set in the realm of Pywel, a world affected by conflict and monsters, and offers real‑time combat with combo‑driven action. In addition to combat, the game provides a range of activities such as crafting, hunting and cooking for players exploring the environment.\n\nThe article lists personal favorite titles that share a similar feel and visual style with \"Crimson Desert,\" focusing on high‑fantasy games with comparable scope, open‑world exploration, and a variety of quests and side activities. The first recommendation mentioned is \"The Witcher III: Wild Hunt\" (2015), which follows monster hunter Geralt of Rivia as he searches for his adopted daughter Ciri amid a war‑torn kingdom. The source describes the game as \"easily one of the best fantasy video games of all time,\" notes its intuitive gameplay, post‑launch visual enhancements, and multiple DLC packs that add new quests and branching choices. The article indicates that further titles will be discussed, but the provided excerpt ends after mentioning that \"Long before releasing 'Crimson Desert,' de...\""
+      },
+      "es": {
+        "title": "Cinco videojuegos similares a Crimson Desert",
+        "description": "Uno de los juegos de fantasía más ambiciosos lanzado en 2026 es el título de mundo abierto \"Crimson Desert\", desarrollado y publicado por Pearl Aby...",
+        "fullContent": "Uno de los juegos de fantasía más ambiciosos lanzado en 2026 es el título de mundo abierto \"Crimson Desert\", desarrollado y publicado por Pearl Abyss. El juego se sitúa en el reino de Pywel, un mundo afectado por conflictos y monstruos, y presenta combate en tiempo real con acciones basadas en combos. Además del combate, el juego ofrece una variedad de actividades como la elaboración de objetos, la caza y la cocina para los jugadores que exploran el entorno.\n\nEl artículo enumera los videojuegos favoritos del autor que comparten una sensación y estilo visual similares a \"Crimson Desert\", centrándose en juegos de alta fantasía con un alcance comparable, exploración de mundo abierto y una gran cantidad de misiones y actividades secundarias. La primera recomendación citada es \"The Witcher III: Wild Hunt\" (2015), que sigue al cazador de monstruos Geralt de Rivia mientras busca a su hija adoptiva Ciri en medio de un reino en guerra. La fuente lo describe como \"fácilmente uno de los mejores videojuegos de fantasía de todos los tiempos\", menciona su jugabilidad intuitiva, mejoras visuales posteriores al lanzamiento y varios paquetes DLC que añaden nuevas misiones y opciones de decisión. El artículo indica que se discutirán más títulos, pero el fragmento proporcionado finaliza después de mencionar que \"Mucho antes de lanzar 'Crimson Desert', de...\""
+      }
+    },
+    {
+      "id": "3897ed5ffc8e70ca0eaf5061dc7c2aaf",
+      "tag": "NEWS",
+      "slug": "game-informer-publica-lista-de-los-10-mejores-intros-de-videojuegos",
+      "url": "https://www.godzgames.com/noticias/game-informer-publica-lista-de-los-10-mejores-intros-de-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797801677031_412.jpg",
+      "link": "https://gameinformer.com/feature/2026/12/18/the-top-10-best-video-game-intros-of-all-time",
+      "en": {
+        "title": "Game Informer Releases List of the Top 10 Video Game Intros",
+        "description": "Game Informer’s editorial team convened to discuss and agree on a list of the ten most notable video‑game introductions ever released. The staff di...",
+        "fullContent": "Game Informer’s editorial team convened to discuss and agree on a list of the ten most notable video‑game introductions ever released. The staff did not establish formal criteria for what constitutes an intro, but they focused on sequences occurring within roughly the first hour of play, ranging from brief cutscenes to extended playable segments. The selections are presented in chronological order of the games’ original release dates, and readers are invited to comment on the choices, suggest omissions, or express disagreement.\n\nAmong the entries, the article describes the opening of *The Legend of Zelda: A Link to the Past*. The narrative notes that the game begins with a brief setup of Hyrule’s legend, followed by Link waking during a storm after a telepathic message from Princess Zelda. Link’s uncle departs, taking the sword and shield, and instructs Link to stay, after which the player is prompted to ignore the instruction and explore the storm‑laden world, eventually reaching Hyrule Castle and encountering a deteriorating situation."
+      },
+      "es": {
+        "title": "Game Informer publica lista de los 10 mejores intros de videojuegos",
+        "description": "El equipo editorial de Game Informer se reunió para debatir y acordar una lista de los diez intros de videojuegos más destacados de la historia. No...",
+        "fullContent": "El equipo editorial de Game Informer se reunió para debatir y acordar una lista de los diez intros de videojuegos más destacados de la historia. No se definieron reglas estrictas sobre qué se considera un intro, pero se centraron en secuencias que ocurren dentro de la primera hora del juego, que pueden ser desde breves escenas hasta segmentos jugables extensos. Los títulos se enumeran en orden cronológico de lanzamiento y se invita a los lectores a comentar, proponer ausencias o manifestar desacuerdos.\n\nEn la descripción de los títulos, se menciona el comienzo de *The Legend of Zelda: A Link to the Past*. El artículo indica que el juego inicia con una breve presentación de la leyenda de Hyrule, seguida de la aparición de Link en una noche de tormenta tras recibir un mensaje telepático de la Princesa Zelda. El tío de Link se marcha, llevándose la espada y el escudo, y le ordena que se quede, pero el jugador puede desobedecer y explorar el mundo bajo la tormenta, llegando al castillo de Hyrule y constatando una situación deteriorada."
       }
     }
   ]
