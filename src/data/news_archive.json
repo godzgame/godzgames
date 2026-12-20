@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-19T16:49:34.179Z",
+  "lastUpdated": "2026-12-20T04:29:35.087Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "3897ed5ffc8e70ca0eaf5061dc7c2aaf",
+      "tag": "NEWS",
+      "slug": "game-informer-presenta-lista-de-los-10-mejores-intros-de-videojuegos",
+      "url": "https://www.godzgames.com/noticias/game-informer-presenta-lista-de-los-10-mejores-intros-de-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797714242194_977.jpg",
+      "link": "https://gameinformer.com/feature/2026/12/18/the-top-10-best-video-game-intros-of-all-time",
+      "en": {
+        "title": "Game Informer Presents List of Top 10 Video Game Intros",
+        "description": "Game Informer staff convened to discuss and reach a consensus on the ten video game introductions they consider the best of all time. The team did ...",
+        "fullContent": "Game Informer staff convened to discuss and reach a consensus on the ten video game introductions they consider the best of all time. The team did not establish strict criteria for what qualifies as an intro, but focused on sequences occurring within roughly the first hour of gameplay that are remembered after completing the title. The selected games are presented in chronological order of release, and readers are invited to submit comments regarding any omissions or disagreements.\n\nThe article cites the opening of *The Legend of Zelda: A Link to the Past* as an example. After a brief narrative establishing the legend of Hyrule, the player’s character awakens at home during a storm after receiving a telepathic message from Princess Zelda. The character’s uncle departs, taking the sword and shield and instructing the character to stay. The player can choose to leave, encountering the storm, and proceeds to Hyrule Castle where the unfolding situation becomes apparent."
+      },
+      "es": {
+        "title": "Game Informer presenta lista de los 10 mejores intros de videojuegos",
+        "description": "El personal de Game Informer se reunió para debatir y llegar a un consenso sobre los diez inicios de videojuegos que consideran los mejores de todo...",
+        "fullContent": "El personal de Game Informer se reunió para debatir y llegar a un consenso sobre los diez inicios de videojuegos que consideran los mejores de todos los tiempos. No se establecieron reglas estrictas sobre qué se considera un intro, pero se centraron en secuencias que ocurren dentro de la primera hora aproximadamente del juego y que permanecen en la memoria después de completar el título. Los juegos seleccionados se enumeran en orden cronológico de lanzamiento, y se invita a los lectores a comentar sobre posibles ausencias o desacuerdos.\n\nEl artículo menciona la apertura de *The Legend of Zelda: A Link to the Past* como ejemplo. Tras una breve introducción que establece la leyenda de Hyrule, el personaje despierta en su hogar durante una tormenta después de recibir un mensaje telepático de la princesa Zelda. El tío del personaje se marcha, lleva la espada y el escudo y le indica que se quede. El jugador puede decidir salir, enfrentarse a la tormenta y dirigirse al castillo de Hyrule, donde se revela la situación que se está desarrollando."
+      }
+    },
+    {
+      "id": "b191a548c6ce2d8e71085a773c85d23f",
+      "tag": "NEWS",
+      "slug": "el-duo-electronico-gales-overmono-aporto-mas-de-50-pistas-a-gta-6",
+      "url": "https://www.godzgames.com/noticias/el-duo-electronico-gales-overmono-aporto-mas-de-50-pistas-a-gta-6/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797714243750_433.jpg",
+      "link": "https://www.bbc.com/news/articles/c539gd1rwjveo",
+      "en": {
+        "title": "Welsh electronic duo Overmono contributed over 50 tracks to GTA 6",
+        "description": "Tom and Ed Russell, known as the electronic duo Overmono, composed more than 50 pieces of music for the video game Grand Theft Auto 6 (GTA 6). Thei...",
+        "fullContent": "Tom and Ed Russell, known as the electronic duo Overmono, composed more than 50 pieces of music for the video game Grand Theft Auto 6 (GTA 6). Their work on the soundtrack spanned three and a half years and includes the pause‑menu track titled \"Welcome to Leonida.\" \n\nGTA 6 recorded $3.8 billion (£2.9 billion) in revenue on its first day, making it the largest entertainment launch in history, and the release contributed to higher retail sales in the United Kingdom, according to recent figures. \n\nOvermono, formed in 2015, have released two studio albums. The brothers said the experience of having a large audience hear their music through the game felt \"a wild feeling.\""
+      },
+      "es": {
+        "title": "El dúo electrónico galés Overmono aportó más de 50 pistas a GTA 6",
+        "description": "Tom y Ed Russell, conocidos como el dúo electrónico Overmono, compusieron más de 50 piezas musicales para el videojuego Grand Theft Auto 6 (GTA 6)....",
+        "fullContent": "Tom y Ed Russell, conocidos como el dúo electrónico Overmono, compusieron más de 50 piezas musicales para el videojuego Grand Theft Auto 6 (GTA 6). Su trabajo en la banda sonora se desarrolló durante tres años y medio e incluye la pista del menú de pausa titulada \"Welcome to Leonida\". \n\nGTA 6 generó 3.800 millones de dólares (2.900 millones de libras) en su primer día, convirtiéndose en el lanzamiento de entretenimiento más grande de la historia, y su salida impulsó el aumento de las ventas minoristas en el Reino Unido, según datos recientes. \n\nOvermono, formado en 2015, ha publicado dos álbumes de estudio. Los hermanos describieron la sensación de que una audiencia tan amplia escuchara su música a través del juego como \"un sentimiento salvaje\"."
+      }
+    },
     {
       "id": "145d6a5e1608288a4451c175eb139a95",
       "tag": "NEWS",
