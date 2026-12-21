@@ -1,8 +1,26 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-20T21:21:17.107Z",
+  "lastUpdated": "2026-12-21T04:55:54.100Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "7c85b5e1bb0fd4a5277171a09ef85ffb",
+      "tag": "NEWS",
+      "slug": "cinco-videojuegos-similares-a-crimson-desert",
+      "url": "https://www.godzgames.com/noticias/cinco-videojuegos-similares-a-crimson-desert/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797801674839_298.jpg",
+      "link": "https://www.svg.com/2345999/best-video-games-like-crimson-desert/",
+      "en": {
+        "title": "Five video games similar to Crimson Desert",
+        "description": "One of the most ambitious fantasy games released in 2026 is the open‑world title \"Crimson Desert,\" developed and published by Pearl Abyss. The game...",
+        "fullContent": "One of the most ambitious fantasy games released in 2026 is the open‑world title \"Crimson Desert,\" developed and published by Pearl Abyss. The game is set in the realm of Pywel, a world affected by conflict and monsters, and offers real‑time combat with combo‑driven action. In addition to combat, the game provides a range of activities such as crafting, hunting and cooking for players exploring the environment.\n\nThe article lists personal favorite titles that share a similar feel and visual style with \"Crimson Desert,\" focusing on high‑fantasy games with comparable scope, open‑world exploration, and a variety of quests and side activities. The first recommendation mentioned is \"The Witcher III: Wild Hunt\" (2015), which follows monster hunter Geralt of Rivia as he searches for his adopted daughter Ciri amid a war‑torn kingdom. The source describes the game as \"easily one of the best fantasy video games of all time,\" notes its intuitive gameplay, post‑launch visual enhancements, and multiple DLC packs that add new quests and branching choices. The article indicates that further titles will be discussed, but the provided excerpt ends after mentioning that \"Long before releasing 'Crimson Desert,' de...\""
+      },
+      "es": {
+        "title": "Cinco videojuegos similares a Crimson Desert",
+        "description": "Uno de los juegos de fantasía más ambiciosos lanzado en 2026 es el título de mundo abierto \"Crimson Desert\", desarrollado y publicado por Pearl Aby...",
+        "fullContent": "Uno de los juegos de fantasía más ambiciosos lanzado en 2026 es el título de mundo abierto \"Crimson Desert\", desarrollado y publicado por Pearl Abyss. El juego se sitúa en el reino de Pywel, un mundo afectado por conflictos y monstruos, y presenta combate en tiempo real con acciones basadas en combos. Además del combate, el juego ofrece una variedad de actividades como la elaboración de objetos, la caza y la cocina para los jugadores que exploran el entorno.\n\nEl artículo enumera los videojuegos favoritos del autor que comparten una sensación y estilo visual similares a \"Crimson Desert\", centrándose en juegos de alta fantasía con un alcance comparable, exploración de mundo abierto y una gran cantidad de misiones y actividades secundarias. La primera recomendación citada es \"The Witcher III: Wild Hunt\" (2015), que sigue al cazador de monstruos Geralt de Rivia mientras busca a su hija adoptiva Ciri en medio de un reino en guerra. La fuente lo describe como \"fácilmente uno de los mejores videojuegos de fantasía de todos los tiempos\", menciona su jugabilidad intuitiva, mejoras visuales posteriores al lanzamiento y varios paquetes DLC que añaden nuevas misiones y opciones de decisión. El artículo indica que se discutirán más títulos, pero el fragmento proporcionado finaliza después de mencionar que \"Mucho antes de lanzar 'Crimson Desert', de...\""
+      }
+    },
     {
       "id": "a82697c8fbdb93130ec9ea294ea5ee62",
       "tag": "NEWS",
