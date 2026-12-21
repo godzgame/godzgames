@@ -1,8 +1,26 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-21T04:55:54.100Z",
+  "lastUpdated": "2026-12-21T14:44:39.424Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "73ebd5a89f764236eb139eff812ca593",
+      "tag": "NEWS",
+      "slug": "iran-prohibe-la-venta-y-distribucion-de-grand-theft-auto-vi",
+      "url": "https://www.godzgames.com/noticias/iran-prohibe-la-venta-y-distribucion-de-grand-theft-auto-vi/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797828949642_662.jpg",
+      "link": "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl",
+      "en": {
+        "title": "Iran bans sale and distribution of Grand Theft Auto VI",
+        "description": "Iran's National Foundation for Computer Games announced a ban on the sale and distribution of Grand Theft Auto VI in retail outlets and online plat...",
+        "fullContent": "Iran's National Foundation for Computer Games announced a ban on the sale and distribution of Grand Theft Auto VI in retail outlets and online platforms. Deputy director Reza Ahmadi cited the presence of intense and realistic violence, adult-oriented humor and language, nudity, sexual content, depictions of drug and alcohol use, and portrayals of what the regulator described as \"unconventional relationships\" and criminal activity as reasons for the decision. The regulator stated that these elements make the game unsuitable for children and teenagers.\n\nThe ban follows a similar restriction imposed by Iraq earlier this month, which referenced scenes that simulate crimes, assaults, and acts of violence, as well as material deemed to violate public morals. Grand Theft Auto VI, the first new entry in the series in 13 years, was released in November and recorded $3.8 billion in worldwide retail sales on its first day, according to its developer Rockstar Games."
+      },
+      "es": {
+        "title": "Irán prohíbe la venta y distribución de Grand Theft Auto VI",
+        "description": "Irán, a través de la Fundación Nacional de Juegos de Computadora, anunció la prohibición de la venta y distribución de Grand Theft Auto VI en tiend...",
+        "fullContent": "Irán, a través de la Fundación Nacional de Juegos de Computadora, anunció la prohibición de la venta y distribución de Grand Theft Auto VI en tiendas físicas y plataformas en línea. El subdirector Reza Ahmadi indicó que la presencia de violencia intensa y realista, humor y lenguaje para adultos, desnudez, contenido sexual, representaciones de consumo de drogas y alcohol, y la inclusión de lo que describió como \"relaciones no convencionales\" y actividades criminales fueron los motivos de la medida. El organismo regulador consideró que estos elementos hacen que el juego no sea apto para niños y adolescentes.\n\nEsta decisión se produce después de que Irak impusiera una restricción similar a principios de mes, citando escenas que simulan crímenes, agresiones y actos de violencia, así como material que violaría la moral pública. Grand Theft Auto VI, el primer título nuevo de la saga en 13 años, se lanzó en noviembre y alcanzó ventas minoristas mundiales de 3.800 millones de dólares en su primer día, según su creador Rockstar Games."
+      }
+    },
     {
       "id": "7c85b5e1bb0fd4a5277171a09ef85ffb",
       "tag": "NEWS",
