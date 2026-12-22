@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-22T00:17:14.507Z",
+  "lastUpdated": "2026-12-22T13:46:32.370Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "92083e7a8685d0b9a3f53875f1e109e4",
+      "tag": "NEWS",
+      "slug": "videojuegos-lanzados-en-2026-resaltados-por-criticos-y-una-encuesta-de-lectores",
+      "url": "https://www.godzgames.com/noticias/videojuegos-lanzados-en-2026-resaltados-por-criticos-y-una-encuesta-de-lectores/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797898623816_822.jpg",
+      "link": "https://www.abc.net.au/news/2026-12-21/2026-end-of-year-games-wrap/107516086",
+      "en": {
+        "title": "Video games released in 2026 highlighted by critics and a reader poll",
+        "description": "Few years see a video game become headline news on the day it is released. Grand Theft Auto VI generated extensive discussion when it launched afte...",
+        "fullContent": "Few years see a video game become headline news on the day it is released. Grand Theft Auto VI generated extensive discussion when it launched after a prolonged development period.\n\nIn addition to GTA VI, other titles have been noted by critics from various sections of ABC as the year draws to a close in December. A poll has been added to allow readers to vote for their favourite game among those mentioned.\n\nThe author states that his personal game of the year for 2026 was identified in early 2025 after playing the demo of the indie horror game Am I Nima, which he has completed multiple times. Am I Nima tasks the player with convincing a mother that the protagonist is her daughter, and its word‑matching mechanic is described as the primary puzzle and story driver."
+      },
+      "es": {
+        "title": "Videojuegos lanzados en 2026 resaltados por críticos y una encuesta de lectores",
+        "description": "Pocos años presentan un videojuego como noticia principal el día de su lanzamiento. Grand Theft Auto VI generó una amplia discusión cuando se estre...",
+        "fullContent": "Pocos años presentan un videojuego como noticia principal el día de su lanzamiento. Grand Theft Auto VI generó una amplia discusión cuando se estrenó tras un prolongado periodo de desarrollo.\n\nAdemás de GTA VI, otros títulos han sido mencionados por críticos de distintas secciones de ABC al acercarse las últimas semanas de diciembre. Se ha añadido una encuesta que permite a los lectores votar por su juego favorito entre los citados.\n\nEl autor indica que su juego del año para 2026 se definió a principios de 2025 tras jugar la demo del juego indie de terror Am I Nima, al que ha completado varias veces. Am I Nima asigna al jugador la tarea de convencer a una madre de que la protagonista es su hija, y su mecánica de emparejamiento de palabras se describe como el principal elemento de puzzle y motor narrativo."
+      }
+    },
+    {
+      "id": "69aaa7253a2384a11ca268c0b5ba02dd",
+      "tag": "NEWS",
+      "slug": "openai-ofrece-acceso-anticipado-a-gptada-para-desarrollo-de-juegos-3d",
+      "url": "https://www.godzgames.com/noticias/openai-ofrece-acceso-anticipado-a-gptada-para-desarrollo-de-juegos-3d/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797898626893_437.jpg",
+      "link": "https://openai.com/index/next-generation-game-development/",
+      "en": {
+        "title": "OpenAI Provides Early Access to GPT‑Ada for 3D Game Development",
+        "description": "OpenAI announced that, through its Voyager program, a limited number of companies and research organizations will receive early access to GPT‑Ada, ...",
+        "fullContent": "OpenAI announced that, through its Voyager program, a limited number of companies and research organizations will receive early access to GPT‑Ada, the first model in the program. According to OpenAI, GPT‑Ada can generate realistic, fully editable 3D environments and supports artists in controlling character movement, lighting, and other visual elements while handling much of the underlying technical work.\n\nTo demonstrate the model's capabilities, OpenAI collaborated with the filmmakers Native Foreign and Amersia on a game based on the upcoming animated feature CRITTERZ. Using footage and concept art from the film, GPT‑Ada recreated characters and settings and produced new animations for interactive scenarios. In a separate effort, a small OpenAI team built an original game in Unreal Engine, testing dozens of prototypes and creating a world where players can dismantle hundreds of individually modeled objects.\n\nOpenAI noted that the ability to prototype more quickly could allow game studios to explore multiple concepts simultaneously and give filmmakers the option to develop a game alongside a film, with each medium informing the other as the project progresses."
+      },
+      "es": {
+        "title": "OpenAI ofrece acceso anticipado a GPT‑Ada para desarrollo de juegos 3D",
+        "description": "OpenAI anunció que, a través del programa Voyager, un número limitado de empresas y organizaciones de investigación recibirá acceso temprano a GPT‑...",
+        "fullContent": "OpenAI anunció que, a través del programa Voyager, un número limitado de empresas y organizaciones de investigación recibirá acceso temprano a GPT‑Ada, el primer modelo disponible en el programa. Según la compañía, GPT‑Ada es capaz de crear entornos 3D realistas y totalmente editables, y permite a los artistas controlar el movimiento de los personajes, la iluminación y otros elementos visuales mientras gestiona gran parte del trabajo técnico subyacente.\n\nPara ilustrar estas capacidades, OpenAI colaboró con los cineastas Native Foreign y Amersia en la creación de un juego basado en la próxima película animada CRITTERZ. Utilizando metraje y arte conceptual del film, GPT‑Ada recreó los personajes y escenarios, y generó nuevas animaciones para situaciones interactivas. En otro proyecto, un pequeño equipo de OpenAI desarrolló un juego original en Unreal Engine, probó decenas de prototipos y construyó un mundo donde los jugadores pueden desmantelar cientos de objetos modelados individualmente.\n\nOpenAI indicó que la posibilidad de prototipar más rápidamente podría permitir a los estudios de videojuegos explorar múltiples conceptos de forma simultánea y ofrecer a los cineastas la opción de desarrollar un juego junto con la película, con ambos medios influyéndose mutuamente durante el proceso de creación."
+      }
+    },
+    {
+      "id": "a5b37fcc8d96d60af796ca65242618fc",
+      "tag": "NEWS",
+      "slug": "se-discute-la-representacion-de-la-guerra-moderna-en-videojuegos-y-su-influencia-en-conflictos-reales",
+      "url": "https://www.godzgames.com/noticias/se-discute-la-representacion-de-la-guerra-moderna-en-videojuegos-y-su-influencia-en-conflictos-reales/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797898632648_525.jpg",
+      "link": "https://www.dw.com/en/what-video-games-get-wrong-about-war/video-80266665",
+      "en": {
+        "title": "Video games' depiction of modern warfare and their influence on real conflicts discussed",
+        "description": "DW's Melissa Chan interviewed war correspondent Christian Caryl and DW Ukraine correspondent Nick Connolly to examine how video games such as \"Call...",
+        "fullContent": "DW's Melissa Chan interviewed war correspondent Christian Caryl and DW Ukraine correspondent Nick Connolly to examine how video games such as \"Call of Duty\" represent contemporary combat and the extent of their impact on real-world conflicts. The discussion highlighted that video games shape public understanding of global conflicts, while also noting that developers often prioritize entertainment, which can lead to deviations from strict accuracy. The conversation also addressed the interaction between the gaming sector and the defense industry, including how defense firms select development projects and how the Ukrainian military employs gamification techniques to motivate personnel."
+      },
+      "es": {
+        "title": "Se discute la representación de la guerra moderna en videojuegos y su influencia en conflictos reales",
+        "description": "Melissa Chan de DW entrevistó al corresponsal de guerra Christian Caryl y al corresponsal de DW en Ucrania, Nick Connolly, para analizar cómo video...",
+        "fullContent": "Melissa Chan de DW entrevistó al corresponsal de guerra Christian Caryl y al corresponsal de DW en Ucrania, Nick Connolly, para analizar cómo videojuegos como \"Call of Duty\" retratan el combate contemporáneo y cuál es su impacto en los conflictos del mundo real. La entrevista señaló que los videojuegos influyen en la percepción pública de los conflictos, al tiempo que los desarrolladores tienden a priorizar el entretenimiento, lo que puede generar diferencias con la precisión histórica. También se abordó la relación entre la industria del juego y el sector de defensa, incluyendo las decisiones de las empresas de defensa en el desarrollo de productos y el uso de la gamificación por parte del ejército ucraniano para motivar a sus soldados."
+      }
+    },
+    {
+      "id": "fbae47edd5053d6830c5d967eda2f1e5",
+      "tag": "NEWS",
+      "slug": "nieve-aparece-en-gta-6-mediante-mods-de-la-comunidad-no-es-parte-oficial",
+      "url": "https://www.godzgames.com/noticias/nieve-aparece-en-gta-6-mediante-mods-de-la-comunidad-no-es-parte-oficial/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797898634437_286.jpg",
+      "link": "https://mashable.com/entertainment/gta-6-snow-will-it-happen",
+      "en": {
+        "title": "Snow appears in GTA 6 through community mods, not part of official release",
+        "description": "Videos circulating online show snowfall in Grand Theft Auto VI, but the effect is not present for all players. The game does not include missions, ...",
+        "fullContent": "Videos circulating online show snowfall in Grand Theft Auto VI, but the effect is not present for all players. The game does not include missions, side activities or a seasonal system that triggers snow, and the official version does not display it.\n\nEarlier this month, users such as Nima on X examined the game files and identified assets labeled as snow shaders, materials and models. Modders combined these assets to create a snow effect, which they have shared in videos. The resulting visual includes areas where trees lack snow, snowflakes rendered in dark tones, and lighting anomalies on certain character models, indicating that the content is unfinished.\n\nThe YouTube channel Game Point + documented the process, confirming that the snow assets exist in the files but are not activated in the standard game build."
+      },
+      "es": {
+        "title": "Nieve aparece en GTA 6 mediante mods de la comunidad, no es parte oficial",
+        "description": "Videos publicados en línea muestran nieve en Grand Theft Auto VI, aunque el fenómeno no se observa para todos los jugadores. El juego no contiene m...",
+        "fullContent": "Videos publicados en línea muestran nieve en Grand Theft Auto VI, aunque el fenómeno no se observa para todos los jugadores. El juego no contiene misiones, actividades secundarias ni un sistema estacional que genere nieve, y la versión oficial no la muestra.\n\nA principios de este mes, usuarios como Nima en X revisaron los archivos del juego y localizaron recursos denominados shaders de nieve, materiales y algunos modelos. Los modders combinaron esos recursos para producir un efecto de nieve, el cual compartieron en videos. El resultado presenta áreas donde los árboles no están cubiertos, copos de nieve de tono oscuro y anomalías de iluminación en ciertos modelos de personajes, lo que indica que el contenido no está finalizado.\n\nEl canal de YouTube Game Point + explicó el procedimiento, confirmando que los recursos de nieve están presentes en los archivos pero no se activan en la versión estándar del juego."
+      }
+    },
     {
       "id": "83c76664b3e5087e7f13809f5dd04af7",
       "tag": "NEWS",
