@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-21T14:44:39.424Z",
+  "lastUpdated": "2026-12-22T00:17:14.507Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "83c76664b3e5087e7f13809f5dd04af7",
+      "tag": "NEWS",
+      "slug": "juegos-comparables-a-red-dead-redemption",
+      "url": "https://www.godzgames.com/noticias/juegos-comparables-a-red-dead-redemption/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797864271635_214.jpg",
+      "link": "https://www.svg.com/2351240/best-video-games-like-red-dead-redemption/",
+      "en": {
+        "title": "Games Comparable to Red Dead Redemption",
+        "description": "Rockstar Games released \"Red Dead Revolver\" in 2004 and later expanded the franchise with \"Red Dead Redemption\" in 2010 and \"Red Dead Redemption 2\"...",
+        "fullContent": "Rockstar Games released \"Red Dead Revolver\" in 2004 and later expanded the franchise with \"Red Dead Redemption\" in 2010 and \"Red Dead Redemption 2\" in 2018, the latter being noted among the most prominent open‑world titles. The series illustrates Rockstar's portfolio beyond the Grand Theft Auto franchise, combining firearm combat with a Wild West environment.\n\nSeveral titles exhibit comparable scope or thematic elements. The Call of Juarez franchise, developed by the Polish studio Techland—also known for the \"Dying Light\" series—debuted in 2006. The games are presented from a first‑person perspective, and the inaugural entry is set in the 19th‑century American Southwest. The second installment, \"Call of Juarez: Bound in Blood\" (2009), is identified as a starting point for players seeking a similar experience.\n\nThe series continues with additional releases, while \"Call of Juarez: Cartel\" (2011) diverges to a contemporary setting. A 2013 sequel returns to a period Western scenario, maintaining the shared historical backdrop and gameplay characteristics."
+      },
+      "es": {
+        "title": "Juegos Comparables a Red Dead Redemption",
+        "description": "Rockstar Games lanzó \"Red Dead Revolver\" en 2004 y amplió la franquicia con \"Red Dead Redemption\" en 2010 y \"Red Dead Redemption 2\" en 2018, este ú...",
+        "fullContent": "Rockstar Games lanzó \"Red Dead Revolver\" en 2004 y amplió la franquicia con \"Red Dead Redemption\" en 2010 y \"Red Dead Redemption 2\" en 2018, este último reconocido entre los títulos de mundo abierto más destacados. La serie muestra la oferta de Rockstar más allá de la franquicia Grand Theft Auto, combinando combate con armas de fuego y un entorno del Viejo Oeste.\n\nExisten varios títulos que presentan un alcance o elementos temáticos similares. La franquicia Call of Juarez, desarrollada por el estudio polaco Techland—también responsable de la serie \"Dying Light\"—se inició en 2006. Los juegos se juegan en primera persona y el primer título se sitúa en el suroeste estadounidense del siglo XIX. La segunda entrega, \"Call of Juarez: Bound in Blood\" (2009), se señala como un punto de partida para los jugadores que buscan una experiencia comparable.\n\nLa serie continúa con otras entregas, mientras que \"Call of Juarez: Cartel\" (2011) se aleja al contexto contemporáneo. Un seguimiento de 2013 vuelve al escenario del Viejo Oeste, conservando el trasfondo histórico y las características de juego compartidas."
+      }
+    },
+    {
+      "id": "8053a6eea163df09c4190550ef9b38d2",
+      "tag": "NEWS",
+      "slug": "estudio-de-videojuegos-chino-contrata-a-jovenes-africanos-para-generar-oro-en-delta-force",
+      "url": "https://www.godzgames.com/noticias/estudio-de-videojuegos-chino-contrata-a-jovenes-africanos-para-generar-oro-en-delta-force/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797864279354_511.jpg",
+      "link": "https://www.bbc.com/pidgin/articles/c9rkggz7zkj8o",
+      "en": {
+        "title": "Chinese gaming studio hires young African players to farm gold in Delta Force",
+        "description": "Robert Isaboke, a university student from Nairobi, Kenya, told the BBC that he has been playing video games since childhood, an interest introduced...",
+        "fullContent": "Robert Isaboke, a university student from Nairobi, Kenya, told the BBC that he has been playing video games since childhood, an interest introduced by his father. While studying Cyber Security, Isaboke works as a professional gamer for a Chinese gaming studio.\nThe studio employs young African gamers to play the first‑person shooter Delta Force, which was released in 2024, on behalf of players in China. The arrangement involves the African players performing in‑game activities, including the acquisition of virtual currency, commonly referred to as \"gold\".\nAccording to the information provided, the practice is part of the studio's operational model for supporting its user base in China."
+      },
+      "es": {
+        "title": "Estudio de videojuegos chino contrata a jóvenes africanos para generar oro en Delta Force",
+        "description": "Robert Isaboke, estudiante universitario de Nairobi, Kenia, comentó a la BBC que ha jugado videojuegos desde la infancia, una afición que le presen...",
+        "fullContent": "Robert Isaboke, estudiante universitario de Nairobi, Kenia, comentó a la BBC que ha jugado videojuegos desde la infancia, una afición que le presentó su padre. Mientras estudia Ciberseguridad, Isaboke trabaja como jugador profesional para un estudio de videojuegos chino.\nEl estudio emplea a jóvenes gamers africanos para jugar al shooter en primera persona Delta Force, lanzado en 2024, en nombre de usuarios en China. La labor de estos jugadores incluye actividades dentro del juego, como la generación de moneda virtual, conocida como \"oro\".\nSegún la información disponible, esta práctica forma parte del modelo operativo del estudio para atender a su base de usuarios en China."
+      }
+    },
     {
       "id": "73ebd5a89f764236eb139eff812ca593",
       "tag": "NEWS",

@@ -1,94 +1,94 @@
 {
-  "updatedAt": 1797864279429,
+  "updatedAt": 1797898634511,
   "articles": [
-    {
-      "id": "a82697c8fbdb93130ec9ea294ea5ee62",
-      "tag": "NEWS",
-      "slug": "juegos-de-2026-destacados-por-su-diseno-visual",
-      "url": "https://www.godzgames.com/noticias/juegos-de-2026-destacados-por-su-diseno-visual/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797864266150_356.jpg",
-      "link": "https://www.creativebloq.com/features/2026-was-a-landmark-year-for-video-game-art-here-are-10-games-that-impressed",
-      "en": {
-        "title": "Games from 2026 Highlighted for Their Visual Design",
-        "description": "The author reports having played a large number of video games during 2026 and notes that several titles prompted a pause in gameplay to observe th...",
-        "fullContent": "The author reports having played a large number of video games during 2026 and notes that several titles prompted a pause in gameplay to observe their visual presentation. The games mentioned include Grand Theft Auto 6, Control Resonant, Guns of Eschaton, MIO: Memories in Orbit, Gears of War: E‑Day, among others. The article states that, when purchases are made through links on the site, an affiliate commission may be earned.\n\nThe piece explains that interviews were conducted with developers of some of the listed titles and that the selection emphasizes artistic vision—such as illustration, animation, composition, and colour—rather than solely technical specifications like ray tracing or polygon count. It also references a separate list of the best indie games of 2026 for additional context."
-      },
-      "es": {
-        "title": "Juegos de 2026 Destacados por su Diseño Visual",
-        "description": "El autor indica que jugó una gran cantidad de videojuegos durante 2026 y menciona que varios títulos le hicieron detener la partida para observar s...",
-        "fullContent": "El autor indica que jugó una gran cantidad de videojuegos durante 2026 y menciona que varios títulos le hicieron detener la partida para observar su presentación visual. Entre los juegos citados se encuentran Grand Theft Auto 6, Control Resonant, Guns of Eschaton, MIO: Memories in Orbit, Gears of War: E‑Day, entre otros. El artículo señala que, al realizar compras a través de los enlaces del sitio, se puede generar una comisión de afiliado.\n\nSe indica que se llevaron a cabo entrevistas con los desarrolladores de algunos de los títulos mencionados y que la selección se centra en la visión artística—como la ilustración, la animación, la composición y el color—más que en especificaciones técnicas como el trazado de rayos o el recuento de polígonos. Asimismo, se hace referencia a una lista separada de los mejores juegos indie de 2026 para mayor información."
-      }
-    },
     {
       "id": "92083e7a8685d0b9a3f53875f1e109e4",
       "tag": "NEWS",
-      "slug": "videojuegos-lanzados-en-2026-resaltados-por-criticos-y-una-encuesta",
-      "url": "https://www.godzgames.com/noticias/videojuegos-lanzados-en-2026-resaltados-por-criticos-y-una-encuesta/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797864268925_705.jpg",
+      "slug": "videojuegos-lanzados-en-2026-resaltados-por-criticos-y-una-encuesta-de-lectores",
+      "url": "https://www.godzgames.com/noticias/videojuegos-lanzados-en-2026-resaltados-por-criticos-y-una-encuesta-de-lectores/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797898623816_822.jpg",
       "link": "https://www.abc.net.au/news/2026-12-21/2026-end-of-year-games-wrap/107516086",
       "en": {
-        "title": "Video games released in 2026 highlighted by critics and a poll",
-        "description": "Few years see a video game become headline news on the day it launches. Grand Theft Auto VI attracted widespread discussion after a long developmen...",
-        "fullContent": "Few years see a video game become headline news on the day it launches. Grand Theft Auto VI attracted widespread discussion after a long development period, and it has been frequently mentioned in recent coverage. While GTA VI remains a prominent title, several other releases have also received attention during the year.\n\nCritics from various sections of the ABC have listed their preferred titles as the final weeks of December approach, and a poll has been added to allow readers to vote for their own favorite game of 2026.\n\nThe author notes that their personal game‑of‑the‑year choice was set in early 2025 after playing the demo of the indie horror title Am I Nima. The full game has been completed multiple times, and its premise involves a young girl named Nima trying to convince her mother that she is her daughter, with a word‑matching mechanic driving both puzzles and narrative."
+        "title": "Video games released in 2026 highlighted by critics and a reader poll",
+        "description": "Few years see a video game become headline news on the day it is released. Grand Theft Auto VI generated extensive discussion when it launched afte...",
+        "fullContent": "Few years see a video game become headline news on the day it is released. Grand Theft Auto VI generated extensive discussion when it launched after a prolonged development period.\n\nIn addition to GTA VI, other titles have been noted by critics from various sections of ABC as the year draws to a close in December. A poll has been added to allow readers to vote for their favourite game among those mentioned.\n\nThe author states that his personal game of the year for 2026 was identified in early 2025 after playing the demo of the indie horror game Am I Nima, which he has completed multiple times. Am I Nima tasks the player with convincing a mother that the protagonist is her daughter, and its word‑matching mechanic is described as the primary puzzle and story driver."
       },
       "es": {
-        "title": "Videojuegos lanzados en 2026 resaltados por críticos y una encuesta",
-        "description": "Pocos años cuentan con un videojuego que sea noticia principal el día de su lanzamiento. Grand Theft Auto VI generó una gran conversación después d...",
-        "fullContent": "Pocos años cuentan con un videojuego que sea noticia principal el día de su lanzamiento. Grand Theft Auto VI generó una gran conversación después de un prolongado periodo de desarrollo y ha sido mencionado con frecuencia en la cobertura reciente. Aunque GTA VI sigue siendo un título destacado, varios otros lanzamientos también han recibido atención durante el año.\n\nCríticos de diferentes secciones de la ABC han compartido sus títulos preferidos a medida que se acercan las últimas semanas de diciembre, y se ha añadido una encuesta para que los lectores voten por su juego favorito de 2026.\n\nEl autor indica que su elección personal de juego del año se estableció a principios de 2025 tras jugar la demo del título indie de terror Am I Nima. Ha completado el juego completo varias veces; su premisa consiste en una niña llamada Nima que intenta convencer a su madre de que es su hija, utilizando una mecánica de emparejamiento de palabras que impulsa tanto los puzles como la narrativa."
+        "title": "Videojuegos lanzados en 2026 resaltados por críticos y una encuesta de lectores",
+        "description": "Pocos años presentan un videojuego como noticia principal el día de su lanzamiento. Grand Theft Auto VI generó una amplia discusión cuando se estre...",
+        "fullContent": "Pocos años presentan un videojuego como noticia principal el día de su lanzamiento. Grand Theft Auto VI generó una amplia discusión cuando se estrenó tras un prolongado periodo de desarrollo.\n\nAdemás de GTA VI, otros títulos han sido mencionados por críticos de distintas secciones de ABC al acercarse las últimas semanas de diciembre. Se ha añadido una encuesta que permite a los lectores votar por su juego favorito entre los citados.\n\nEl autor indica que su juego del año para 2026 se definió a principios de 2025 tras jugar la demo del juego indie de terror Am I Nima, al que ha completado varias veces. Am I Nima asigna al jugador la tarea de convencer a una madre de que la protagonista es su hija, y su mecánica de emparejamiento de palabras se describe como el principal elemento de puzzle y motor narrativo."
       }
     },
     {
-      "id": "83c76664b3e5087e7f13809f5dd04af7",
+      "id": "69aaa7253a2384a11ca268c0b5ba02dd",
       "tag": "NEWS",
-      "slug": "juegos-comparables-a-red-dead-redemption",
-      "url": "https://www.godzgames.com/noticias/juegos-comparables-a-red-dead-redemption/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797864271635_214.jpg",
-      "link": "https://www.svg.com/2351240/best-video-games-like-red-dead-redemption/",
+      "slug": "openai-ofrece-acceso-anticipado-a-gptada-para-desarrollo-de-juegos-3d",
+      "url": "https://www.godzgames.com/noticias/openai-ofrece-acceso-anticipado-a-gptada-para-desarrollo-de-juegos-3d/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797898626893_437.jpg",
+      "link": "https://openai.com/index/next-generation-game-development/",
       "en": {
-        "title": "Games Comparable to Red Dead Redemption",
-        "description": "Rockstar Games released \"Red Dead Revolver\" in 2004 and later expanded the franchise with \"Red Dead Redemption\" in 2010 and \"Red Dead Redemption 2\"...",
-        "fullContent": "Rockstar Games released \"Red Dead Revolver\" in 2004 and later expanded the franchise with \"Red Dead Redemption\" in 2010 and \"Red Dead Redemption 2\" in 2018, the latter being noted among the most prominent open‑world titles. The series illustrates Rockstar's portfolio beyond the Grand Theft Auto franchise, combining firearm combat with a Wild West environment.\n\nSeveral titles exhibit comparable scope or thematic elements. The Call of Juarez franchise, developed by the Polish studio Techland—also known for the \"Dying Light\" series—debuted in 2006. The games are presented from a first‑person perspective, and the inaugural entry is set in the 19th‑century American Southwest. The second installment, \"Call of Juarez: Bound in Blood\" (2009), is identified as a starting point for players seeking a similar experience.\n\nThe series continues with additional releases, while \"Call of Juarez: Cartel\" (2011) diverges to a contemporary setting. A 2013 sequel returns to a period Western scenario, maintaining the shared historical backdrop and gameplay characteristics."
+        "title": "OpenAI Provides Early Access to GPT‑Ada for 3D Game Development",
+        "description": "OpenAI announced that, through its Voyager program, a limited number of companies and research organizations will receive early access to GPT‑Ada, ...",
+        "fullContent": "OpenAI announced that, through its Voyager program, a limited number of companies and research organizations will receive early access to GPT‑Ada, the first model in the program. According to OpenAI, GPT‑Ada can generate realistic, fully editable 3D environments and supports artists in controlling character movement, lighting, and other visual elements while handling much of the underlying technical work.\n\nTo demonstrate the model's capabilities, OpenAI collaborated with the filmmakers Native Foreign and Amersia on a game based on the upcoming animated feature CRITTERZ. Using footage and concept art from the film, GPT‑Ada recreated characters and settings and produced new animations for interactive scenarios. In a separate effort, a small OpenAI team built an original game in Unreal Engine, testing dozens of prototypes and creating a world where players can dismantle hundreds of individually modeled objects.\n\nOpenAI noted that the ability to prototype more quickly could allow game studios to explore multiple concepts simultaneously and give filmmakers the option to develop a game alongside a film, with each medium informing the other as the project progresses."
       },
       "es": {
-        "title": "Juegos Comparables a Red Dead Redemption",
-        "description": "Rockstar Games lanzó \"Red Dead Revolver\" en 2004 y amplió la franquicia con \"Red Dead Redemption\" en 2010 y \"Red Dead Redemption 2\" en 2018, este ú...",
-        "fullContent": "Rockstar Games lanzó \"Red Dead Revolver\" en 2004 y amplió la franquicia con \"Red Dead Redemption\" en 2010 y \"Red Dead Redemption 2\" en 2018, este último reconocido entre los títulos de mundo abierto más destacados. La serie muestra la oferta de Rockstar más allá de la franquicia Grand Theft Auto, combinando combate con armas de fuego y un entorno del Viejo Oeste.\n\nExisten varios títulos que presentan un alcance o elementos temáticos similares. La franquicia Call of Juarez, desarrollada por el estudio polaco Techland—también responsable de la serie \"Dying Light\"—se inició en 2006. Los juegos se juegan en primera persona y el primer título se sitúa en el suroeste estadounidense del siglo XIX. La segunda entrega, \"Call of Juarez: Bound in Blood\" (2009), se señala como un punto de partida para los jugadores que buscan una experiencia comparable.\n\nLa serie continúa con otras entregas, mientras que \"Call of Juarez: Cartel\" (2011) se aleja al contexto contemporáneo. Un seguimiento de 2013 vuelve al escenario del Viejo Oeste, conservando el trasfondo histórico y las características de juego compartidas."
+        "title": "OpenAI ofrece acceso anticipado a GPT‑Ada para desarrollo de juegos 3D",
+        "description": "OpenAI anunció que, a través del programa Voyager, un número limitado de empresas y organizaciones de investigación recibirá acceso temprano a GPT‑...",
+        "fullContent": "OpenAI anunció que, a través del programa Voyager, un número limitado de empresas y organizaciones de investigación recibirá acceso temprano a GPT‑Ada, el primer modelo disponible en el programa. Según la compañía, GPT‑Ada es capaz de crear entornos 3D realistas y totalmente editables, y permite a los artistas controlar el movimiento de los personajes, la iluminación y otros elementos visuales mientras gestiona gran parte del trabajo técnico subyacente.\n\nPara ilustrar estas capacidades, OpenAI colaboró con los cineastas Native Foreign y Amersia en la creación de un juego basado en la próxima película animada CRITTERZ. Utilizando metraje y arte conceptual del film, GPT‑Ada recreó los personajes y escenarios, y generó nuevas animaciones para situaciones interactivas. En otro proyecto, un pequeño equipo de OpenAI desarrolló un juego original en Unreal Engine, probó decenas de prototipos y construyó un mundo donde los jugadores pueden desmantelar cientos de objetos modelados individualmente.\n\nOpenAI indicó que la posibilidad de prototipar más rápidamente podría permitir a los estudios de videojuegos explorar múltiples conceptos de forma simultánea y ofrecer a los cineastas la opción de desarrollar un juego junto con la película, con ambos medios influyéndose mutuamente durante el proceso de creación."
+      }
+    },
+    {
+      "id": "bde46df9a61bea3281735f36a0facf08",
+      "tag": "NEWS",
+      "slug": "playstation-alemania-elimina-publicacion-navidena-tras-reacciones-a-planes-sin-discos",
+      "url": "https://www.godzgames.com/noticias/playstation-alemania-elimina-publicacion-navidena-tras-reacciones-a-planes-sin-discos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797898628829_291.jpg",
+      "link": "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively",
+      "en": {
+        "title": "PlayStation Germany removes Christmas post after backlash over disc‑free plans",
+        "description": "PlayStation Germany posted a message on X asking users which PlayStation games they remember finding under the Christmas tree. The post was removed...",
+        "fullContent": "PlayStation Germany posted a message on X asking users which PlayStation games they remember finding under the Christmas tree. The post was removed following a series of replies that referenced Sony's announced decision to cease production of PlayStation discs in 2028. \n\nA response from the X account DoesItPlay1, which focuses on physical media, received close to 160,000 likes. The reply questioned the timing of the festive post in light of the upcoming disc‑free transition. Subsequent comments on the thread highlighted concerns about the impact of the disc discontinuation on game ownership and internet connectivity requirements."
+      },
+      "es": {
+        "title": "PlayStation Alemania elimina publicación navideña tras reacciones a planes sin discos",
+        "description": "PlayStation Alemania compartió en X una publicación en la que invitaba a los usuarios a indicar qué juegos de PlayStation recuerdan haber encontrad...",
+        "fullContent": "PlayStation Alemania compartió en X una publicación en la que invitaba a los usuarios a indicar qué juegos de PlayStation recuerdan haber encontrado bajo el árbol de Navidad. La publicación fue eliminada después de una serie de respuestas que aludían a la decisión anunciada por Sony de dejar de producir discos de PlayStation a partir de 2028. \n\nUna respuesta del usuario de X DoesItPlay1, cuya cuenta se dedica a los medios físicos, obtuvo cerca de 160.000 \"me gusta\". En ese mensaje se cuestionó la publicación festiva considerando la próxima transición a un formato sin discos. Los comentarios posteriores en el hilo señalaron inquietudes sobre el efecto de la eliminación de los discos en la propiedad de los juegos y en la necesidad de conexión a internet para descargarlos y jugarlos."
       }
     },
     {
       "id": "a5b37fcc8d96d60af796ca65242618fc",
       "tag": "NEWS",
-      "slug": "dw-analiza-la-representacion-de-la-guerra-moderna-en-los-videojuegos",
-      "url": "https://www.godzgames.com/noticias/dw-analiza-la-representacion-de-la-guerra-moderna-en-los-videojuegos/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797864276715_103.jpg",
+      "slug": "se-discute-la-representacion-de-la-guerra-moderna-en-videojuegos-y-su-influencia-en-conflictos-reales",
+      "url": "https://www.godzgames.com/noticias/se-discute-la-representacion-de-la-guerra-moderna-en-videojuegos-y-su-influencia-en-conflictos-reales/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797898632648_525.jpg",
       "link": "https://www.dw.com/en/what-video-games-get-wrong-about-war/video-80266665",
       "en": {
-        "title": "DW examines how video games depict modern warfare",
-        "description": "DW's Melissa Chan interviews war correspondent Christian Caryl and Ukraine correspondent Nick Connolly about the relationship between video games a...",
-        "fullContent": "DW's Melissa Chan interviews war correspondent Christian Caryl and Ukraine correspondent Nick Connolly about the relationship between video games and real-world conflicts. The discussion addresses how titles such as the latest \"Call of Duty\" balance entertainment with the representation of contemporary battlefields, noting the difficulty developers face in reflecting rapidly changing technologies and tactics.\nThe interview also highlights a two-way interaction between the gaming industry and defense sectors, including the influence of military requirements on game development and the use of gamified approaches by the Ukrainian armed forces to maintain soldier motivation."
+        "title": "Video games' depiction of modern warfare and their influence on real conflicts discussed",
+        "description": "DW's Melissa Chan interviewed war correspondent Christian Caryl and DW Ukraine correspondent Nick Connolly to examine how video games such as \"Call...",
+        "fullContent": "DW's Melissa Chan interviewed war correspondent Christian Caryl and DW Ukraine correspondent Nick Connolly to examine how video games such as \"Call of Duty\" represent contemporary combat and the extent of their impact on real-world conflicts. The discussion highlighted that video games shape public understanding of global conflicts, while also noting that developers often prioritize entertainment, which can lead to deviations from strict accuracy. The conversation also addressed the interaction between the gaming sector and the defense industry, including how defense firms select development projects and how the Ukrainian military employs gamification techniques to motivate personnel."
       },
       "es": {
-        "title": "DW analiza la representación de la guerra moderna en los videojuegos",
-        "description": "Melissa Chan de DW conversa con el corresponsal de guerra Christian Caryl y el corresponsal en Ucrania Nick Connolly sobre la relación entre los vi...",
-        "fullContent": "Melissa Chan de DW conversa con el corresponsal de guerra Christian Caryl y el corresponsal en Ucrania Nick Connolly sobre la relación entre los videojuegos y los conflictos reales. En la entrevista se menciona cómo títulos como el último \"Call of Duty\" intentan equilibrar el entretenimiento con la representación de los campos de batalla actuales, subrayando la dificultad que tienen los desarrolladores para reflejar las tecnologías y tácticas que evolucionan rápidamente.\nTambién se señala una interacción bidireccional entre la industria de los videojuegos y los sectores de defensa, incluyendo la influencia de las necesidades militares en el desarrollo de juegos y el uso de enfoques gamificados por parte de las fuerzas armadas ucranianas para mantener la motivación de los soldados."
+        "title": "Se discute la representación de la guerra moderna en videojuegos y su influencia en conflictos reales",
+        "description": "Melissa Chan de DW entrevistó al corresponsal de guerra Christian Caryl y al corresponsal de DW en Ucrania, Nick Connolly, para analizar cómo video...",
+        "fullContent": "Melissa Chan de DW entrevistó al corresponsal de guerra Christian Caryl y al corresponsal de DW en Ucrania, Nick Connolly, para analizar cómo videojuegos como \"Call of Duty\" retratan el combate contemporáneo y cuál es su impacto en los conflictos del mundo real. La entrevista señaló que los videojuegos influyen en la percepción pública de los conflictos, al tiempo que los desarrolladores tienden a priorizar el entretenimiento, lo que puede generar diferencias con la precisión histórica. También se abordó la relación entre la industria del juego y el sector de defensa, incluyendo las decisiones de las empresas de defensa en el desarrollo de productos y el uso de la gamificación por parte del ejército ucraniano para motivar a sus soldados."
       }
     },
     {
-      "id": "8053a6eea163df09c4190550ef9b38d2",
+      "id": "fbae47edd5053d6830c5d967eda2f1e5",
       "tag": "NEWS",
-      "slug": "estudio-de-videojuegos-chino-contrata-a-jovenes-africanos-para-generar-oro-en-delta-force",
-      "url": "https://www.godzgames.com/noticias/estudio-de-videojuegos-chino-contrata-a-jovenes-africanos-para-generar-oro-en-delta-force/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797864279354_511.jpg",
-      "link": "https://www.bbc.com/pidgin/articles/c9rkggz7zkj8o",
+      "slug": "nieve-aparece-en-gta-6-mediante-mods-de-la-comunidad-no-es-parte-oficial",
+      "url": "https://www.godzgames.com/noticias/nieve-aparece-en-gta-6-mediante-mods-de-la-comunidad-no-es-parte-oficial/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797898634437_286.jpg",
+      "link": "https://mashable.com/entertainment/gta-6-snow-will-it-happen",
       "en": {
-        "title": "Chinese gaming studio hires young African players to farm gold in Delta Force",
-        "description": "Robert Isaboke, a university student from Nairobi, Kenya, told the BBC that he has been playing video games since childhood, an interest introduced...",
-        "fullContent": "Robert Isaboke, a university student from Nairobi, Kenya, told the BBC that he has been playing video games since childhood, an interest introduced by his father. While studying Cyber Security, Isaboke works as a professional gamer for a Chinese gaming studio.\nThe studio employs young African gamers to play the first‑person shooter Delta Force, which was released in 2024, on behalf of players in China. The arrangement involves the African players performing in‑game activities, including the acquisition of virtual currency, commonly referred to as \"gold\".\nAccording to the information provided, the practice is part of the studio's operational model for supporting its user base in China."
+        "title": "Snow appears in GTA 6 through community mods, not part of official release",
+        "description": "Videos circulating online show snowfall in Grand Theft Auto VI, but the effect is not present for all players. The game does not include missions, ...",
+        "fullContent": "Videos circulating online show snowfall in Grand Theft Auto VI, but the effect is not present for all players. The game does not include missions, side activities or a seasonal system that triggers snow, and the official version does not display it.\n\nEarlier this month, users such as Nima on X examined the game files and identified assets labeled as snow shaders, materials and models. Modders combined these assets to create a snow effect, which they have shared in videos. The resulting visual includes areas where trees lack snow, snowflakes rendered in dark tones, and lighting anomalies on certain character models, indicating that the content is unfinished.\n\nThe YouTube channel Game Point + documented the process, confirming that the snow assets exist in the files but are not activated in the standard game build."
       },
       "es": {
-        "title": "Estudio de videojuegos chino contrata a jóvenes africanos para generar oro en Delta Force",
-        "description": "Robert Isaboke, estudiante universitario de Nairobi, Kenia, comentó a la BBC que ha jugado videojuegos desde la infancia, una afición que le presen...",
-        "fullContent": "Robert Isaboke, estudiante universitario de Nairobi, Kenia, comentó a la BBC que ha jugado videojuegos desde la infancia, una afición que le presentó su padre. Mientras estudia Ciberseguridad, Isaboke trabaja como jugador profesional para un estudio de videojuegos chino.\nEl estudio emplea a jóvenes gamers africanos para jugar al shooter en primera persona Delta Force, lanzado en 2024, en nombre de usuarios en China. La labor de estos jugadores incluye actividades dentro del juego, como la generación de moneda virtual, conocida como \"oro\".\nSegún la información disponible, esta práctica forma parte del modelo operativo del estudio para atender a su base de usuarios en China."
+        "title": "Nieve aparece en GTA 6 mediante mods de la comunidad, no es parte oficial",
+        "description": "Videos publicados en línea muestran nieve en Grand Theft Auto VI, aunque el fenómeno no se observa para todos los jugadores. El juego no contiene m...",
+        "fullContent": "Videos publicados en línea muestran nieve en Grand Theft Auto VI, aunque el fenómeno no se observa para todos los jugadores. El juego no contiene misiones, actividades secundarias ni un sistema estacional que genere nieve, y la versión oficial no la muestra.\n\nA principios de este mes, usuarios como Nima en X revisaron los archivos del juego y localizaron recursos denominados shaders de nieve, materiales y algunos modelos. Los modders combinaron esos recursos para producir un efecto de nieve, el cual compartieron en videos. El resultado presenta áreas donde los árboles no están cubiertos, copos de nieve de tono oscuro y anomalías de iluminación en ciertos modelos de personajes, lo que indica que el contenido no está finalizado.\n\nEl canal de YouTube Game Point + explicó el procedimiento, confirmando que los recursos de nieve están presentes en los archivos pero no se activan en la versión estándar del juego."
       }
     }
   ]
