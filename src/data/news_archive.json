@@ -1,8 +1,98 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-22T13:46:32.370Z",
+  "lastUpdated": "2026-12-22T22:52:55.158Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "22dff9232fae905c6bd3ed358721086f",
+      "tag": "NEWS",
+      "slug": "metacritic-publica-lista-de-los-videojuegos-con-puntuaciones-mas-bajas-de-2026",
+      "url": "https://www.godzgames.com/noticias/metacritic-publica-lista-de-los-videojuegos-con-puntuaciones-mas-bajas-de-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797947166832_810.jpg",
+      "link": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026",
+      "en": {
+        "title": "Metacritic Publishes List of Lowest-Scoring Video Games of 2026",
+        "description": "Metacritic has released a list titled \"The Worst Video Games of 2026\" that covers titles released between 1 January 2026 and 31 December 2026. The ...",
+        "fullContent": "Metacritic has released a list titled \"The Worst Video Games of 2026\" that covers titles released between 1 January 2026 and 31 December 2026. The list is based on Metascores that require a minimum of four reviews from professional critics; games with fewer than four reviews are not included. For titles released on multiple platforms, the version with the lowest score is used in the ranking.\n\nThe compilation identifies ten games as the lowest‑scoring releases of the year. Among the entries are several Nintendo Switch (Switch 1 & 2) titles, including Shrek 2 Remastered, Legacy of Kain: Ascendance, Rugrats: Retro Rewind Collection, Tokyo Scramble and Beyond the Dark: Nightwatch. The article also references a review of Rugrats: Retro Rewind Collection for the Switch and invites readers to share their opinions in the comments section."
+      },
+      "es": {
+        "title": "Metacritic publica lista de los videojuegos con puntuaciones más bajas de 2026",
+        "description": "Metacritic ha publicado una lista titulada \"The Worst Video Games of 2026\" que abarca los juegos lanzados entre el 1 de enero de 2026 y el 31 de di...",
+        "fullContent": "Metacritic ha publicado una lista titulada \"The Worst Video Games of 2026\" que abarca los juegos lanzados entre el 1 de enero de 2026 y el 31 de diciembre de 2026. La lista se basa en Metascores que requieren al menos cuatro reseñas de críticos profesionales; los títulos con menos de cuatro reseñas son excluidos. En caso de lanzamientos multiplataforma, se considera la versión con la puntuación más baja.\n\nLa recopilación señala diez juegos como los de menor puntuación del año. Entre ellos se encuentran varios títulos para Nintendo Switch (Switch 1 y 2), como Shrek 2 Remastered, Legacy of Kain: Ascendance, Rugrats: Retro Rewind Collection, Tokyo Scramble y Beyond the Dark: Nightwatch. El artículo también menciona una reseña de Rugrats: Retro Rewind Collection para Switch y solicita a los lectores que compartan sus opiniones en la sección de comentarios."
+      }
+    },
+    {
+      "id": "070230016084a474a1959fd662382d46",
+      "tag": "NEWS",
+      "slug": "post-malone-se-une-a-la-empresa-de-cincinnati-gylee-games-para-lanzar-el-videojuego-sundown",
+      "url": "https://www.godzgames.com/noticias/post-malone-se-une-a-la-empresa-de-cincinnati-gylee-games-para-lanzar-el-videojuego-sundown/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797947169501_614.jpg",
+      "link": "https://www.wlwt.com/article/gylee-games-cincinnati-chris-bergman-post-malone/74764007",
+      "en": {
+        "title": "Post Malone partners with Cincinnati studio Gylee Games to launch new video game \"Sundown\"",
+        "description": "Post Malone and Cincinnati-based developer Gylee Games announced the release of a new video game titled \"Sundown\" after more than two years of deve...",
+        "fullContent": "Post Malone and Cincinnati-based developer Gylee Games announced the release of a new video game titled \"Sundown\" after more than two years of development. The announcement was streamed to an audience of over 200 million viewers.\n\nChris Bergman, founder and chief executive officer of Gylee Games, said that Post Malone had been pursuing the project for some time and that the idea originated from the musician himself. Bergman received a 100‑page game design document and indicated that the material presented a clear game concept.\n\nAccording to Bergman, a single meeting and a shared interest in the collectible card game Magic: The Gathering helped bring the collaboration to fruition."
+      },
+      "es": {
+        "title": "Post Malone se une a la empresa de Cincinnati Gylee Games para lanzar el videojuego \"Sundown\"",
+        "description": "Post Malone y la desarrolladora con sede en Cincinnati, Gylee Games, anunciaron el lanzamiento de un nuevo videojuego llamado \"Sundown\" después de ...",
+        "fullContent": "Post Malone y la desarrolladora con sede en Cincinnati, Gylee Games, anunciaron el lanzamiento de un nuevo videojuego llamado \"Sundown\" después de más de dos años de desarrollo. El anuncio fue transmitido a una audiencia de más de 200 millones de personas.\n\nChris Bergman, fundador y director ejecutivo de Gylee Games, declaró que Post Malone había intentado llevar a cabo el proyecto durante un tiempo y que la idea surgió del propio artista. Bergman recibió un documento de diseño del juego de 100 páginas y consideró que el contenido mostraba un concepto de juego claro.\n\nBergman añadió que una única reunión y el interés compartido por el juego de cartas Magic: The Gathering contribuyeron a concretar la colaboración."
+      }
+    },
+    {
+      "id": "bde46df9a61bea3281735f36a0facf08",
+      "tag": "NEWS",
+      "slug": "playstation-alemania-elimina-publicacion-navidena-tras-reacciones-por-la-eliminacion-de-discos-en-2028",
+      "url": "https://www.godzgames.com/noticias/playstation-alemania-elimina-publicacion-navidena-tras-reacciones-por-la-eliminacion-de-discos-en-2028/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797947172063_901.jpg",
+      "link": "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively",
+      "en": {
+        "title": "PlayStation Germany deletes Christmas post after backlash over 2028 disc phase‑out",
+        "description": "PlayStation Germany posted a message on X asking users to share which PlayStation games they recall finding under the Christmas tree. The post was ...",
+        "fullContent": "PlayStation Germany posted a message on X asking users to share which PlayStation games they recall finding under the Christmas tree. The post was removed after a large number of replies expressed opposition to Sony's announced plan to cease production of physical PlayStation discs in 2028.\n\nA reply from the X account DoesItPlay1, which focuses on physical media, was highlighted for receiving close to 160,000 likes. The comment, translated from German, questioned the timing of the festive post in light of the upcoming discontinuation of discs. The thread's subsequent comments largely addressed concerns about the inability to own games on physical media and the requirement for an internet connection to download and play titles."
+      },
+      "es": {
+        "title": "PlayStation Alemania elimina publicación navideña tras reacciones por la eliminación de discos en 2028",
+        "description": "PlayStation Alemania compartió en X una publicación invitando a los usuarios a mencionar los juegos de PlayStation que recuerdan haber encontrado b...",
+        "fullContent": "PlayStation Alemania compartió en X una publicación invitando a los usuarios a mencionar los juegos de PlayStation que recuerdan haber encontrado bajo el árbol de Navidad. La publicación fue eliminada después de que una gran cantidad de respuestas expresaran su desacuerdo con la decisión anunciada por Sony de dejar de producir discos físicos de PlayStation a partir de 2028.\n\nUna respuesta del usuario de X DoesItPlay1, especializado en medios físicos, obtuvo cerca de 160.000 \"me gusta\". El mensaje, traducido del alemán, cuestionó la publicación festiva en el contexto de la próxima eliminación de los discos. Los comentarios subsiguientes se centraron en los inconvenientes percibidos de no poder poseer los juegos en formato físico y la necesidad de una conexión a internet para descargar y jugar."
+      }
+    },
+    {
+      "id": "68c7cc709d6e1663bb381d21abc242df",
+      "tag": "NEWS",
+      "slug": "consideraciones-sobre-la-compra-de-nuevas-consolas-de-videojuegos",
+      "url": "https://www.godzgames.com/noticias/consideraciones-sobre-la-compra-de-nuevas-consolas-de-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797947174899_219.jpg",
+      "link": "https://www.topgear.com/car-news/gaming/opinion-who-really-needs-a-new-video-game-console",
+      "en": {
+        "title": "Considerations on Purchasing New Video Game Consoles",
+        "description": "The author notes that reasons to buy a new video game console are limited, mentioning that an upgrade for GTA 6 could influence the decision. The a...",
+        "fullContent": "The author notes that reasons to buy a new video game console are limited, mentioning that an upgrade for GTA 6 could influence the decision. The article references Sony engineers finalizing specifications for the PlayStation 6 in a laboratory setting, and Microsoft engineers working on Project Helix, the codename for the next Xbox console.\n\nThe author, located in a West London residence, reports having purchased a Nintendo Switch 2 the previous year. The device is described as portable and capable of running games with a level of sophistication comparable to the PlayStation 5, albeit with slightly lower graphical fidelity. The author also states a willingness to accept a version of Cyberpunk 2077 with reduced visual quality in exchange for the ability to play the game at any time."
+      },
+      "es": {
+        "title": "Consideraciones sobre la compra de nuevas consolas de videojuegos",
+        "description": "El autor indica que las razones para adquirir una nueva consola de videojuegos son escasas, señalando que una actualización para GTA 6 podría influ...",
+        "fullContent": "El autor indica que las razones para adquirir una nueva consola de videojuegos son escasas, señalando que una actualización para GTA 6 podría influir en la decisión. El artículo menciona que ingenieros de Sony están finalizando las especificaciones de la PlayStation 6 en un laboratorio, y que ingenieros de Microsoft trabajan en Project Helix, el nombre en clave de la próxima consola Xbox.\n\nEl autor, que reside en una casa de West London, informa que compró una Nintendo Switch 2 el año pasado. El dispositivo se describe como portátil y capaz de ejecutar juegos con un nivel de sofisticación comparable al de la PlayStation 5, aunque con una fidelidad gráfica ligeramente menor. Asimismo, el autor manifiesta estar dispuesto a aceptar una versión de Cyberpunk 2077 con calidad visual reducida a cambio de la posibilidad de jugar en cualquier momento."
+      }
+    },
+    {
+      "id": "c267633dd4d4073e24f90a3fbc4118bc",
+      "tag": "NEWS",
+      "slug": "sony-interactive-entertainment-y-mit-csail-anuncian-la-tercera-edicion-de-the-nexus-of-games-and-ai",
+      "url": "https://www.godzgames.com/noticias/sony-interactive-entertainment-y-mit-csail-anuncian-la-tercera-edicion-de-the-nexus-of-games-and-ai/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797947192272_203.jpg",
+      "link": "https://sonyinteractive.com/en/news/blog/nexus-of-games-and-ai-2027/",
+      "en": {
+        "title": "Sony Interactive Entertainment and MIT CSAIL announce third edition of The Nexus of Games and AI",
+        "description": "Sony Interactive Entertainment (SIE) and the Massachusetts Institute of Technology's Computer Science and Artificial Intelligence Laboratory (CSAIL...",
+        "fullContent": "Sony Interactive Entertainment (SIE) and the Massachusetts Institute of Technology's Computer Science and Artificial Intelligence Laboratory (CSAIL) have confirmed the launch of the third year of The Nexus of Games and AI, a program that will take place during MIT's Independent Activities Period (IAP) in January 2027. The initiative, which is part of the MIT CSAIL Alliances program, builds on the lectures, discussions, and student projects carried out in the first two editions.\n\nThe upcoming Nexus III, subtitled \"The Future of Games,\" will be offered as a credited course that links four thematic areas: creative expression; media, representation and experience; game systems and intelligence; and player experience and society. MIT students from technical and creative disciplines will attend lectures and discussions led by PlayStation researchers, MIT faculty, and other academic experts, and will have the opportunity to develop exploratory team projects.\n\nUeli Gallizzi, Senior Vice President of the Future Technology Group at SIE, said, \"AI has the potential to unlock entirely new creative possibilities for game developers and fundamentally transform how players experience games. At the same time, the complexity, interactivity, and richness of game worlds make them an ideal environment for advancing AI research.\" The partnership aims to maintain a community where students, researchers, and practitioners can exchange ideas and test new concepts for the future of games and artificial intelligence."
+      },
+      "es": {
+        "title": "Sony Interactive Entertainment y MIT CSAIL anuncian la tercera edición de The Nexus of Games and AI",
+        "description": "Sony Interactive Entertainment (SIE) y el Laboratorio de Ciencias de la Computación e Inteligencia Artificial (CSAIL) del Instituto Tecnológico de ...",
+        "fullContent": "Sony Interactive Entertainment (SIE) y el Laboratorio de Ciencias de la Computación e Inteligencia Artificial (CSAIL) del Instituto Tecnológico de Massachusetts (MIT) han confirmado la realización del tercer año de The Nexus of Games and AI, un programa que se desarrollará durante el Periodo de Actividades Independientes (IAP) de MIT en enero de 2027. La iniciativa, que forma parte del programa de Alianzas de MIT CSAIL, se sustenta en las conferencias, debates y proyectos estudiantiles de las dos ediciones anteriores.\n\nLa próxima edición, Nexus III, titulada \"The Future of Games\", se impartirá como un curso acreditado que aborda cuatro áreas temáticas: expresión creativa; medios, representación y experiencia; sistemas de juego e inteligencia; y experiencia del jugador y sociedad. Estudiantes de MIT de disciplinas técnicas y creativas participarán en conferencias y discusiones dirigidas por investigadores de PlayStation, profesores de MIT y otros expertos académicos, con la posibilidad de desarrollar proyectos de equipo exploratorios.\n\nUeli Gallizzi, vicepresidente senior del Grupo de Tecnologías Futuras de SIE, declaró: \"La IA tiene el potencial de desbloquear posibilidades creativas totalmente nuevas para los desarrolladores de juegos y transformar fundamentalmente la forma en que los jugadores experimentan los juegos. Al mismo tiempo, la complejidad, interactividad y riqueza de los mundos de juego los convierten en un entorno ideal para avanzar en la investigación de IA.\" La colaboración busca mantener una comunidad donde estudiantes, investigadores y profesionales puedan intercambiar ideas y probar nuevas posibilidades para el futuro de los juegos y la inteligencia artificial."
+      }
+    },
     {
       "id": "92083e7a8685d0b9a3f53875f1e109e4",
       "tag": "NEWS",
