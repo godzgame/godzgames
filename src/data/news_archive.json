@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-23T05:34:15.799Z",
+  "lastUpdated": "2026-12-23T13:28:10.370Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "2eace47271f390508ddfcc26293737f1",
+      "tag": "NEWS",
+      "slug": "nintendo-life-publica-lista-de-juegos-del-ano-2026-para-switch-2",
+      "url": "https://www.godzgames.com/noticias/nintendo-life-publica-lista-de-juegos-del-ano-2026-para-switch-2/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798004046239_986.jpg",
+      "link": "https://www.nintendolife.com/features/here-are-our-games-of-the-year-2026-nintendo-life-staff-picks",
+      "en": {
+        "title": "Nintendo Life Staff Presents 2026 Switch 2 Games of the Year List",
+        "description": "Nintendo Life’s editorial team compiled a list of the games they consider the best of 2026 for the Switch 2. The list contains 26 titles presented ...",
+        "fullContent": "Nintendo Life’s editorial team compiled a list of the games they consider the best of 2026 for the Switch 2. The list contains 26 titles presented in alphabetical order, accompanied by a set of honorable mentions that were noted as close to the personal top‑five selections of the staff. The article notes that a reader‑ranked Top 50 list is planned for release in the near future.\n\nThe staff members identified in the article are Alana Hagues (AH), Alex Olney (AO), Gavin Lane (GL), Gemma Smith (GS), Jim Norman (JN), Liam Doolan (LD), Mai Ladyman (ML), Matthew Reynolds (MR) and Ollie Reynolds (OR). The piece also reports that the game Call of Duty: Modern Warfare 4 has been released on the Switch 2 as a full version, with Digital Legends handling the port. The release includes local split‑screen multiplayer, the campaign mode, the DMZ mode and standard multiplayer, and the article states that the game runs on the handheld console."
+      },
+      "es": {
+        "title": "Nintendo Life publica lista de Juegos del Año 2026 para Switch 2",
+        "description": "El equipo editorial de Nintendo Life ha elaborado una lista de los juegos que consideran los mejores de 2026 para la Switch 2. La lista incluye 26 ...",
+        "fullContent": "El equipo editorial de Nintendo Life ha elaborado una lista de los juegos que consideran los mejores de 2026 para la Switch 2. La lista incluye 26 títulos ordenados alfabéticamente, junto a una serie de menciones honoríficas que se describen como cercanas a las selecciones personales de los cinco mejores juegos de cada miembro del staff. El artículo indica que próximamente se publicará una lista de los 50 mejores juegos según los lectores.\n\nLos miembros del staff citados son Alana Hagues (AH), Alex Olney (AO), Gavin Lane (GL), Gemma Smith (GS), Jim Norman (JN), Liam Doolan (LD), Mai Ladyman (ML), Matthew Reynolds (MR) y Ollie Reynolds (OR). Además, el texto informa que Call of Duty: Modern Warfare 4 se ha lanzado en la Switch 2 como una versión completa, con Digital Legends a cargo de la adaptación. El lanzamiento incluye modo multijugador local en pantalla dividida, la campaña, el modo DMZ y el multijugador estándar, y se indica que el juego funciona en la consola portátil."
+      }
+    },
+    {
+      "id": "821ff60b9482abb4204778d240a3996d",
+      "tag": "NEWS",
+      "slug": "se-resuelve-la-interrupcion-del-servicio-de-xbox-tras-problemas-de-inicio-de-sesion",
+      "url": "https://www.godzgames.com/noticias/se-resuelve-la-interrupcion-del-servicio-de-xbox-tras-problemas-de-inicio-de-sesion/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798004055747_549.jpg",
+      "link": "https://www.bbc.com/news/articles/cqvggl7ee3j3o",
+      "en": {
+        "title": "Xbox service outage resolved after login and game launch issues",
+        "description": "A widespread outage affecting Xbox Live services was reported on Tuesday beginning at 10:30 GMT. Users experienced difficulties signing into their ...",
+        "fullContent": "A widespread outage affecting Xbox Live services was reported on Tuesday beginning at 10:30 GMT. Users experienced difficulties signing into their Xbox profiles and launching digital games, with Downdetector receiving thousands of reports of the problem.\n\nXbox support announced that sign‑in and related online services have been restored and issued an apology for the disruption. The Xbox status page had previously indicated a major outage in the account and profile section, and a user on X asked whether offline play of owned games would be possible, referencing titles such as GTA 6 that are available only digitally."
+      },
+      "es": {
+        "title": "Se resuelve la interrupción del servicio de Xbox tras problemas de inicio de sesión",
+        "description": "Una interrupción generalizada de los servicios de Xbox Live se reportó el martes a partir de las 10:30 GMT. Los usuarios tuvieron dificultades para...",
+        "fullContent": "Una interrupción generalizada de los servicios de Xbox Live se reportó el martes a partir de las 10:30 GMT. Los usuarios tuvieron dificultades para iniciar sesión en sus perfiles de Xbox y para lanzar juegos digitales, y Downdetector recibió miles de denuncias al respecto.\n\nEl soporte de Xbox informó que el inicio de sesión y los servicios en línea relacionados se han restablecido y emitió una disculpa por la interrupción. La página de estado de Xbox había indicado previamente una falla importante en la sección de cuentas y perfiles, y un jugador en X preguntó si sería posible jugar sin conexión con los juegos que posee, mencionando títulos como GTA 6, que solo están disponibles en formato digital."
+      }
+    },
     {
       "id": "28851a39b948376593dd38eec285a3dd",
       "tag": "NEWS",
