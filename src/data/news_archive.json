@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-23T13:28:10.370Z",
+  "lastUpdated": "2026-12-23T22:44:40.471Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "27dde9f326ad446fad837a65e0a29909",
+      "tag": "NEWS",
+      "slug": "game-informer-revela-portada-de-final-fantasy-vii-revelation",
+      "url": "https://www.godzgames.com/noticias/game-informer-revela-portada-de-final-fantasy-vii-revelation/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798032484195_434.jpg",
+      "link": "https://gameinformer.com/cover-reveal/2026/12/22/cover-reveal-final-fantasy-vii-revelation",
+      "en": {
+        "title": "Game Informer unveils cover for Final Fantasy VII Revelation",
+        "description": "Game Informer has released the cover for the final installment of the Final Fantasy VII remake trilogy, titled Final Fantasy VII Revelation. The ma...",
+        "fullContent": "Game Informer has released the cover for the final installment of the Final Fantasy VII remake trilogy, titled Final Fantasy VII Revelation. The magazine’s end‑of‑year issue, produced to mark the original game’s 30th anniversary, contains more than 130 pages and features the new cover art.\n\nThe editorial team traveled to Tokyo for three days, working from Square Enix’s new Shibuya office. While there they spent additional time playing Revelation, conducted interviews with Square Enix staff about the original title’s legacy and the development of the remake series, and prepared a 26‑page feature that examines the past, present and future of the franchise.\n\nSquare Enix supplied an updated version of the 1997 cover illustration, showing Cloud and Aerith in the Revelation visual style, and added Sephiroth to the back cover. The subscriber edition includes a retro‑styled Game Informer logo, while the newsstand version uses the modern logo. Subscribers will also receive a poster that presents both logo versions."
+      },
+      "es": {
+        "title": "Game Informer revela portada de Final Fantasy VII Revelation",
+        "description": "Game Informer ha publicado la portada del último capítulo de la trilogía de remakes de Final Fantasy VII, llamado Final Fantasy VII Revelation. La ...",
+        "fullContent": "Game Informer ha publicado la portada del último capítulo de la trilogía de remakes de Final Fantasy VII, llamado Final Fantasy VII Revelation. La edición de fin de año de la revista, elaborada para conmemorar el 30.º aniversario del juego original, supera las 130 páginas y muestra el nuevo arte de portada.\n\nEl equipo editorial viajó a Tokio durante tres días, trabajando desde la nueva oficina de Square Enix en Shibuya. Allí dedicaron tiempo adicional a jugar a Revelation, entrevistaron a miembros de Square Enix sobre el legado del título original y el desarrollo de la serie de remakes, y prepararon una sección de 26 páginas que aborda el pasado, presente y futuro de la franquicia.\n\nSquare Enix entregó una versión actualizada de la ilustración de portada de 1997, con Cloud y Aerith al estilo de Revelation, y añadió a Sephiroth en la contraportada. La edición para suscriptores incluye un logotipo retro de Game Informer, mientras que la versión de quiosco mantiene el logotipo moderno. Los suscriptores también recibirán un póster que muestra ambas versiones del logotipo."
+      }
+    },
+    {
+      "id": "09560a9bd4d52470780d796b594c95dc",
+      "tag": "NEWS",
+      "slug": "ftc-utah-y-pensilvania-presentan-demanda-contra-roblox-por-presuntas-violaciones-a-la-seguridad-infantil",
+      "url": "https://www.godzgames.com/noticias/ftc-utah-y-pensilvania-presentan-demanda-contra-roblox-por-presuntas-violaciones-a-la-seguridad-infantil/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798032486367_71.jpg",
+      "link": "https://www.pbs.org/newshour/nation/feds-2-states-sue-roblex-for-deceiving-parents-that-the-popular-game-is-safe-for-kids",
+      "en": {
+        "title": "FTC, Utah and Pennsylvania file lawsuit against Roblox alleging child safety violations",
+        "description": "The Federal Trade Commission, together with the states of Utah and Pennsylvania, filed a lawsuit against Roblox Corporation in a federal court in U...",
+        "fullContent": "The Federal Trade Commission, together with the states of Utah and Pennsylvania, filed a lawsuit against Roblox Corporation in a federal court in Utah on Monday. The complaint alleges that the online gaming platform failed to provide adequate parental oversight tools, thereby exposing child and teen users to sexual predators. The filing marks the first time the federal government has joined a group of 13 states that have taken legal action against the company.\n\nAccording to the FTC, Roblox has been aware for years that its oversight mechanisms were insufficient, yet did not implement basic measures to address the issue. The 120-page complaint asserts that the company's practices violated both federal and state statutes intended to protect minors, and it cites instances of grooming, kidnapping, sexual assault, propositioning, exploitation and extortion involving users of the platform.\n"
+      },
+      "es": {
+        "title": "FTC, Utah y Pensilvania presentan demanda contra Roblox por presuntas violaciones a la seguridad infantil",
+        "description": "La Comisión Federal de Comercio (FTC), junto con los estados de Utah y Pensilvania, presentó una demanda contra Roblox Corporation en un tribunal f...",
+        "fullContent": "La Comisión Federal de Comercio (FTC), junto con los estados de Utah y Pensilvania, presentó una demanda contra Roblox Corporation en un tribunal federal de Utah el lunes. La acusación sostiene que la plataforma de juegos en línea no proporcionó herramientas de supervisión parental adecuadas, lo que habría expuesto a usuarios menores de edad a depredadores sexuales. Esta acción representa la primera vez que el gobierno federal se une a un grupo de 13 estados que ya habían iniciado procesos legales contra la compañía.\n\nSegún la FTC, Roblox ha sabido durante años que sus mecanismos de supervisión eran insuficientes, pero no adoptó medidas básicas para corregir la situación. La demanda de 120 páginas alega que las prácticas de la empresa violaron leyes federales y estatales destinadas a proteger a los menores, citando casos de acoso, secuestro, agresión sexual, propuestas sexuales, explotación y extorsión que involucraron a usuarios de la plataforma.\n"
+      }
+    },
+    {
+      "id": "b272d0eb3d37def5dfbd325ffb599bc8",
+      "tag": "NEWS",
+      "slug": "sony-publica-el-primer-trailer-de-la-pelicula-the-legend-of-zelda",
+      "url": "https://www.godzgames.com/noticias/sony-publica-el-primer-trailer-de-la-pelicula-the-legend-of-zelda/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798032490268_478.jpg",
+      "link": "https://gizmodo.com/the-first-legend-of-zelda-trailer-is-finally-here-2000745752",
+      "en": {
+        "title": "Sony Releases First Trailer for The Legend of Zelda Film",
+        "description": "Sony has released the first official trailer for the upcoming film adaptation of the video game franchise The Legend of Zelda. The movie is directe...",
+        "fullContent": "Sony has released the first official trailer for the upcoming film adaptation of the video game franchise The Legend of Zelda. The movie is directed by Wes Ball, known for his work on the Kingdom of the Planet of the Apes series, and involves game co-creator Shigeru Miyamoto in its development. The cast includes Benjamin Evan Ainsworth, who portrays Link, and Bo Bragason, who portrays Zelda.\n\nThe trailer provides initial visual material from the production, though specific plot details have not been disclosed. The film is scheduled for release on April 30, 2027, positioning it within the summer movie season of the following year."
+      },
+      "es": {
+        "title": "Sony publica el primer tráiler de la película \"The Legend of Zelda\"",
+        "description": "Sony ha publicado el primer tráiler oficial de la próxima adaptación cinematográfica de la franquicia de videojuegos The Legend of Zelda. La pelícu...",
+        "fullContent": "Sony ha publicado el primer tráiler oficial de la próxima adaptación cinematográfica de la franquicia de videojuegos The Legend of Zelda. La película está dirigida por Wes Ball, conocido por la serie Kingdom of the Planet of the Apes, y cuenta con la participación del co‑creador del juego, Shigeru Miyamoto. En el reparto aparecen Benjamin Evan Ainsworth como Link y Bo Bragason como Zelda.\n\nEl tráiler muestra imágenes preliminares de la producción, sin revelar detalles específicos de la trama. La película tiene prevista su salida el 30 de abril de 2027, dentro de la temporada de estrenos de verano del año siguiente."
+      }
+    },
     {
       "id": "2eace47271f390508ddfcc26293737f1",
       "tag": "NEWS",
