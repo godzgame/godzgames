@@ -1,8 +1,26 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-22T22:52:55.158Z",
+  "lastUpdated": "2026-12-23T05:34:15.799Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "28851a39b948376593dd38eec285a3dd",
+      "tag": "NEWS",
+      "slug": "biblioteca-publica-de-denver-ofrecera-prestamos-de-juegos-para-nintendo-switch-a-partir-del-4-de-enero",
+      "url": "https://www.godzgames.com/noticias/biblioteca-publica-de-denver-ofrecera-prestamos-de-juegos-para-nintendo-switch-a-partir-del-4-de-enero/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1797979975086_561.jpg",
+      "link": "https://www.9news.com/article/news/community/denver-public-library-lending-video-games/73-71bd0157-24db-472b-9812-d19ae188fdc8",
+      "en": {
+        "title": "Denver Public Library to Offer Nintendo Switch Game Loans Starting Jan. 4",
+        "description": "The Denver Public Library announced that, beginning January 4, it will lend Nintendo Switch and Switch 2 video games to cardholders. Patrons will b...",
+        "fullContent": "The Denver Public Library announced that, beginning January 4, it will lend Nintendo Switch and Switch 2 video games to cardholders. Patrons will be able to place holds through the library’s website and collect the games at a branch of their choice. The initial collection will consist of roughly 125 physical titles covering a range of ages and interests.\n\nAccording to Kristen Calvert, director of library services and community outreach, the library aims to expand its offerings beyond books and provide a way for gamers to borrow titles for free. Cardholders may check out up to three games at a time for a period of up to 21 days. A library card, which is free for Denver residents, is required, and there are no age restrictions on borrowing. The games will be stored at the Central Library and dispatched to the selected branch after an online checkout."
+      },
+      "es": {
+        "title": "Biblioteca Pública de Denver ofrecerá préstamos de juegos para Nintendo Switch a partir del 4 de enero",
+        "description": "La Biblioteca Pública de Denver informó que, a partir del 4 de enero, comenzará a prestar videojuegos para Nintendo Switch y Switch 2 a los titular...",
+        "fullContent": "La Biblioteca Pública de Denver informó que, a partir del 4 de enero, comenzará a prestar videojuegos para Nintendo Switch y Switch 2 a los titulares de tarjetas de la biblioteca. Los usuarios podrán reservar los títulos en línea y recogerlos en la sucursal que elijan. La colección inicial incluirá aproximadamente 125 juegos físicos dirigidos a diferentes edades e intereses.\n\nKristen Calvert, directora de servicios bibliotecarios y alcance comunitario, señaló que la biblioteca busca ampliar sus servicios más allá de los libros y ofrecer a los jugadores la posibilidad de llevarse los juegos sin costo. Cada usuario podrá tomar prestados hasta tres juegos simultáneamente, por un período máximo de 21 días. Se requiere una tarjeta de la biblioteca, que es gratuita para los residentes de Denver, y no existen restricciones de edad para el préstamo. Los juegos estarán almacenados en la Biblioteca Central y se enviarán a la sucursal seleccionada después de la reserva en línea."
+      }
+    },
     {
       "id": "22dff9232fae905c6bd3ed358721086f",
       "tag": "NEWS",
