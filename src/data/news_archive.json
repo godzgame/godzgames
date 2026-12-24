@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-23T22:44:40.471Z",
+  "lastUpdated": "2026-12-24T05:38:37.969Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "dcc3b91e86c5eee389d48f744e6ea41e",
+      "tag": "NEWS",
+      "slug": "mejores-personajes-de-videojuegos-de-2026",
+      "url": "https://www.godzgames.com/noticias/mejores-personajes-de-videojuegos-de-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798065872711_616.jpg",
+      "link": "https://kotaku.com/the-best-video-game-characters-of-2026-2001011732",
+      "en": {
+        "title": "Best Video Game Characters of 2026",
+        "description": "Each December, Kotaku staff convene to discuss characters from games released during the year, covering a range of protagonists, antagonists and ch...",
+        "fullContent": "Each December, Kotaku staff convene to discuss characters from games released during the year, covering a range of protagonists, antagonists and characters with ambiguous roles. The discussion invites readers to share their own selections of notable characters from 2026.\n\nIn the game Titanium Court, the character known as Robin Goodfellow, also called Puck, functions as a guide and main character within the game's setting. Players can ask Puck one question each night and receive a single answer, which provides information about the Court and about Puck’s motivations.\n\nDuring the second act of the game, Puck’s avoidance of the player is presented as a form of self‑preservation linked to his protection of other fairies. The game offers players the option to accept or decline an agreement with Puck, and each choice leads to different revelations about his behavior and the evolving relationship between the player and the character."
+      },
+      "es": {
+        "title": "Mejores personajes de videojuegos de 2026",
+        "description": "Cada diciembre, el equipo de Kotaku se reúne para hablar sobre los personajes de los juegos lanzados durante el año, abarcando protagonistas, antag...",
+        "fullContent": "Cada diciembre, el equipo de Kotaku se reúne para hablar sobre los personajes de los juegos lanzados durante el año, abarcando protagonistas, antagonistas y personajes con roles ambiguos. La discusión invita a los lectores a compartir sus propias selecciones de personajes destacados de 2026.\n\nEn el juego Titanium Court, el personaje conocido como Robin Goodfellow, también llamado Puck, actúa como guía y personaje principal dentro del entorno del juego. Los jugadores pueden formularle a Puck una pregunta cada noche y recibir una única respuesta, la cual brinda información sobre la Corte y sobre las motivaciones de Puck.\n\nEn el segundo acto del juego, la evitación de Puck hacia el jugador se presenta como una forma de autoprotección vinculada a su protección de otras hadas. El juego ofrece a los jugadores la opción de aceptar o rechazar un acuerdo con Puck, y cada decisión conduce a diferentes revelaciones sobre su comportamiento y la relación que se desarrolla entre el jugador y el personaje."
+      }
+    },
+    {
+      "id": "20194748eeb3163d0a5b142dd1ef01d2",
+      "tag": "NEWS",
+      "slug": "la-ia-aumenta-los-costos-del-gaming-y-los-ciberataques-saturan-a-las-empresas-de-seguridad",
+      "url": "https://www.godzgames.com/noticias/la-ia-aumenta-los-costos-del-gaming-y-los-ciberataques-saturan-a-las-empresas-de-seguridad/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798065876217_647.jpg",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/ai-turned-video-games-into-a-very-expensive-hobby",
+      "en": {
+        "title": "AI Increases Gaming Costs and Cyberattacks Overwhelm Security Firms",
+        "description": "Bloomberg’s Tech In Depth daily newsletter published a review of the video‑game sector for 2026, written by Vlad Savov, which also outlines key eve...",
+        "fullContent": "Bloomberg’s Tech In Depth daily newsletter published a review of the video‑game sector for 2026, written by Vlad Savov, which also outlines key events anticipated for 2027. The piece notes that the integration of artificial intelligence has contributed to higher expenses for consumers who engage in gaming as a hobby.\n\nThe article also reports a rise in the frequency of cyberattacks, which has exceeded the capacity of companies that specialize in responding to such incidents. As a result, some of these firms have indicated that they are unable to accept additional customers at this time."
+      },
+      "es": {
+        "title": "La IA aumenta los costos del gaming y los ciberataques saturan a las empresas de seguridad",
+        "description": "El boletín diario Tech In Depth de Bloomberg publicó una revisión del sector de los videojuegos para 2026, redactada por Vlad Savov, que también de...",
+        "fullContent": "El boletín diario Tech In Depth de Bloomberg publicó una revisión del sector de los videojuegos para 2026, redactada por Vlad Savov, que también describe los eventos clave previstos para 2027. El informe indica que la incorporación de inteligencia artificial ha contribuido a elevar los gastos de los consumidores que practican el gaming como afición.\n\nEl artículo también señala un aumento en la frecuencia de los ciberataques, que ha superado la capacidad de las empresas especializadas en responder a dichos incidentes. Como consecuencia, algunas de estas compañías han comunicado que no pueden aceptar nuevos clientes en la actualidad."
+      }
+    },
     {
       "id": "27dde9f326ad446fad837a65e0a29909",
       "tag": "NEWS",
