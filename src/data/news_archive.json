@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-24T05:38:37.969Z",
+  "lastUpdated": "2026-12-24T13:34:46.432Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "1b4caac165c4315943950372d03f3937",
+      "tag": "NEWS",
+      "slug": "sony-publica-el-primer-trailer-de-la-pelicula-liveaction-de-the-legend-of-zelda",
+      "url": "https://www.godzgames.com/noticias/sony-publica-el-primer-trailer-de-la-pelicula-liveaction-de-the-legend-of-zelda/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798090712096_946.jpg",
+      "link": "https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/",
+      "en": {
+        "title": "Sony releases first trailer for live‑action The Legend of Zelda movie",
+        "description": "Sony has released the first trailer for a live‑action adaptation of Nintendo’s The Legend of Zelda series. The film is directed by Wes Ball and is ...",
+        "fullContent": "Sony has released the first trailer for a live‑action adaptation of Nintendo’s The Legend of Zelda series. The film is directed by Wes Ball and is scheduled to open in theaters on April 30. Bo Bragason portrays Princess Zelda and Benjamin Evan Ainsworth portrays the green‑clad hero Link.\n\nThe announced cast also includes Uli Latukefu as the antagonist Ganondorf, Dichen Lachman as Impa, Sam Neill as King Rhoam, Simon Helberg as the merchant Beedle, and Yvonne Strahovski and Lydia Peckham in additional roles. The trailer features several locations from the games, such as Hyrule Field in front of Hyrule Castle, Kokiri Forest with the Great Deku Tree and Koroks, and visual cues reminiscent of the opening of Ocarina of Time.\n\nScenes show Link and Zelda pursuing the Triforce while confronting enemies including Bokoblins, Stalfos, Stalkoblins and Moblins, and receiving assistance from Gorons, Zora and Rito. A shot of Link standing on a high platform evokes the setting of Tears of the Kingdom. This release represents the first live‑action film based on the franchise."
+      },
+      "es": {
+        "title": "Sony publica el primer tráiler de la película live‑action de The Legend of Zelda",
+        "description": "Sony ha publicado el primer tráiler de una adaptación en acción real de la serie The Legend of Zelda de Nintendo. La película está dirigida por Wes...",
+        "fullContent": "Sony ha publicado el primer tráiler de una adaptación en acción real de la serie The Legend of Zelda de Nintendo. La película está dirigida por Wes Ball y su estreno en cines está previsto para el 30 de abril. Bo Bragason interpreta a la princesa Zelda y Benjamin Evan Ainsworth interpreta al héroe vestido de verde, Link.\n\nEl elenco anunciado también incluye a Uli Latukefu como el villano Ganondorf, a Dichen Lachman como Impa, a Sam Neill como el rey Rhoam, a Simon Helberg como el mercader Beedle, y a Yvonne Strahovski y Lydia Peckham en papeles adicionales. El tráiler muestra varios lugares de los juegos, como el Campo de Hyrule frente al Castillo de Hyrule, el Bosque Kokiri con el Gran Árbol Deku y los Koroks, y referencias visuales al inicio de Ocarina of Time.\n\nLas imágenes presentan a Link y Zelda en busca de la Trifuerza mientras se enfrentan a enemigos como Bokoblins, Stalfos, Stalkoblins y Moblins, y reciben ayuda de los Goron, Zora y Rito. Una toma de Link sobre una plataforma alta recuerda al escenario de Tears of the Kingdom. Esta publicación constituye la primera película en acción real basada en la franquicia."
+      }
+    },
+    {
+      "id": "1325ac0617b08d5c268cfea2f190f09f",
+      "tag": "NEWS",
+      "slug": "the-mercury-news-publica-articulo-titulado-the-10-best-video-games-of-2026",
+      "url": "https://www.godzgames.com/noticias/the-mercury-news-publica-articulo-titulado-the-10-best-video-games-of-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798090717841_862.jpg",
+      "link": "https://www.mercurynews.com/2026/12/23/the-10-best-video-games-of-2026/",
+      "en": {
+        "title": "The Mercury News publishes article titled \"The 10 best video games of 2026\"",
+        "description": "The Mercury News released a piece entitled \"The 10 best video games of 2026\". The article is identified with a copyright notice indicating that all...",
+        "fullContent": "The Mercury News released a piece entitled \"The 10 best video games of 2026\". The article is identified with a copyright notice indicating that all rights are reserved for the year 2026.\n\nThe notice further states that the use of any content on the website for the purpose of training artificial intelligence systems, algorithms, machine learning models, text and data mining, or similar purposes is prohibited without explicit written consent from the publisher."
+      },
+      "es": {
+        "title": "The Mercury News publica artículo titulado \"The 10 best video games of 2026\"",
+        "description": "The Mercury News ha publicado un artículo bajo el título \"The 10 best video games of 2026\". El texto incluye una declaración de derechos de autor q...",
+        "fullContent": "The Mercury News ha publicado un artículo bajo el título \"The 10 best video games of 2026\". El texto incluye una declaración de derechos de autor que indica que todos los derechos están reservados para el año 2026.\n\nEl aviso especifica que el uso de cualquier contenido del sitio web con fines de entrenamiento de sistemas de inteligencia artificial, algoritmos, modelos de aprendizaje automático, minería de texto y datos, o usos similares, está estrictamente prohibido sin el consentimiento escrito explícito del titular de los derechos."
+      }
+    },
     {
       "id": "dcc3b91e86c5eee389d48f744e6ea41e",
       "tag": "NEWS",
