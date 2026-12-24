@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-24T13:34:46.432Z",
+  "lastUpdated": "2026-12-24T22:38:35.878Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "1f00677a865e25cc1582ad721e322c4b",
+      "tag": "NEWS",
+      "slug": "youtuber-ejecuta-gta-6-en-una-prueba-de-embarazo-digital-mediante-software-personalizado-para-xbox",
+      "url": "https://www.godzgames.com/noticias/youtuber-ejecuta-gta-6-en-una-prueba-de-embarazo-digital-mediante-software-personalizado-para-xbox/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798119278681_680.jpg",
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen",
+      "en": {
+        "title": "YouTuber runs GTA 6 on a digital pregnancy test using custom Xbox streaming software",
+        "description": "YouTuber Morph demonstrated Grand Theft Auto VI on a Clearblue digital pregnancy test. The setup uses an Xbox Series X as the source console, captu...",
+        "fullContent": "YouTuber Morph demonstrated Grand Theft Auto VI on a Clearblue digital pregnancy test. The setup uses an Xbox Series X as the source console, captures the video output with custom software, and displays it on a 160 × 80‑pixel color screen installed inside the test’s housing.\n\nThe original circuitry of the pregnancy test was replaced with the miniature display, which is driven by an ESP32‑S3 microcontroller mounted on a separate board and connected to the screen via a flat ribbon cable. Morph developed a program called MicroStream that captures live gameplay, reduces the resolution, compresses each frame, and transmits the data to the display. The initial configuration rendered roughly one frame every two seconds (about 0.5 FPS); after switching the graphics library and applying compression, the frame rate increased to just over 12 FPS. For reference, GTA VI targets 30 FPS on the Xbox Series X. The entire modification was completed in two days and required a laptop for development."
+      },
+      "es": {
+        "title": "YouTuber ejecuta GTA 6 en una prueba de embarazo digital mediante software personalizado para Xbox",
+        "description": "El YouTuber Morph mostró Grand Theft Auto VI en una prueba de embarazo digital Clearblue. El sistema utiliza una Xbox Series X como consola fuente,...",
+        "fullContent": "El YouTuber Morph mostró Grand Theft Auto VI en una prueba de embarazo digital Clearblue. El sistema utiliza una Xbox Series X como consola fuente, captura la señal de video mediante software propio y la muestra en una pantalla a color de 160 × 80 píxeles instalada dentro de la carcasa de la prueba.\n\nEl circuito original del dispositivo fue sustituido por la pantalla miniatura, que es controlada por un microcontrolador ESP32‑S3 ubicado en una placa externa y conectado a la pantalla mediante un cable plano. Morph creó un programa llamado MicroStream que captura el juego en tiempo real, reduce la resolución, comprime cada fotograma y envía los datos a la pantalla. En la primera prueba la velocidad era de aproximadamente medio fotograma por segundo; tras cambiar la biblioteca gráfica y aplicar compresión, la tasa subió a poco más de 12 FPS. GTA VI está diseñado para 30 FPS en la Xbox Series X. El proyecto se completó en dos días y requirió una computadora portátil para su desarrollo."
+      }
+    },
+    {
+      "id": "e29e90b89b8b6c118ee2480bfd311cb0",
+      "tag": "NEWS",
+      "slug": "desarrolladores-destacan-relaciones-de-personajes-y-detalle-de-npc-como-aspectos-relevantes-de-gta-6",
+      "url": "https://www.godzgames.com/noticias/desarrolladores-destacan-relaciones-de-personajes-y-detalle-de-npc-como-aspectos-relevantes-de-gta-6/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798119281078_704.jpg",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/the-most-impressive-part-of-gta-6-according-to-other-game-developers-this-will-probably-be-the-last-game-of-its-kind/",
+      "en": {
+        "title": "Developers highlight character relationships and NPC detail as notable aspects of GTA 6",
+        "description": "Rockstar Games released Grand Theft Auto VI, its first main entry in the series in 13 years, and the title has been reported as the highest‑rated a...",
+        "fullContent": "Rockstar Games released Grand Theft Auto VI, its first main entry in the series in 13 years, and the title has been reported as the highest‑rated and fastest‑selling game in the company's history. The publication conducted a brief survey with 16 game developers, asking them what they consider the most impressive part of GTA VI and what they anticipate its lasting impact might be. The article presents the responses to the first question.\n\nKatarina Hunt, a veteran of Bungie and Blizzard, said the game provides significant opportunities for players to develop relationships with both the protagonists, Jason and Lucia, and supporting characters, noting that the title combines the series' traditional crime‑focused gameplay with more nuanced relationship dynamics. Nate Purkeypile, known for his work at Bethesda and the creator of Axis Unseen and Gone Feral, highlighted the variety and frequency of unique interactions with non‑player characters, describing them as a standout feature of the game.\n\nThe article includes a standard affiliate disclaimer stating that purchases made through links on the site may generate a commission for the publisher."
+      },
+      "es": {
+        "title": "Desarrolladores destacan relaciones de personajes y detalle de NPC como aspectos relevantes de GTA 6",
+        "description": "Rockstar Games lanzó Grand Theft Auto VI, la primera entrega principal de la serie en 13 años, y el título ha sido reportado como el más valorado y...",
+        "fullContent": "Rockstar Games lanzó Grand Theft Auto VI, la primera entrega principal de la serie en 13 años, y el título ha sido reportado como el más valorado y de mayor venta rápida en la historia de la compañía. La publicación realizó una breve encuesta a 16 desarrolladores de videojuegos, preguntándoles cuál consideran la parte más destacada de GTA VI y qué impacto esperan que tenga a largo plazo. El artículo expone las respuestas a la primera pregunta.\n\nKatarina Hunt, veterana de Bungie y Blizzard, indicó que el juego brinda amplias oportunidades para que los jugadores desarrollen relaciones tanto con los protagonistas, Jason y Lucia, como con personajes secundarios, señalando que combina la jugabilidad centrada en el crimen típica de la serie con dinámicas de relación más matizadas. Nate Purkeypile, conocido por su trabajo en Bethesda y creador de Axis Unseen y Gone Feral, resaltó la variedad y frecuencia de interacciones únicas con personajes no jugables, describiéndolas como una característica sobresaliente del juego.\n\nEl artículo incluye una nota de descargo de responsabilidad de afiliados que indica que las compras realizadas a través de enlaces en el sitio pueden generar una comisión para el editor."
+      }
+    },
+    {
+      "id": "bf555fed6972591de929b05b15340d88",
+      "tag": "NEWS",
+      "slug": "actriz-inde-navarrette-menciona-outlast-y-the-wolf-among-us-como-adaptaciones-de-videojuegos-que-le-gustaria-ver",
+      "url": "https://www.godzgames.com/noticias/actriz-inde-navarrette-menciona-outlast-y-the-wolf-among-us-como-adaptaciones-de-videojuegos-que-le-gustaria-ver/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798119283690_80.jpg",
+      "link": "https://comicbook.com/movies/news/inde-navarrette-wants-to-star-in-two-video-game-adaptations-theyre-deep-cuts/",
+      "en": {
+        "title": "Actress Inde Navarrette cites Outlast and The Wolf Among Us as Desired Video Game Adaptations",
+        "description": "Inde Navarrette, known for her role in the series Obsession and slated to portray Rogue in the upcoming Marvel Studios X‑Men film, said in a recent...",
+        "fullContent": "Inde Navarrette, known for her role in the series Obsession and slated to portray Rogue in the upcoming Marvel Studios X‑Men film, said in a recent interview that she would like to see two video games adapted into movies. The actress, who previously streamed on Twitch, named Red Barrels' Outlast and Telltale Games' The Wolf Among Us, both released in 2013, as the titles she is most interested in.\n\nDuring an upcoming episode of The Empire Film Podcast, Navarrette discussed the narrative elements of Outlast, referencing the setting of the psychiatric hospital at the core of the game. She also noted her interest in a potential Resident Evil adaptation and in director Peter Berg's forthcoming Call of Duty film. Separately, the entertainment company Neon announced that it has acquired the film rights to the Outlast franchise. The project, previously in development at Lionsgate, will be produced by Roy Lee and Lucan Toh, with original game writer J.T. Petty attached to write the screenplay. No director has been announced, and details about which characters will appear have not been disclosed."
+      },
+      "es": {
+        "title": "Actriz Inde Navarrette menciona Outlast y The Wolf Among Us como adaptaciones de videojuegos que le gustaría ver",
+        "description": "Inde Navarrette, conocida por su participación en la serie Obsession y por su próximo papel como Rogue en la película de X‑Men de Marvel Studios, d...",
+        "fullContent": "Inde Navarrette, conocida por su participación en la serie Obsession y por su próximo papel como Rogue en la película de X‑Men de Marvel Studios, declaró en una entrevista reciente que le gustaría que dos videojuegos se adaptaran al cine. La actriz, ex‑streamer de Twitch, señaló a Outlast, de Red Barrels, y a The Wolf Among Us, de Telltale Games, ambos lanzados en 2013, como los títulos que más le interesan.\n\nEn un episodio próximo del podcast The Empire Film Podcast, Navarrette habló sobre los aspectos narrativos de Outlast, haciendo referencia al hospital psiquiátrico que constituye el eje de la historia del juego. También manifestó su interés en una posible adaptación de Resident Evil y en la película de Call of Duty que dirige Peter Berg. Por otro lado, la compañía Neon anunció la adquisición de los derechos cinematográficos de la franquicia Outlast. El proyecto, que estuvo anteriormente en desarrollo en Lionsgate, será producido por Roy Lee y Lucan Toh, con el guionista original del juego, J.T. Petty, a cargo del guion. Hasta el momento no se ha nombrado a un director ni se han confirmado los personajes que aparecerán en la película."
+      }
+    },
+    {
+      "id": "43a77e6047506412c1984f8685c6a14c",
+      "tag": "NEWS",
+      "slug": "vimms-lair-sitio-de-roms-se-cae-tras-ataque-de-malware-generado-por-ia",
+      "url": "https://www.godzgames.com/noticias/vimms-lair-sitio-de-roms-se-cae-tras-ataque-de-malware-generado-por-ia/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798119286400_623.jpg",
+      "link": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
+      "en": {
+        "title": "Vimm’s Lair ROM Archive Temporarily Offline After AI-Generated Malware Attack",
+        "description": "Vimm’s Lair, a ROM hosting site that has been online since 1997, reported a malware incident that forced the service offline. On December 21, a mal...",
+        "fullContent": "Vimm’s Lair, a ROM hosting site that has been online since 1997, reported a malware incident that forced the service offline. On December 21, a malicious .EXE file was distributed under the guise of a .ZIP archive among the site's collection of game ROMs. According to site moderators, the intrusion was carried out with the assistance of a generative AI tool, and the payload was identified as a variant of the MopsStealer family, which includes a Remote Access Trojan.\n\nCybersecurity analysts Andrew Northern and Mark Ellzey detailed the technical aspects of the breach in a blog post, noting that the malicious files were available for download between 2:15 PM CST on December 21 and 3:30 PM CST on December 22, 2026. A moderator identified as sks316 advised users who may have executed the files to disconnect from the internet, back up sensitive data, change passwords, rotate developer credentials, and reinstall Windows. The related ROM site Ziperto reported similar infections. The owner of Vimm’s Lair has not issued a public statement, and the site remains offline while further remediation efforts continue."
+      },
+      "es": {
+        "title": "Vimm’s Lair, sitio de ROMs, se cae tras ataque de malware generado por IA",
+        "description": "Vimm’s Lair, un repositorio de ROMs activo desde 1997, informó que un incidente de malware obligó a suspender el servicio. El 21 de diciembre se di...",
+        "fullContent": "Vimm’s Lair, un repositorio de ROMs activo desde 1997, informó que un incidente de malware obligó a suspender el servicio. El 21 de diciembre se distribuyó un archivo .EXE malicioso bajo la apariencia de un archivo .ZIP dentro del catálogo de ROMs del sitio. Los moderadores indicaron que el ataque se realizó con la ayuda de una herramienta de IA generativa y que el código malicioso corresponde a una variante de la familia MopsStealer, que incluye un troyano de acceso remoto.\n\nLos analistas de ciberseguridad Andrew Northern y Mark Ellzey describieron en un blog los detalles técnicos del ataque, señalando que los archivos infectados estuvieron disponibles para su descarga entre las 14:15 CST del 21 de diciembre y las 15:30 CST del 22 de diciembre de 2026. Un moderador identificado como sks316 recomendó a los usuarios que ejecutaron los archivos desconectar el equipo de internet, respaldar datos sensibles, cambiar contraseñas, rotar credenciales de desarrollador y reinstalar Windows. El sitio de ROMs Ziperto informó infecciones similares. El propietario de Vimm’s Lair no ha emitido una declaración pública y el sitio permanece fuera de línea mientras se continúan las acciones de mitigación."
+      }
+    },
     {
       "id": "1b4caac165c4315943950372d03f3937",
       "tag": "NEWS",
