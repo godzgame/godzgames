@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-24T22:38:35.878Z",
+  "lastUpdated": "2026-12-25T13:26:25.701Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "f76112286c005ecc241aa99b4af0de8a",
+      "tag": "NEWS",
+      "slug": "el-personal-de-kotaku-comparte-intereses-fuera-de-los-videojuegos-en-2026",
+      "url": "https://www.godzgames.com/noticias/el-personal-de-kotaku-comparte-intereses-fuera-de-los-videojuegos-en-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798176407921_972.jpg",
+      "link": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
+      "en": {
+        "title": "Kotaku staff share non‑gaming interests from 2026",
+        "description": "Kotaku published a piece in which the editorial team acknowledges a strong interest in video games while also noting that each staff member has at ...",
+        "fullContent": "Kotaku published a piece in which the editorial team acknowledges a strong interest in video games while also noting that each staff member has at least one hobby or interest outside of gaming. The author asked colleagues at Slack‑point to identify cultural or personal items they enjoyed during 2026, including music, film, television, books, household items, and other activities, regardless of whether those items were released in the same year.\n\nAmong the responses, the article highlights a film titled \"You Can See Everything\" and references to the series \"The Rehearsal\" and the show \"Nathan for You\". The reporter describes a personal connection with the film, relating it to experiences encountered in journalistic work, such as dealing with incomplete or conflicting information."
+      },
+      "es": {
+        "title": "El personal de Kotaku comparte intereses fuera de los videojuegos en 2026",
+        "description": "Kotaku publicó un artículo en el que el equipo editorial reconoce un fuerte interés por los videojuegos y señala que cada miembro del personal tien...",
+        "fullContent": "Kotaku publicó un artículo en el que el equipo editorial reconoce un fuerte interés por los videojuegos y señala que cada miembro del personal tiene al menos un pasatiempo o interés fuera de los juegos. El autor solicitó a los colegas de Slack‑point que enumeraran los elementos culturales o personales que disfrutaron durante 2026, incluyendo música, cine, televisión, libros, objetos del hogar y otras actividades, sin importar si fueron lanzados en el mismo año.\n\nEn las respuestas, el artículo menciona una película titulada \"You Can See Everything\" y referencias a la serie \"The Rehearsal\" y al programa \"Nathan for You\". El reportero describe una conexión personal con la película, relacionándola con situaciones propias del trabajo periodístico, como el manejo de información incompleta o conflictiva."
+      }
+    },
+    {
+      "id": "3950b61cc712539157f038f95ef8649c",
+      "tag": "NEWS",
+      "slug": "temple-grandin-afirma-que-los-videojuegos-son-estupidos-y-que-las-reparaciones-modernas-estan-decayendo",
+      "url": "https://www.godzgames.com/noticias/temple-grandin-afirma-que-los-videojuegos-son-estupidos-y-que-las-reparaciones-modernas-estan-decayendo/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798176409889_661.jpg",
+      "link": "https://aberdeeninsider.com/temple-grandin-put-down-the-video-game-pick-up-a-wrench/",
+      "en": {
+        "title": "Temple Grandin Says Video Games Are Stupid and Modern Repairs Are Declining",
+        "description": "The Dakota Scout published an article on December 24, 2026, written by Melisa Goss, in which Temple Grandin expressed her views on current youth cu...",
+        "fullContent": "The Dakota Scout published an article on December 24, 2026, written by Melisa Goss, in which Temple Grandin expressed her views on current youth culture. Grandin is quoted as saying, \"Video games are stupid,\" and adding, \"No one can fix things anymore.\" The piece presents these statements without additional commentary.\n\nThe article is categorized under Agriculture, Education, Featured, News, and State News. No further context or analysis accompanies Grandin's remarks in the report."
+      },
+      "es": {
+        "title": "Temple Grandin afirma que los videojuegos son estúpidos y que las reparaciones modernas están decayendo",
+        "description": "El periódico The Dakota Scout publicó el 24 de diciembre de 2026 un artículo de Melisa Goss en el que Temple Grandin expone sus opiniones sobre la ...",
+        "fullContent": "El periódico The Dakota Scout publicó el 24 de diciembre de 2026 un artículo de Melisa Goss en el que Temple Grandin expone sus opiniones sobre la cultura juvenil actual. Grandin es citada diciendo: \"Los videojuegos son estúpidos\" y, además, \"Nadie puede arreglar cosas ya\". El texto presenta estas declaraciones sin añadir comentarios adicionales.\n\nLa noticia está clasificada bajo los rubros Agricultura, Educación, Destacados, Noticias y Noticias del Estado. No se incluye información adicional ni análisis que acompañen las observaciones de Grandin."
+      }
+    },
     {
       "id": "1f00677a865e25cc1582ad721e322c4b",
       "tag": "NEWS",
