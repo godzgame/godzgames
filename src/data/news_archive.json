@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-25T13:26:25.701Z",
+  "lastUpdated": "2026-12-25T22:39:18.756Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "ab821978d06ad448088a7347f10557bd",
+      "tag": "NEWS",
+      "slug": "ars-technica-publica-su-lista-de-los-mejores-videojuegos-de-2026",
+      "url": "https://www.godzgames.com/noticias/ars-technica-publica-su-lista-de-los-mejores-videojuegos-de-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798205176218_762.jpg",
+      "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "en": {
+        "title": "Ars Technica Lists Top Video Games of 2026",
+        "description": "Grand Theft Auto VI was released in 2026 after a 13‑year interval since its predecessor, marking a notable event in the year’s gaming landscape. It...",
+        "fullContent": "Grand Theft Auto VI was released in 2026 after a 13‑year interval since its predecessor, marking a notable event in the year’s gaming landscape. Its release date coincided with the launch of several other titles, and it appears on the list as a prominent entry.\n\nThe list also includes a range of other releases: big‑budget remakes and sequels, a game with mechanics similar to the Souls series, a title that explores multiplayer communication, a new entry that follows the numerical progression style of Balatro, a narrative focused on library research, a match‑three game that expands beyond typical genre conventions, and a Star Wars‑themed game that does not feature lightsabers.\n\nThe article notes ongoing industry concerns regarding artificial‑intelligence generated content, memory constraints, and the persistence of long‑duration games, while observing that the selected titles demonstrate a variety of concepts and design approaches. Additionally, Ace Combat 8 is described as a flight combat game that combines aerial combat with a level of simulation, and it is noted that the game is accessible to players unfamiliar with the series."
+      },
+      "es": {
+        "title": "Ars Technica publica su lista de los mejores videojuegos de 2026",
+        "description": "Grand Theft Auto VI se lanzó en 2026, 13 años después de su predecesor, convirtiéndose en un acontecimiento destacado del año en el sector de los v...",
+        "fullContent": "Grand Theft Auto VI se lanzó en 2026, 13 años después de su predecesor, convirtiéndose en un acontecimiento destacado del año en el sector de los videojuegos. Su fecha de publicación coincidió con el lanzamiento de varios títulos y figura como una entrada principal en la lista.\n\nLa lista también incluye otros lanzamientos: remakes y secuelas de gran presupuesto, un juego con mecánicas similares a la serie Souls, un título que explora la comunicación multijugador, una nueva propuesta que sigue la dinámica de incremento numérico de Balatro, una historia centrada en la investigación bibliotecaria, un juego de combinar tres piezas que supera los límites habituales del género y un juego ambientado en el universo de Star Wars que no presenta sables de luz.\n\nEl artículo menciona preocupaciones persistentes en la industria relacionadas con contenido generado por IA, limitaciones de memoria y la continuidad de los juegos de larga duración, al tiempo que señala que los títulos seleccionados presentan una variedad de conceptos y enfoques de diseño. Asimismo, se describe a Ace Combat 8 como un juego de combate aéreo que combina acción de vuelo con un nivel de simulación y se indica que resulta accesible para jugadores que no conocen la serie."
+      }
+    },
+    {
+      "id": "bd04cc0ea753325b29e6494be29e93ed",
+      "tag": "NEWS",
+      "slug": "diez-videojuegos-ambientados-en-navidad-pero-sin-centrarse-en-la-festividad",
+      "url": "https://www.godzgames.com/noticias/diez-videojuegos-ambientados-en-navidad-pero-sin-centrarse-en-la-festividad/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798205179676_661.jpg",
+      "link": "https://gameinformer.com/feature/2026/12/24/the-top-10-christmas-games-that-arent-actually-about-christmas",
+      "en": {
+        "title": "Ten Video Games Set Around Christmas but Not Focused on the Holiday",
+        "description": "The article presents a list of ten video games that take place during the Christmas period or have a connection to the holiday, while the primary n...",
+        "fullContent": "The article presents a list of ten video games that take place during the Christmas period or have a connection to the holiday, while the primary narrative does not revolve around Christmas. The games are listed in order of their original release dates and include information about the platforms on which they can be played today as well as the platforms they originally launched on. Readers are invited to share additional titles in the comments.\nThe first entry is the video‑game adaptation of the 1988 action film that is often cited as a Christmas story; it was released in December 1989 and follows the film’s plot closely. The second entry is a horror‑role‑playing game released in 1997, which begins on Christmas Eve in New York City after an opera audience experiences a sudden incident, and the storyline continues through the New Year."
+      },
+      "es": {
+        "title": "Diez videojuegos ambientados en Navidad pero sin centrarse en la festividad",
+        "description": "El artículo ofrece una lista de diez videojuegos que transcurren durante la época navideña o que presentan alguna relación con la celebración, aunq...",
+        "fullContent": "El artículo ofrece una lista de diez videojuegos que transcurren durante la época navideña o que presentan alguna relación con la celebración, aunque su trama principal no se centre en la Navidad. Los títulos se ordenan según la fecha de su lanzamiento original e incluyen información sobre las plataformas actuales y las plataformas de lanzamiento inicial. Se invita a los lectores a proponer otros juegos en los comentarios.\nEl primer título mencionado es la adaptación al videojuego de la película de acción de 1988, frecuentemente citada como una historia navideña; se lanzó en diciembre de 1989 y reproduce la trama de la película de forma directa. El segundo título es un juego de rol y terror lanzado en 1997, que comienza la noche de Navidad en la ciudad de Nueva York tras un incidente en una función de ópera, y cuya historia se extiende hasta el Año Nuevo."
+      }
+    },
     {
       "id": "f76112286c005ecc241aa99b4af0de8a",
       "tag": "NEWS",
