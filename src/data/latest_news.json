@@ -1,94 +1,94 @@
 {
-  "updatedAt": 1798151915886,
+  "updatedAt": 1798176412278,
   "articles": [
     {
       "id": "ab821978d06ad448088a7347f10557bd",
       "tag": "NEWS",
-      "slug": "ars-technica-publica-los-mejores-videojuegos-de-2026",
-      "url": "https://www.godzgames.com/noticias/ars-technica-publica-los-mejores-videojuegos-de-2026/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798151908974_700.jpg",
+      "slug": "los-mejores-videojuegos-de-2026-segun-ars-technica",
+      "url": "https://www.godzgames.com/noticias/los-mejores-videojuegos-de-2026-segun-ars-technica/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798176402679_947.jpg",
       "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
       "en": {
-        "title": "Ars Technica lists top video games of 2026",
-        "description": "The year 2026 is likely to be remembered primarily for the release of Grand Theft Auto VI, which arrived after a 13‑year interval since its predece...",
-        "fullContent": "The year 2026 is likely to be remembered primarily for the release of Grand Theft Auto VI, which arrived after a 13‑year interval since its predecessor, following several public delays and a launch date that coincided with the release of other titles. Its presence on the list was therefore expected.\n\nThe list also includes a variety of other releases covering a wide range of development budgets and concepts, such as big‑budget remakes and sequels, a Souls‑like title, an approach to multiplayer communication, a new entry that follows the numerical progression mechanic popularized by Balatro, a narrative focused on library research, a match‑three game that expands beyond its genre conventions, and a Star Wars‑themed game that does not feature lightsabers.\n\nIndustry commentary notes concerns about the combination of AI‑generated content, limited RAM availability, and the persistence of \"forever games\" as factors that may limit opportunities for new developers. Nevertheless, the games highlighted demonstrate ongoing production of new concepts and reinterpretations of established ideas. Ace Combat 8 is described as a game centered on piloting fighter jets, employing missiles and bombs against enemy targets, and offering a level of flight simulation that is intended to be accessible to both series veterans and newcomers."
+        "title": "Ars Technica's Top Video Games of 2026",
+        "description": "Grand Theft Auto VI was released in 2026 after a 13‑year interval since its predecessor, following several public delays and a release schedule tha...",
+        "fullContent": "Grand Theft Auto VI was released in 2026 after a 13‑year interval since its predecessor, following several public delays and a release schedule that overlapped with other titles. Its presence on the year’s top‑games list was noted as expected.\n\nThe year also included releases that span a range of development budgets and design approaches, such as large‑budget remakes and sequels, a game classified as a Souls‑like, a project that explores multiplayer communication mechanics, a title that employs a numeric‑increase loop similar to Balatro, a narrative centered on library research, a match‑three game, and a Star Wars‑themed game that does not feature lightsabers.\n\nIndustry commentary highlighted concerns about the impact of artificial‑intelligence tools, memory‑capacity limitations, and long‑duration games on development pipelines. Ace Combat 8 was described as a fighter‑jet combat game that combines missile and bomb usage with a level of flight simulation, and it was noted as a significant entry in the series that is approachable for new players."
       },
       "es": {
-        "title": "Ars Technica publica los mejores videojuegos de 2026",
-        "description": "El año 2026 probablemente será recordado principalmente por el lanzamiento de Grand Theft Auto VI, que salió después de un intervalo de 13 años des...",
-        "fullContent": "El año 2026 probablemente será recordado principalmente por el lanzamiento de Grand Theft Auto VI, que salió después de un intervalo de 13 años desde su predecesor, tras varios retrasos públicos y una fecha de estreno que coincidió con la salida de otros títulos. Su inclusión en la lista se consideró anticipada.\n\nLa lista también incluye una variedad de otros lanzamientos que abarcan un amplio espectro de presupuestos y conceptos, como remakes y secuelas de gran presupuesto, un título estilo Souls, una propuesta de comunicación multijugador, una nueva entrada que sigue la mecánica de progresión numérica popularizada por Balatro, una narrativa centrada en la investigación bibliotecaria, un juego de emparejar tres piezas que supera las convenciones de su género y un juego ambientado en el universo de Star Wars que no incluye sables de luz.\n\nLos comentarios de la industria señalan preocupaciones sobre la combinación de contenido generado por IA, la escasez de RAM y la persistencia de los \"juegos eternos\" como factores que podrían limitar las oportunidades para los desarrolladores emergentes. A pesar de ello, los juegos resaltados muestran la continuidad en la producción de conceptos nuevos y reinterpretaciones de ideas establecidas. Ace Combat 8 se describe como un juego centrado en pilotar aviones de combate, emplear misiles y bombas contra objetivos enemigos, y ofrecer un nivel de simulación de vuelo diseñado para ser accesible tanto a veteranos de la serie como a nuevos jugadores."
-      }
-    },
-    {
-      "id": "3950b61cc712539157f038f95ef8649c",
-      "tag": "NEWS",
-      "slug": "temple-grandin-pide-aprendizaje-practico-para-pensadores-visuales-en-convencion-ganadera-de-dakota-del-sur",
-      "url": "https://www.godzgames.com/noticias/temple-grandin-pide-aprendizaje-practico-para-pensadores-visuales-en-convencion-ganadera-de-dakota-del-sur/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798151910694_198.jpg",
-      "link": "https://aberdeeninsider.com/temple-grandin-put-down-the-video-game-pick-up-a-wrench/",
-      "en": {
-        "title": "Temple Grandin urges hands‑on learning for visual thinkers at South Dakota cattle convention",
-        "description": "Temple Grandin, the author, scientist and animal‑well‑being advocate, participated in a media roundtable during the South Dakota Cattlemen’s annual...",
-        "fullContent": "Temple Grandin, the author, scientist and animal‑well‑being advocate, participated in a media roundtable during the South Dakota Cattlemen’s annual convention in Pierre on December 9. In the discussion, she said she is concerned that the current education system is screening out visual thinkers.\nGrandin highlighted that a shortage of hands‑on learning opportunities is reducing the pool of candidates for jobs in agriculture and manufacturing. She linked the issue to the ability of future workers to fill critical positions in those sectors."
-      },
-      "es": {
-        "title": "Temple Grandin pide aprendizaje práctico para pensadores visuales en convención ganadera de Dakota del Sur",
-        "description": "Temple Grandin, autora, científica e influenciadora en el bienestar animal, tomó parte en una mesa de prensa durante la convención anual de ganader...",
-        "fullContent": "Temple Grandin, autora, científica e influenciadora en el bienestar animal, tomó parte en una mesa de prensa durante la convención anual de ganaderos de Dakota del Sur en Pierre el 9 de diciembre. En la entrevista manifestó su preocupación porque el sistema educativo actual está excluyendo a los pensadores visuales.\nGrandin señaló que la falta de oportunidades de aprendizaje práctico está disminuyendo la cantidad de personas capacitadas para ocupar puestos críticos en los sectores agrícola y manufacturero, lo que podría afectar la disponibilidad de mano de obra para esas áreas."
-      }
-    },
-    {
-      "id": "f76112286c005ecc241aa99b4af0de8a",
-      "tag": "NEWS",
-      "slug": "el-equipo-de-kotaku-comparte-sus-intereses-fuera-de-los-videojuegos-en-2026",
-      "url": "https://www.godzgames.com/noticias/el-equipo-de-kotaku-comparte-sus-intereses-fuera-de-los-videojuegos-en-2026/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798151912531_919.jpg",
-      "link": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
-      "en": {
-        "title": "Kotaku Staff Share Non‑Gaming Interests from 2026",
-        "description": "Kotaku reported that its editorial team was asked to list cultural works and activities they appreciated in 2026 that are not video games. The inqu...",
-        "fullContent": "Kotaku reported that its editorial team was asked to list cultural works and activities they appreciated in 2026 that are not video games. The inquiry covered music, film, television, books, household items, outdoor pursuits and other hobbies, regardless of whether the items were released during the year. The resulting feature presents the staff’s selections together with brief comments.\n\nOne contribution discusses the film “You Can See Everything,” noting that the writer related to the protagonist’s experience as a reporter seeking truth amid incomplete information. The piece also references the television series “The Rehearsal,” its second season, and the show “Nathan for You” as part of the writer’s viewing background."
-      },
-      "es": {
-        "title": "El equipo de Kotaku comparte sus intereses fuera de los videojuegos en 2026",
-        "description": "Kotaku informó que pidió a su personal editorial que enumerara las obras culturales y actividades que apreciaron en 2026 y que no están relacionada...",
-        "fullContent": "Kotaku informó que pidió a su personal editorial que enumerara las obras culturales y actividades que apreciaron en 2026 y que no están relacionadas con los videojuegos. La encuesta incluyó música, cine, televisión, libros, objetos del hogar, actividades al aire libre y otros pasatiempos, sin importar si fueron estrenados durante el año. El artículo resultante muestra las selecciones del equipo y breves comentarios.\n\nUna de las aportaciones menciona la película “You Can See Everything”, señalando que la autora encontró afinidad con la experiencia del protagonista como reportero que busca la verdad pese a información incompleta. La pieza también hace referencia a la serie “The Rehearsal”, su segunda temporada, y al programa “Nathan for You” como parte del contexto de visualización del autor."
+        "title": "Los mejores videojuegos de 2026 según Ars Technica",
+        "description": "Grand Theft Auto VI se lanzó en 2026 después de un intervalo de 13 años desde su predecesor, tras varios retrasos públicos y una fecha de salida qu...",
+        "fullContent": "Grand Theft Auto VI se lanzó en 2026 después de un intervalo de 13 años desde su predecesor, tras varios retrasos públicos y una fecha de salida que coincidió con otros títulos. Su inclusión en la lista de los mejores juegos del año se señaló como esperada.\n\nEse año también se registraron lanzamientos que abarcan distintos presupuestos y enfoques de diseño, entre ellos remakes y secuelas de gran presupuesto, un juego catalogado como Souls‑like, un proyecto que explora la mecánica de comunicación multijugador, un título que utiliza un bucle de aumento numérico similar al de Balatro, una narrativa centrada en la investigación en una biblioteca, un juego de emparejamiento de tres piezas y un juego ambientado en Star Wars que no incluye sables de luz.\n\nLos comentarios de la industria señalaron preocupaciones sobre el efecto de las herramientas de inteligencia artificial, las limitaciones de capacidad de memoria y los juegos de larga duración en los procesos de desarrollo. Ace Combat 8 se describió como un juego de combate con aviones de caza que combina el uso de misiles y bombas con un nivel de simulación de vuelo, y se señaló como una entrada significativa de la serie accesible para jugadores nuevos."
       }
     },
     {
       "id": "bd04cc0ea753325b29e6494be29e93ed",
       "tag": "NEWS",
-      "slug": "los-10-videojuegos-vinculados-a-la-navidad-que-no-tratan-sobre-la-festividad",
-      "url": "https://www.godzgames.com/noticias/los-10-videojuegos-vinculados-a-la-navidad-que-no-tratan-sobre-la-festividad/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798151914202_973.jpg",
+      "slug": "los-10-mejores-videojuegos-vinculados-a-la-navidad-sin-tratarla-directamente",
+      "url": "https://www.godzgames.com/noticias/los-10-mejores-videojuegos-vinculados-a-la-navidad-sin-tratarla-directamente/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798176405939_244.jpg",
       "link": "https://gameinformer.com/feature/2026/12/24/the-top-10-christmas-games-that-arent-actually-about-christmas",
       "en": {
-        "title": "Top 10 Video Games Associated with Christmas but Not Centered on the Holiday",
-        "description": "The article presents a list of ten video games that are linked to the Christmas season through setting, timing, or thematic elements, while the pri...",
-        "fullContent": "The article presents a list of ten video games that are linked to the Christmas season through setting, timing, or thematic elements, while the primary focus of each game is unrelated to the holiday. The games are arranged in chronological order of their original release dates, and each entry includes information about the platforms on which the title can be played today as well as the platforms it originally launched on.\n\nAmong the titles mentioned are the video‑game adaptation of the 1989 action film that is often cited in discussions about Christmas narratives, and a 1997 horror‑role‑playing game set in New York City during a Christmas‑time incident involving a mysterious event at an opera house. The article also references other titles, such as a 2006 family film tie‑in, to illustrate the range of games included in the selection."
+        "title": "Top 10 Video Games Linked to Christmas Without Focusing on the Holiday",
+        "description": "The article presents a list of ten video games that are associated with Christmas through setting, timing, or peripheral elements, while the main s...",
+        "fullContent": "The article presents a list of ten video games that are associated with Christmas through setting, timing, or peripheral elements, while the main storyline does not revolve around the holiday. The titles are ordered by their original release dates and include information about the platforms on which they can be played today as well as the platforms for their initial launch.\n\nAmong the games mentioned, the list begins with the video game adaptation of the action film that has become associated with Christmas, released in December 1989 and following the plot of the movie. Another entry is a 1997 horror‑RPG that opens on Christmas Eve with an incident at an opera house in New York and continues its narrative through the New Year period.\n\nThe article notes that the selection criteria are informal and invites readers to comment with suggestions for additional games that fit the same criteria."
       },
       "es": {
-        "title": "Los 10 videojuegos vinculados a la Navidad que no tratan sobre la festividad",
-        "description": "El artículo ofrece una lista de diez videojuegos que guardan relación con la época navideña por su ambientación, cronología o elementos temáticos, ...",
-        "fullContent": "El artículo ofrece una lista de diez videojuegos que guardan relación con la época navideña por su ambientación, cronología o elementos temáticos, aunque su temática principal no está centrada en la festividad. Los juegos se ordenan según la fecha de lanzamiento original y cada entrada indica las plataformas en las que se pueden jugar actualmente, así como las plataformas de su lanzamiento inicial.\n\nEntre los títulos citados se encuentra la adaptación al videojuego de la película de acción de 1989 que frecuentemente se menciona en debates sobre historias navideñas, y un juego de rol y horror de 1997 ambientado en Nueva York durante un incidente ocurrido en la víspera de Navidad en una ópera. El artículo también alude a otros juegos, como una adaptación de una película familiar de 2006, para mostrar la variedad de títulos incluidos en la lista."
+        "title": "Los 10 Mejores Videojuegos Vinculados a la Navidad sin Tratarla Directamente",
+        "description": "El artículo presenta una lista de diez videojuegos que guardan relación con la Navidad a través de su ambientación, calendario o elementos periféri...",
+        "fullContent": "El artículo presenta una lista de diez videojuegos que guardan relación con la Navidad a través de su ambientación, calendario o elementos periféricos, aunque su trama principal no se centra en la festividad. Los títulos se ordenan según su fecha de lanzamiento original y se indican tanto las plataformas en las que pueden jugarse actualmente como las plataformas de su estreno.\n\nEntre los juegos citados, la lista comienza con la adaptación videogame del filme de acción que se ha asociado a la Navidad, lanzada en diciembre de 1989 y que reproduce la historia de la película. Otro título incluido es un RPG de terror de 1997 que inicia la noche de Navidad con un incidente en una ópera de Nueva York y continúa su desarrollo narrativo hasta el Año Nuevo.\n\nEl artículo señala que los criterios de selección son informales y solicita a los lectores que, en los comentarios, propongan otros juegos que cumplan con la misma condición."
+      }
+    },
+    {
+      "id": "f76112286c005ecc241aa99b4af0de8a",
+      "tag": "NEWS",
+      "slug": "el-personal-de-kotaku-comparte-intereses-fuera-de-los-videojuegos-en-2026",
+      "url": "https://www.godzgames.com/noticias/el-personal-de-kotaku-comparte-intereses-fuera-de-los-videojuegos-en-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798176407921_972.jpg",
+      "link": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
+      "en": {
+        "title": "Kotaku staff share non‑gaming interests from 2026",
+        "description": "Kotaku published a piece in which the editorial team acknowledges a strong interest in video games while also noting that each staff member has at ...",
+        "fullContent": "Kotaku published a piece in which the editorial team acknowledges a strong interest in video games while also noting that each staff member has at least one hobby or interest outside of gaming. The author asked colleagues at Slack‑point to identify cultural or personal items they enjoyed during 2026, including music, film, television, books, household items, and other activities, regardless of whether those items were released in the same year.\n\nAmong the responses, the article highlights a film titled \"You Can See Everything\" and references to the series \"The Rehearsal\" and the show \"Nathan for You\". The reporter describes a personal connection with the film, relating it to experiences encountered in journalistic work, such as dealing with incomplete or conflicting information."
+      },
+      "es": {
+        "title": "El personal de Kotaku comparte intereses fuera de los videojuegos en 2026",
+        "description": "Kotaku publicó un artículo en el que el equipo editorial reconoce un fuerte interés por los videojuegos y señala que cada miembro del personal tien...",
+        "fullContent": "Kotaku publicó un artículo en el que el equipo editorial reconoce un fuerte interés por los videojuegos y señala que cada miembro del personal tiene al menos un pasatiempo o interés fuera de los juegos. El autor solicitó a los colegas de Slack‑point que enumeraran los elementos culturales o personales que disfrutaron durante 2026, incluyendo música, cine, televisión, libros, objetos del hogar y otras actividades, sin importar si fueron lanzados en el mismo año.\n\nEn las respuestas, el artículo menciona una película titulada \"You Can See Everything\" y referencias a la serie \"The Rehearsal\" y al programa \"Nathan for You\". El reportero describe una conexión personal con la película, relacionándola con situaciones propias del trabajo periodístico, como el manejo de información incompleta o conflictiva."
+      }
+    },
+    {
+      "id": "3950b61cc712539157f038f95ef8649c",
+      "tag": "NEWS",
+      "slug": "temple-grandin-afirma-que-los-videojuegos-son-estupidos-y-que-las-reparaciones-modernas-estan-decayendo",
+      "url": "https://www.godzgames.com/noticias/temple-grandin-afirma-que-los-videojuegos-son-estupidos-y-que-las-reparaciones-modernas-estan-decayendo/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798176409889_661.jpg",
+      "link": "https://aberdeeninsider.com/temple-grandin-put-down-the-video-game-pick-up-a-wrench/",
+      "en": {
+        "title": "Temple Grandin Says Video Games Are Stupid and Modern Repairs Are Declining",
+        "description": "The Dakota Scout published an article on December 24, 2026, written by Melisa Goss, in which Temple Grandin expressed her views on current youth cu...",
+        "fullContent": "The Dakota Scout published an article on December 24, 2026, written by Melisa Goss, in which Temple Grandin expressed her views on current youth culture. Grandin is quoted as saying, \"Video games are stupid,\" and adding, \"No one can fix things anymore.\" The piece presents these statements without additional commentary.\n\nThe article is categorized under Agriculture, Education, Featured, News, and State News. No further context or analysis accompanies Grandin's remarks in the report."
+      },
+      "es": {
+        "title": "Temple Grandin afirma que los videojuegos son estúpidos y que las reparaciones modernas están decayendo",
+        "description": "El periódico The Dakota Scout publicó el 24 de diciembre de 2026 un artículo de Melisa Goss en el que Temple Grandin expone sus opiniones sobre la ...",
+        "fullContent": "El periódico The Dakota Scout publicó el 24 de diciembre de 2026 un artículo de Melisa Goss en el que Temple Grandin expone sus opiniones sobre la cultura juvenil actual. Grandin es citada diciendo: \"Los videojuegos son estúpidos\" y, además, \"Nadie puede arreglar cosas ya\". El texto presenta estas declaraciones sin añadir comentarios adicionales.\n\nLa noticia está clasificada bajo los rubros Agricultura, Educación, Destacados, Noticias y Noticias del Estado. No se incluye información adicional ni análisis que acompañen las observaciones de Grandin."
       }
     },
     {
       "id": "1b4caac165c4315943950372d03f3937",
       "tag": "NEWS",
-      "slug": "trailer-de-la-adaptacion-en-accion-real-de-the-legend-of-zelda-muestra-a-link-y-zelda-contra-ganondorf",
-      "url": "https://www.godzgames.com/noticias/trailer-de-la-adaptacion-en-accion-real-de-the-legend-of-zelda-muestra-a-link-y-zelda-contra-ganondorf/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798151915834_462.jpg",
+      "slug": "sony-lanza-el-primer-trailer-de-la-pelicula-de-accion-real-de-the-legend-of-zelda",
+      "url": "https://www.godzgames.com/noticias/sony-lanza-el-primer-trailer-de-la-pelicula-de-accion-real-de-the-legend-of-zelda/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798176412223_29.jpg",
       "link": "https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/",
       "en": {
-        "title": "Live-Action 'The Legend of Zelda' Film Trailer Shows Link and Zelda Facing Ganondorf",
-        "description": "Sony has released the first trailer for its live‑action adaptation of Nintendo’s video‑game series \"The Legend of Zelda.\" The trailer introduces Bo...",
-        "fullContent": "Sony has released the first trailer for its live‑action adaptation of Nintendo’s video‑game series \"The Legend of Zelda.\" The trailer introduces Bo Bragason as Princess Zelda and Benjamin Evan Ainsworth as Link, with Wes Ball directing. The film is scheduled to open in theaters on April 30.\nThe cast also includes Uli Latukefu as Ganondorf, Dichen Lachman as Impa, Sam Neill as King Rhoam, Simon Helberg as Beedle, and Yvonne Strahovski and Lydia Peckham in additional roles. Visuals from the trailer depict locations such as Hyrule Field, Hyrule Castle, Kokiri Forest, the Great Deku Tree, and elements drawn from multiple entries in the franchise, including references to \"Ocarina of Time\" and \"Tears of the Kingdom.\" The narrative shown follows Link and Zelda’s search for the Triforce while confronting Ganondorf’s forces, with appearances by Gorons, Zora, Rito, and various enemy types such as Bokoblins, Stalfos, and Moblins."
+        "title": "Sony releases first trailer for live‑action \"The Legend of Zelda\" film",
+        "description": "Sony has released the first trailer for a live‑action adaptation of Nintendo's \"The Legend of Zelda\" series. The film, directed by Wes Ball, is sch...",
+        "fullContent": "Sony has released the first trailer for a live‑action adaptation of Nintendo's \"The Legend of Zelda\" series. The film, directed by Wes Ball, is scheduled to open in theaters on April 30. Bo Bragason and Benjamin Evan Ainsworth portray Princess Zelda and the hero Link, respectively, while Uli Latukefu appears as the antagonist Ganondorf. Additional cast members include Dichen Lachman as Impa, Sam Neill as King Rhoam, Simon Helberg as the merchant Beedle, and Yvonne Strahovski and Lydia Peckham in supporting roles.\n\nThe trailer showcases several locations from the games, beginning with Link and Zelda riding across Hyrule Field toward Hyrule Castle, followed by scenes set in Kokiri Forest, the Great Deku Tree, and areas populated by Koroks. It depicts Ganondorf's forces, including Bokoblins, and features Zelda and Impa confronting them. The narrative references the quest for the Triforce and includes appearances by the Gorons, Zora, and Rito races. Combat sequences show Link battling a skeletal Stalfos, reanimated Bokoblins known as Stalkoblins, and larger Moblins, as well as a shot of Link on a high platform reminiscent of the setting in \"Tears of the Kingdom.\""
       },
       "es": {
-        "title": "Tráiler de la adaptación en acción real de 'The Legend of Zelda' muestra a Link y Zelda contra Ganondorf",
-        "description": "Sony ha publicado el primer tráiler de su adaptación en acción real de la serie de videojuegos \"The Legend of Zelda\" de Nintendo. En el vídeo apare...",
-        "fullContent": "Sony ha publicado el primer tráiler de su adaptación en acción real de la serie de videojuegos \"The Legend of Zelda\" de Nintendo. En el vídeo aparecen Bo Bragason como la princesa Zelda y Benjamin Evan Ainsworth como Link, bajo la dirección de Wes Ball. La película está programada para estrenarse en cines el 30 de abril.\nEl reparto incluye a Uli Latukefu como Ganondorf, Dichen Lachman como Impa, Sam Neill como el rey Rhoam, Simon Helberg como el comerciante Beedle, y a Yvonne Strahovski y Lydia Peckham en papeles adicionales. El tráiler muestra escenarios como el Campo de Hyrule, el Castillo de Hyrule, el Bosque Kokiri y el Gran Árbol Deku, con referencias a varios juegos de la franquicia, entre ellos \"Ocarina of Time\" y \"Tears of the Kingdom\". La secuencia sigue la búsqueda del Trifuerza por parte de Link y Zelda mientras se enfrentan a las fuerzas de Ganondorf, con la presencia de Gorons, Zora, Rito y enemigos como Bokoblins, Stalfos y Moblins."
+        "title": "Sony lanza el primer tráiler de la película de acción real de \"The Legend of Zelda\"",
+        "description": "Sony ha publicado el primer tráiler de una adaptación en acción real de la serie de Nintendo \"The Legend of Zelda\". La película, dirigida por Wes B...",
+        "fullContent": "Sony ha publicado el primer tráiler de una adaptación en acción real de la serie de Nintendo \"The Legend of Zelda\". La película, dirigida por Wes Ball, tiene prevista su salida en cines para el 30 de abril. Bo Bragason y Benjamin Evan Ainsworth interpretan a la princesa Zelda y al héroe Link, respectivamente, mientras que Uli Latukefu asume el papel del villano Ganondorf. Entre los demás miembros del elenco se encuentran Dichen Lachman como Impa, Sam Neill como el rey Rhoam, Simon Helberg como el comerciante Beedle, y Yvonne Strahovski y Lydia Peckham en papeles secundarios.\n\nEl tráiler muestra varios escenarios tomados de los videojuegos, iniciando con Link y Zelda cabalgando por Hyrule Field hacia el castillo de Hyrule, seguido de escenas en el Bosque Kokiri, el Gran Árbol Deku y áreas pobladas por Koroks. Se observan las fuerzas de Ganondorf, entre ellas los Bokoblins, y se ve a Zelda e Impa enfrentándolos. La historia hace referencia a la búsqueda de la Trifuerza e incluye la presencia de los Gorons, Zora y Rito. En las secuencias de combate, Link lucha contra un Stalfos esquelético, Bokoblins reanimados denominados Stalkoblins y Moblins de mayor tamaño, además de una toma de Link en una plataforma elevada similar a la vista en \"Tears of the Kingdom\"."
       }
     }
   ]
