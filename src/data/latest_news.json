@@ -1,22 +1,40 @@
 {
-  "updatedAt": 1798238358768,
+  "updatedAt": 1798262595541,
   "articles": [
     {
-      "id": "61d2ef23da45dbcf68f748f8339cd047",
+      "id": "ab821978d06ad448088a7347f10557bd",
       "tag": "NEWS",
-      "slug": "cuatro-minijuegos-jugables-incluidos-en-gta-6-clasificados",
-      "url": "https://www.godzgames.com/noticias/cuatro-minijuegos-jugables-incluidos-en-gta-6-clasificados/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798238345763_411.jpg",
-      "link": "https://www.svg.com/2348985/gta-6-playable-video-games-ranked/",
+      "slug": "los-mejores-videojuegos-de-2026-segun-ars-technica",
+      "url": "https://www.godzgames.com/noticias/los-mejores-videojuegos-de-2026-segun-ars-technica/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798262582696_266.jpg",
+      "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
       "en": {
-        "title": "Four Playable Mini‑Games Included in GTA 6 Ranked",
-        "description": "Grand Theft Auto 6 contains four separate video games that can be accessed through in‑game consoles and arcade machines. The first appearance of th...",
-        "fullContent": "Grand Theft Auto 6 contains four separate video games that can be accessed through in‑game consoles and arcade machines. The first appearance of these titles occurs in the Chapter 1 mission “Feng Shui,” where the character Cal Hampton shows Jason a couple of the games.\n\nOne of the titles, “Bang For Your Buck,” is an arcade shooting gallery found in locations such as the Rusty Anchor. The game places the player on a rail, shooting deer to earn money while a constant per‑second cost reduces the balance; the session ends when the balance reaches zero. Players receive multiple grades based on performance.\n\nAnother title, “Street Trash 3: Dezombifier,” is a JoySystem game that Jason selects after playing “Tenebrae Lux.” The article lists the remaining two hidden games and ranks all four, but those details are not included in the excerpt provided."
+        "title": "Ars Technica's Top Video Games of 2026",
+        "description": "Grand Theft Auto VI launched in 2026 after a 13‑year interval since its predecessor, and its release was noted as a major event in the industry. Th...",
+        "fullContent": "Grand Theft Auto VI launched in 2026 after a 13‑year interval since its predecessor, and its release was noted as a major event in the industry. The game appears on Ars Technica’s list of top titles for the year.\n\nThe list also includes a variety of other releases: big‑budget remakes and sequels, a Souls‑like title, a game focused on multiplayer communication, a number‑incrementing puzzle game, a narrative centered on library research, a match‑three title, and a Star Wars game that does not feature lightsabers.\n\nIndustry commentary highlighted ongoing concerns about AI‑generated content, RAM shortages, and the persistence of long‑term \"forever\" games. One of the entries, Ace Combat 8, is described as a dogfighting game that combines fighter‑jet combat with missile and bomb mechanics and incorporates a degree of flight simulation."
       },
       "es": {
-        "title": "Cuatro Mini‑Juegos Jugables Incluidos en GTA 6 Clasificados",
-        "description": "Grand Theft Auto 6 incorpora cuatro videojuegos independientes que pueden jugarse mediante consolas y máquinas de arcade dentro del juego. La prime...",
-        "fullContent": "Grand Theft Auto 6 incorpora cuatro videojuegos independientes que pueden jugarse mediante consolas y máquinas de arcade dentro del juego. La primera aparición de estos títulos ocurre en la misión del Capítulo 1 “Feng Shui”, donde el personaje Cal Hampton muestra a Jason un par de ellos.\n\nUno de los títulos, “Bang For Your Buck”, es una galería de tiro en arcade ubicada en lugares como el Rusty Anchor. El juego coloca al jugador en una pista fija, disparando a ciervos para ganar dinero mientras un coste por segundo disminuye el saldo; la partida finaliza cuando el saldo llega a cero. Los jugadores reciben varias calificaciones según su desempeño.\n\nOtro título, “Street Trash 3: Dezombifier”, es un juego JoySystem que Jason elige después de jugar “Tenebrae Lux”. El artículo menciona los dos juegos restantes ocultos y clasifica los cuatro, aunque esos detalles no aparecen en el fragmento disponible."
+        "title": "Los mejores videojuegos de 2026 según Ars Technica",
+        "description": "Grand Theft Auto VI se lanzó en 2026, tras un intervalo de 13 años desde su predecesor, y su salida se señaló como un acontecimiento importante en ...",
+        "fullContent": "Grand Theft Auto VI se lanzó en 2026, tras un intervalo de 13 años desde su predecesor, y su salida se señaló como un acontecimiento importante en la industria. El juego figura en la lista de los mejores títulos del año de Ars Technica.\n\nLa lista también incluye otros lanzamientos: remakes y secuelas de gran presupuesto, un título tipo Souls, un juego centrado en la comunicación multijugador, un juego de puzzle basado en incrementar números, una narrativa centrada en la investigación bibliotecaria, un juego de tipo match‑three y un juego de Star Wars que no incluye sables de luz.\n\nLos comentarios de la industria resaltaron preocupaciones sobre el contenido generado por IA, la escasez de RAM y la persistencia de los juegos de larga duración conocidos como \"forever games\". Uno de los títulos, Ace Combat 8, se describe como un juego de combate aéreo que combina aviones de combate, misiles y bombas, e incluye elementos de simulación de vuelo."
+      }
+    },
+    {
+      "id": "f76112286c005ecc241aa99b4af0de8a",
+      "tag": "NEWS",
+      "slug": "el-personal-de-kotaku-comparte-intereses-fuera-de-los-videojuegos-en-2026",
+      "url": "https://www.godzgames.com/noticias/el-personal-de-kotaku-comparte-intereses-fuera-de-los-videojuegos-en-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798262587628_446.jpg",
+      "link": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
+      "en": {
+        "title": "Kotaku Staff Share Non‑Gaming Interests from 2026",
+        "description": "Kotaku announced a year‑end feature that focuses on staff members' favorite media and activities outside of video games for 2026. The editorial tea...",
+        "fullContent": "Kotaku announced a year‑end feature that focuses on staff members' favorite media and activities outside of video games for 2026. The editorial team reached out to colleagues at Slack‑point and gathered responses that include music, film, television, books, household items, outdoor pursuits, and other hobbies, regardless of whether the items were released during the year.\n\nOne of the contributions addresses the film \"You Can See Everything,\" noting its relevance to the reporting profession. The author references having watched the first season of \"The Rehearsal\" and the series \"Nathan for You,\" and describes a personal connection with the emotional challenges portrayed by Nathan Fielder in the film, particularly in relation to the process of uncovering and communicating truth."
+      },
+      "es": {
+        "title": "El personal de Kotaku comparte intereses fuera de los videojuegos en 2026",
+        "description": "Kotaku anunció una sección de fin de año que se centra en los medios y actividades favoritas del personal fuera de los videojuegos durante 2026. El...",
+        "fullContent": "Kotaku anunció una sección de fin de año que se centra en los medios y actividades favoritas del personal fuera de los videojuegos durante 2026. El equipo editorial contactó a sus colegas en Slack‑point y recopiló respuestas que incluyen música, cine, televisión, libros, objetos del hogar, actividades al aire libre y otros pasatiempos, sin importar si fueron lanzados durante el año.\n\nUna de las aportaciones aborda la película \"You Can See Everything\", señalando su relación con la profesión periodística. El autor menciona haber visto la primera temporada de \"The Rehearsal\" y la serie \"Nathan for You\", y describe una conexión personal con los desafíos emocionales que muestra Nathan Fielder en la película, especialmente en lo referente al proceso de descubrir y comunicar la verdad."
       }
     },
     {
@@ -24,71 +42,53 @@
       "tag": "NEWS",
       "slug": "abren-salas-de-arcade-retro-en-sheffield-mientras-aumenta-el-interes-en-yorkshire",
       "url": "https://www.godzgames.com/noticias/abren-salas-de-arcade-retro-en-sheffield-mientras-aumenta-el-interes-en-yorkshire/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798238347796_707.jpg",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798262589411_896.jpg",
       "link": "https://www.bbc.com/news/articles/cv0l33704rn5o",
       "en": {
-        "title": "Retro game arcades open in Sheffield as interest grows in Yorkshire",
-        "description": "Two new retro gaming arcades have opened in Sheffield, indicating a resurgence of the arcade format in the region. The development follows a period...",
-        "fullContent": "Two new retro gaming arcades have opened in Sheffield, indicating a resurgence of the arcade format in the region. The development follows a period in which the industry highlighted releases such as Grand Theft Auto VI, the 30th anniversary of Pokémon, and a re‑release of The Legend of Zelda: Ocarina of Time.\n\nMatthew Horsfall, curator of game technologies at the National Science and Media Museum, said the renewed presence of arcades is driven by a combination of nostalgia and a desire for community interaction after the COVID‑19 pandemic. He noted that while online gaming remains popular, people are seeking opportunities to play together in physical locations with friends, families, and new acquaintances."
+        "title": "Retro gaming arcades open in Sheffield as interest in classic venues grows in Yorkshire",
+        "description": "During the past year the video‑game industry recorded the launch of Grand Theft Auto VI, released 13 years, 2 months and 2 days after the previous ...",
+        "fullContent": "During the past year the video‑game industry recorded the launch of Grand Theft Auto VI, released 13 years, 2 months and 2 days after the previous main entry, the 30th anniversary of the Pokémon franchise, and a re‑release of The Legend of Zelda: Ocarina of Time.\n\nIn Yorkshire, two new retro gaming arcades have opened in Sheffield, marking a resurgence of the arcade format that was prominent in the 1980s and later concentrated in seaside towns and bowling alleys.\n\nMatthew Horsfall, curator of game technologies at the National Science and Media Museum, explained that the revival is driven by nostalgia and a desire for community interaction, noting that after the Covid pandemic people are seeking opportunities to play together in person with friends, families and new acquaintances."
       },
       "es": {
         "title": "Abren salas de arcade retro en Sheffield mientras aumenta el interés en Yorkshire",
-        "description": "Se han inaugurado dos nuevas salas de arcade retro en Sheffield, lo que indica un repunte del formato de arcade en la zona. Este movimiento se prod...",
-        "fullContent": "Se han inaugurado dos nuevas salas de arcade retro en Sheffield, lo que indica un repunte del formato de arcade en la zona. Este movimiento se produce después de que la industria haya destacado lanzamientos como Grand Theft Auto VI, el 30.º aniversario de Pokémon y una reedición de The Legend of Zelda: Ocarina of Time.\n\nMatthew Horsfall, curador de tecnologías de juego en el National Science and Media Museum, ha señalado que el regreso de los arcades responde a una combinación de nostalgia y a la necesidad de interacción comunitaria tras la pandemia de COVID‑19. Añadió que, aunque los videojuegos en línea siguen siendo populares, la gente busca oportunidades para jugar en persona con amigos, familiares y conocer a nuevos jugadores."
+        "description": "En el último año la industria de los videojuegos registró el lanzamiento de Grand Theft Auto VI, publicado 13 años, 2 meses y 2 días después del tí...",
+        "fullContent": "En el último año la industria de los videojuegos registró el lanzamiento de Grand Theft Auto VI, publicado 13 años, 2 meses y 2 días después del título anterior, el 30.º aniversario de la franquicia Pokémon y una re‑edición de The Legend of Zelda: Ocarina of Time.\n\nEn Yorkshire, se han inaugurado dos nuevas salas de arcade retro en Sheffield, lo que indica un repunte del formato de arcade que tuvo su auge en la década de 1980 y que posteriormente se limitó a localidades costeras y boleras.\n\nMatthew Horsfall, curador de tecnologías de juego en el National Science and Media Museum, señaló que este retorno está motivado por la nostalgia y la necesidad de interacción comunitaria, y añadió que, tras la pandemia de Covid, la gente busca oportunidades para jugar en persona con amigos, familiares y nuevos conocidos."
       }
     },
     {
-      "id": "f76112286c005ecc241aa99b4af0de8a",
+      "id": "3dd31f478d7c1c053748100248e55daa",
       "tag": "NEWS",
-      "slug": "el-personal-de-kotaku-comparte-sus-intereses-fuera-de-los-videojuegos-en-2026",
-      "url": "https://www.godzgames.com/noticias/el-personal-de-kotaku-comparte-sus-intereses-fuera-de-los-videojuegos-en-2026/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798238351826_5.jpg",
-      "link": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
+      "slug": "se-invita-a-la-comunidad-a-compartir-su-videojuego-de-beisbol-favorito",
+      "url": "https://www.godzgames.com/noticias/se-invita-a-la-comunidad-a-compartir-su-videojuego-de-beisbol-favorito/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798262592120_713.jpg",
+      "link": "https://www.batterypower.com/atlanta-braves-discussion/143437/whats-your-favorite-baseball-video-game",
       "en": {
-        "title": "Kotaku staff share non‑gaming interests from 2026",
-        "description": "Kotaku published a year‑end feature in which the editorial team was asked to name media, activities and other interests they enjoyed in 2026 that w...",
-        "fullContent": "Kotaku published a year‑end feature in which the editorial team was asked to name media, activities and other interests they enjoyed in 2026 that were not related to video games. The staff were invited to mention music, film, television, books, household items, outdoor activities or any other hobby, regardless of whether the item was released during the year.\n\nOne contribution highlighted a film titled \"You Can See Everything,\" which a reporter said resonated with their experience as a journalist. The writer referenced the work of Nathan Fielder, including his series \"The Rehearsal\" and \"Nathan for You,\" and described how the film reflected the challenges of seeking truth in reporting."
+        "title": "Community invited to share favorite baseball video games",
+        "description": "The article notes that the holiday season brings video game gifts and invites readers to discuss their preferred baseball video game titles. The au...",
+        "fullContent": "The article notes that the holiday season brings video game gifts and invites readers to discuss their preferred baseball video game titles. The author mentions starting with series such as MLB: The Show or RBI Baseball for the Nintendo Entertainment System and asks participants to name their favorite and current game.\n\nThe author states that his all‑time favorite is Ken Griffey Jr.’s Slugfest for the Nintendo 64, describing it as easy to pick up, play, and enjoy, and that he spent hundreds of hours on it. He also reports that he is currently playing eBaseball: Pro Spirit 2026, a game licensed by Nippon Professional Baseball that offers season and franchise modes, a live scenario mode based on the 2026 NPB calendar, a Star Player career mode, and a \"Hakkyu no Kiseki\" mode in which players manage a high‑school team. The piece concludes by asking readers whether they regularly play baseball video games or have stopped after earlier consoles."
       },
       "es": {
-        "title": "El personal de Kotaku comparte sus intereses fuera de los videojuegos en 2026",
-        "description": "Kotaku publicó una sección de fin de año en la que se solicitó al equipo editorial que nombrara los medios, actividades y demás intereses que disfr...",
-        "fullContent": "Kotaku publicó una sección de fin de año en la que se solicitó al equipo editorial que nombrara los medios, actividades y demás intereses que disfrutaron en 2026 y que no estaban relacionados con los videojuegos. Se invitó al personal a mencionar música, cine, televisión, libros, objetos del hogar, actividades al aire libre u otro pasatiempo, sin importar si el elemento se lanzó durante el año.\n\nUna de las aportaciones destacó la película \"You Can See Everything\", que una reportera indicó que le resultó significativa en su labor periodística. La autora hizo referencia al trabajo de Nathan Fielder, incluyendo sus series \"The Rehearsal\" y \"Nathan for You\", y describió cómo la película reflejaba los retos de buscar la verdad en la información."
+        "title": "Se invita a la comunidad a compartir su videojuego de béisbol favorito",
+        "description": "El artículo indica que la época navideña trae regalos de videojuegos y solicita a los lectores que comenten cuál es su videojuego de béisbol prefer...",
+        "fullContent": "El artículo indica que la época navideña trae regalos de videojuegos y solicita a los lectores que comenten cuál es su videojuego de béisbol preferido. El autor menciona haber comenzado con series como MLB: The Show o RBI Baseball para la Nintendo Entertainment System y pide a los participantes que nombren su favorito y el juego que están jugando actualmente.\n\nEl autor afirma que su favorito de todos los tiempos es Ken Griffey Jr.’s Slugfest para Nintendo 64, describiéndolo como fácil de aprender, jugar y disfrutar, y señala haberle dedicado cientos de horas. También indica que en la actualidad está jugando eBaseball: Pro Spirit 2026, un juego con licencia de la Nippon Professional Baseball que incluye modos de temporada y franquicia, un modo de escenario en vivo basado en el calendario de la NPB 2026, un modo \"Star Player\" para crear y desarrollar una carrera, y el modo \"Hakkyu no Kiseki\" que permite gestionar un equipo de béisbol de instituto. El artículo finaliza preguntando a los lectores si juegan regularmente a videojuegos de béisbol o si dejaron de hacerlo tras consolas anteriores."
       }
     },
     {
-      "id": "a7f572adbfbd2effe9aa4e66d42ff57b",
+      "id": "cbdcc518b4e4a777197678b113576ce5",
       "tag": "NEWS",
-      "slug": "consejo-publico-del-fsb-pide-regulacion-estatal-de-los-videojuegos-en-rusia",
-      "url": "https://www.godzgames.com/noticias/consejo-publico-del-fsb-pide-regulacion-estatal-de-los-videojuegos-en-rusia/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798238356828_542.jpg",
-      "link": "https://united24media.com/world/russias-fsb-council-calls-video-games-a-national-security-issue-demands-state-control-25549",
+      "slug": "autor-reflexiona-sobre-2026-usando-la-metafora-de-niveles-acuaticos-en-videojuegos",
+      "url": "https://www.godzgames.com/noticias/autor-reflexiona-sobre-2026-usando-la-metafora-de-niveles-acuaticos-en-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798262595322_778.jpg",
+      "link": "https://superjoost.substack.com/p/speedball-economics",
       "en": {
-        "title": "FSB Public Council Calls for State Regulation of Video Games in Russia",
-        "description": "Members of the Public Council under Russia's Federal Security Service (FSB) have called for state regulation of the development and distribution of...",
-        "fullContent": "Members of the Public Council under Russia's Federal Security Service (FSB) have called for state regulation of the development and distribution of video games in Russia, according to a report by The Moscow Times that cites the agency's own statement.\n\nThe council suggested linking the new oversight to earlier government initiatives, including mandatory distribution permits for games and a requirement for companies to register for real-time user monitoring. Participants described the gaming sector as having become a systemic factor that influences national security.\n\nThe FSB stated that state control is necessary because of a perceived threat of destructive informational and psychological influence on Russian society through video games. Council Chairman Vasily Titov said protecting citizens from destructive ideas, stereotypes and behavioral models imposed from abroad is a priority for the government."
+        "title": "Author Reflects on 2026 Using Water-Level Metaphor in Video Games",
+        "description": "The author reflects on the year 2026, describing it with a metaphor that compares the past twelve months to water sections commonly found in video ...",
+        "fullContent": "The author reflects on the year 2026, describing it with a metaphor that compares the past twelve months to water sections commonly found in video games. The commentary notes that such sections often appear as obstacles that require players to adapt to new movement mechanics after mastering previous controls.\n\nThe author cites several games that feature submerged zones, including Super Mario Bros. on the NES, Metroid, Ecco the Dolphin, Tomb Raider, The Legend of Zelda, and Grand Theft Auto. These titles are mentioned as examples of the water-level design element.\n\nThe piece concludes with the author's wish for 2027, expressing a hope for broader horizons and new ideas in the upcoming year."
       },
       "es": {
-        "title": "Consejo Público del FSB pide regulación estatal de los videojuegos en Rusia",
-        "description": "Miembros del Consejo Público bajo la Federación de Seguridad del Estado (FSB) de Rusia han solicitado la regulación estatal del desarrollo y la dis...",
-        "fullContent": "Miembros del Consejo Público bajo la Federación de Seguridad del Estado (FSB) de Rusia han solicitado la regulación estatal del desarrollo y la distribución de videojuegos en el país, según un informe de The Moscow Times que cita la propia declaración de la agencia.\n\nEl consejo propuso vincular esta supervisión a iniciativas gubernamentales anunciadas anteriormente, que incluyen permisos obligatorios de distribución para los juegos y la obligación de que las empresas se registren para el monitoreo en tiempo real de los usuarios. Los participantes describieron al sector de los videojuegos como un factor sistémico que afecta la seguridad nacional.\n\nEl FSB indicó que el control estatal es necesario debido a lo que considera una amenaza de influencia informativa y psicológica destructiva sobre la sociedad rusa a través de los videojuegos. El presidente del consejo, Vasily Titov, señaló que proteger a los ciudadanos de ideas destructivas, estereotipos y modelos de comportamiento impuestos desde el exterior es una prioridad del gobierno."
-      }
-    },
-    {
-      "id": "3950b61cc712539157f038f95ef8649c",
-      "tag": "NEWS",
-      "slug": "temple-grandin-comenta-sobre-videojuegos-dakota-del-sur-actualiza-politica-de-combustible-y-liderazgo-comercial-onu-nombra-a-residente-de-dakota-del-sur-para-programa-de-seguridad-alimentaria",
-      "url": "https://www.godzgames.com/noticias/temple-grandin-comenta-sobre-videojuegos-dakota-del-sur-actualiza-politica-de-combustible-y-liderazgo-comercial-onu-nombra-a-residente-de-dakota-del-sur-para-programa-de-seguridad-alimentaria/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798238358641_878.jpg",
-      "link": "https://aberdeeninsider.com/temple-grandin-put-down-the-video-game-pick-up-a-wrench/",
-      "en": {
-        "title": "Temple Grandin comments on video games; South Dakota updates fuel policy and trade leadership; UN appoints South Dakota resident to food security role",
-        "description": "Temple Grandin expressed the view that video games are \"stupid\" and stated that \"no one can fix things anymore,\" referring to current youth attitud...",
-        "fullContent": "Temple Grandin expressed the view that video games are \"stupid\" and stated that \"no one can fix things anymore,\" referring to current youth attitudes toward technology. The comments were reported by The Dakota Scout on December 24, 2026.\n\nIn South Dakota, the use of farm fuel on public roads will not result in penalties for the foreseeable future, according to state officials. Additionally, a new director has been appointed to lead the state's chief international trade agency, as announced by the board of directors of the South Dakota Trade organization.\n\nThe United Nations has selected a South Dakota resident to head its largest food security program, a decision reported by The Dakota Scout. The appointment reflects the individual's involvement in agriculture and related sectors."
-      },
-      "es": {
-        "title": "Temple Grandin comenta sobre videojuegos; Dakota del Sur actualiza política de combustible y liderazgo comercial; ONU nombra a residente de Dakota del Sur para programa de seguridad alimentaria",
-        "description": "Temple Grandin declaró que los videojuegos son \"estúpidos\" y afirmó que \"nadie puede arreglar las cosas\" en referencia a la actitud de los jóvenes ...",
-        "fullContent": "Temple Grandin declaró que los videojuegos son \"estúpidos\" y afirmó que \"nadie puede arreglar las cosas\" en referencia a la actitud de los jóvenes actuales hacia la tecnología. Estas declaraciones fueron reportadas por The Dakota Scout el 24 de diciembre de 2026.\n\nEn Dakota del Sur, el uso de combustible agrícola en vías públicas no generará sanciones en el futuro previsible, según funcionarios estatales. Asimismo, se ha nombrado a un nuevo director para encabezar la agencia principal de comercio internacional del estado, según informó la junta directiva de South Dakota Trade.\n\nLas Naciones Unidas han seleccionado a un residente de Dakota del Sur para dirigir su programa de seguridad alimentaria más grande, según informó The Dakota Scout. La designación se basa en la experiencia del individuo en agricultura y sectores relacionados."
+        "title": "Autor Reflexiona sobre 2026 usando la Metáfora de Niveles Acuáticos en Videojuegos",
+        "description": "El autor reflexiona sobre el año 2026 y lo describe mediante una metáfora que compara los últimos doce meses con los niveles bajo el agua que apare...",
+        "fullContent": "El autor reflexiona sobre el año 2026 y lo describe mediante una metáfora que compara los últimos doce meses con los niveles bajo el agua que aparecen frecuentemente en los videojuegos. Señala que dichos niveles suelen funcionar como obstáculos que obligan al jugador a aprender nuevas formas de desplazamiento tras haber dominado los controles anteriores.\n\nMenciona varios títulos que incluyen zonas sumergidas, entre ellos Super Mario Bros. para NES, Metroid, Ecco the Dolphin, Tomb Raider, The Legend of Zelda y Grand Theft Auto, citándolos como ejemplos de este tipo de diseño.\n\nEl texto finaliza con un deseo para 2027, expresando la esperanza de alcanzar un horizonte más amplio y de contar con nuevas ideas en el próximo año."
       }
     }
   ]

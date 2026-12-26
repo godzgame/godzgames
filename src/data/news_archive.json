@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-25T22:39:18.756Z",
+  "lastUpdated": "2026-12-26T05:23:15.536Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "61d2ef23da45dbcf68f748f8339cd047",
+      "tag": "NEWS",
+      "slug": "cuatro-minijuegos-jugables-incluidos-en-gta-6-clasificados",
+      "url": "https://www.godzgames.com/noticias/cuatro-minijuegos-jugables-incluidos-en-gta-6-clasificados/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798238345763_411.jpg",
+      "link": "https://www.svg.com/2348985/gta-6-playable-video-games-ranked/",
+      "en": {
+        "title": "Four Playable Mini‑Games Included in GTA 6 Ranked",
+        "description": "Grand Theft Auto 6 contains four separate video games that can be accessed through in‑game consoles and arcade machines. The first appearance of th...",
+        "fullContent": "Grand Theft Auto 6 contains four separate video games that can be accessed through in‑game consoles and arcade machines. The first appearance of these titles occurs in the Chapter 1 mission “Feng Shui,” where the character Cal Hampton shows Jason a couple of the games.\n\nOne of the titles, “Bang For Your Buck,” is an arcade shooting gallery found in locations such as the Rusty Anchor. The game places the player on a rail, shooting deer to earn money while a constant per‑second cost reduces the balance; the session ends when the balance reaches zero. Players receive multiple grades based on performance.\n\nAnother title, “Street Trash 3: Dezombifier,” is a JoySystem game that Jason selects after playing “Tenebrae Lux.” The article lists the remaining two hidden games and ranks all four, but those details are not included in the excerpt provided."
+      },
+      "es": {
+        "title": "Cuatro Mini‑Juegos Jugables Incluidos en GTA 6 Clasificados",
+        "description": "Grand Theft Auto 6 incorpora cuatro videojuegos independientes que pueden jugarse mediante consolas y máquinas de arcade dentro del juego. La prime...",
+        "fullContent": "Grand Theft Auto 6 incorpora cuatro videojuegos independientes que pueden jugarse mediante consolas y máquinas de arcade dentro del juego. La primera aparición de estos títulos ocurre en la misión del Capítulo 1 “Feng Shui”, donde el personaje Cal Hampton muestra a Jason un par de ellos.\n\nUno de los títulos, “Bang For Your Buck”, es una galería de tiro en arcade ubicada en lugares como el Rusty Anchor. El juego coloca al jugador en una pista fija, disparando a ciervos para ganar dinero mientras un coste por segundo disminuye el saldo; la partida finaliza cuando el saldo llega a cero. Los jugadores reciben varias calificaciones según su desempeño.\n\nOtro título, “Street Trash 3: Dezombifier”, es un juego JoySystem que Jason elige después de jugar “Tenebrae Lux”. El artículo menciona los dos juegos restantes ocultos y clasifica los cuatro, aunque esos detalles no aparecen en el fragmento disponible."
+      }
+    },
+    {
+      "id": "a7f572adbfbd2effe9aa4e66d42ff57b",
+      "tag": "NEWS",
+      "slug": "consejo-publico-del-fsb-pide-regulacion-estatal-de-los-videojuegos-en-rusia",
+      "url": "https://www.godzgames.com/noticias/consejo-publico-del-fsb-pide-regulacion-estatal-de-los-videojuegos-en-rusia/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798238356828_542.jpg",
+      "link": "https://united24media.com/world/russias-fsb-council-calls-video-games-a-national-security-issue-demands-state-control-25549",
+      "en": {
+        "title": "FSB Public Council Calls for State Regulation of Video Games in Russia",
+        "description": "Members of the Public Council under Russia's Federal Security Service (FSB) have called for state regulation of the development and distribution of...",
+        "fullContent": "Members of the Public Council under Russia's Federal Security Service (FSB) have called for state regulation of the development and distribution of video games in Russia, according to a report by The Moscow Times that cites the agency's own statement.\n\nThe council suggested linking the new oversight to earlier government initiatives, including mandatory distribution permits for games and a requirement for companies to register for real-time user monitoring. Participants described the gaming sector as having become a systemic factor that influences national security.\n\nThe FSB stated that state control is necessary because of a perceived threat of destructive informational and psychological influence on Russian society through video games. Council Chairman Vasily Titov said protecting citizens from destructive ideas, stereotypes and behavioral models imposed from abroad is a priority for the government."
+      },
+      "es": {
+        "title": "Consejo Público del FSB pide regulación estatal de los videojuegos en Rusia",
+        "description": "Miembros del Consejo Público bajo la Federación de Seguridad del Estado (FSB) de Rusia han solicitado la regulación estatal del desarrollo y la dis...",
+        "fullContent": "Miembros del Consejo Público bajo la Federación de Seguridad del Estado (FSB) de Rusia han solicitado la regulación estatal del desarrollo y la distribución de videojuegos en el país, según un informe de The Moscow Times que cita la propia declaración de la agencia.\n\nEl consejo propuso vincular esta supervisión a iniciativas gubernamentales anunciadas anteriormente, que incluyen permisos obligatorios de distribución para los juegos y la obligación de que las empresas se registren para el monitoreo en tiempo real de los usuarios. Los participantes describieron al sector de los videojuegos como un factor sistémico que afecta la seguridad nacional.\n\nEl FSB indicó que el control estatal es necesario debido a lo que considera una amenaza de influencia informativa y psicológica destructiva sobre la sociedad rusa a través de los videojuegos. El presidente del consejo, Vasily Titov, señaló que proteger a los ciudadanos de ideas destructivas, estereotipos y modelos de comportamiento impuestos desde el exterior es una prioridad del gobierno."
+      }
+    },
     {
       "id": "ab821978d06ad448088a7347f10557bd",
       "tag": "NEWS",
