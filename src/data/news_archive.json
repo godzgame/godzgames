@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-26T12:44:11.489Z",
+  "lastUpdated": "2026-12-26T21:35:58.099Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "5bfb461b1f8a128faba863e8a0738d38",
+      "tag": "NEWS",
+      "slug": "casa-de-tres-habitaciones-en-180-west-main-street-puesta-a-la-venta-en-north-adams",
+      "url": "https://www.godzgames.com/noticias/casa-de-tres-habitaciones-en-180-west-main-street-puesta-a-la-venta-en-north-adams/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798289046233_747.jpg",
+      "link": "https://www.iberkshires.com/story/84792/Run-of-the-Mill-Smash-Brings-Competitive-Gaming-to-North-Adams.html",
+      "en": {
+        "title": "Three‑Bedroom Cape Home at 180 West Main Street Listed in North Adams",
+        "description": "The property at 180 West Main Street in North Adams, Massachusetts, is a three‑bedroom, one‑bathroom cape built in 1938. It has a total area of 1,3...",
+        "fullContent": "The property at 180 West Main Street in North Adams, Massachusetts, is a three‑bedroom, one‑bathroom cape built in 1938. It has a total area of 1,382 square feet and occupies a lot of less than one acre. The house includes an attached single‑car garage and fenced back and side yards.\n\nRecent work on the home includes fresh interior paint, replacement of wood flooring in the living and dining rooms, and a tiled kitchen with new cabinets, a backsplash, and a gas stove. The second floor contains two bedrooms and a small room at the top of the stairs that can be used as an office or for storage."
+      },
+      "es": {
+        "title": "Casa de tres habitaciones en 180 West Main Street puesta a la venta en North Adams",
+        "description": "La propiedad ubicada en 180 West Main Street en North Adams, Massachusetts, es una casa tipo cape de tres habitaciones y un baño, construida en 193...",
+        "fullContent": "La propiedad ubicada en 180 West Main Street en North Adams, Massachusetts, es una casa tipo cape de tres habitaciones y un baño, construida en 1938. Tiene una superficie total de 1,382 pies cuadrados y se asienta en un terreno de menos de una acre. La vivienda cuenta con un garaje adjunto para un coche y patios trasero y lateral cercados.\n\nRecientemente se ha pintado el interior, se ha reemplazado el piso de madera en la sala y el comedor, y la cocina cuenta con azulejos, gabinetes nuevos, un salpicadero y una estufa de gas. En el segundo nivel se encuentran dos dormitorios y una habitación pequeña en la parte superior de la escalera, que puede servir como oficina o espacio de almacenamiento."
+      }
+    },
+    {
+      "id": "e58502fab4f29bba37dd7cdb24c5087a",
+      "tag": "NEWS",
+      "slug": "cbc-gaming-destaca-los-mejores-videojuegos-de-2026-desde-titulos-indie-hasta-secuelas-de-gran-exito",
+      "url": "https://www.godzgames.com/noticias/cbc-gaming-destaca-los-mejores-videojuegos-de-2026-desde-titulos-indie-hasta-secuelas-de-gran-exito/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798289051448_579.jpg",
+      "link": "https://www.cbc.ca/news/entertainment/best-video-games-2026-9.7456401",
+      "en": {
+        "title": "CBC gaming highlights top video games of 2026, from indie titles to blockbuster sequels",
+        "description": "Recent headlines may give the impression that only one video game was notable in 2026, but the source indicates that impression is incorrect. Novem...",
+        "fullContent": "Recent headlines may give the impression that only one video game was notable in 2026, but the source indicates that impression is incorrect. November was dominated by discussions about Grand Theft Auto VI, a release that exceeded sales expectations.\n\nThroughout the year, games of various sizes and genres were released, ranging from all‑ages titles to mature‑rated experiences. CBC gaming enthusiasts compiled a list of titles they consider among the year's best.\n\nThe selected titles are available on Sony PlayStation 5, Xbox Series X/S, Windows PC and Nintendo Switch 2. Patrick Gibson provides the voice of James Bond in 007 First Light, a game developed by IO Interactive."
+      },
+      "es": {
+        "title": "CBC gaming destaca los mejores videojuegos de 2026, desde títulos indie hasta secuelas de gran éxito",
+        "description": "Los titulares recientes pueden dar la impresión de que solo un videojuego fue relevante en 2026, pero la fuente indica que esa impresión es incorre...",
+        "fullContent": "Los titulares recientes pueden dar la impresión de que solo un videojuego fue relevante en 2026, pero la fuente indica que esa impresión es incorrecta. Noviembre estuvo dominado por las discusiones sobre Grand Theft Auto VI, un lanzamiento que superó las expectativas de ventas.\n\nDurante todo el año se lanzaron juegos de diferentes tamaños y géneros, desde títulos para todo público hasta experiencias con clasificación para adultos. Los entusiastas de CBC gaming elaboraron una lista de los juegos que consideran entre los mejores del año.\n\nLos títulos seleccionados están disponibles para Sony PlayStation 5, Xbox Series X/S, Windows PC y Nintendo Switch 2. Patrick Gibson presta su voz a James Bond en 007 First Light, un juego desarrollado por IO Interactive."
+      }
+    },
     {
       "id": "26c701d344f1e100ece52c766b2798c0",
       "tag": "NEWS",
