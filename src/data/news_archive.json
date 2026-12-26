@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-26T05:23:15.536Z",
+  "lastUpdated": "2026-12-26T12:44:11.489Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "26c701d344f1e100ece52c766b2798c0",
+      "tag": "NEWS",
+      "slug": "abren-salas-de-arcade-retro-en-sheffield-mientras-aumenta-el-interes-en-yorkshire",
+      "url": "https://www.godzgames.com/noticias/abren-salas-de-arcade-retro-en-sheffield-mientras-aumenta-el-interes-en-yorkshire/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798262589411_896.jpg",
+      "link": "https://www.bbc.com/news/articles/cv0l33704rn5o",
+      "en": {
+        "title": "Retro gaming arcades open in Sheffield as interest in classic venues grows in Yorkshire",
+        "description": "During the past year the video‑game industry recorded the launch of Grand Theft Auto VI, released 13 years, 2 months and 2 days after the previous ...",
+        "fullContent": "During the past year the video‑game industry recorded the launch of Grand Theft Auto VI, released 13 years, 2 months and 2 days after the previous main entry, the 30th anniversary of the Pokémon franchise, and a re‑release of The Legend of Zelda: Ocarina of Time.\n\nIn Yorkshire, two new retro gaming arcades have opened in Sheffield, marking a resurgence of the arcade format that was prominent in the 1980s and later concentrated in seaside towns and bowling alleys.\n\nMatthew Horsfall, curator of game technologies at the National Science and Media Museum, explained that the revival is driven by nostalgia and a desire for community interaction, noting that after the Covid pandemic people are seeking opportunities to play together in person with friends, families and new acquaintances."
+      },
+      "es": {
+        "title": "Abren salas de arcade retro en Sheffield mientras aumenta el interés en Yorkshire",
+        "description": "En el último año la industria de los videojuegos registró el lanzamiento de Grand Theft Auto VI, publicado 13 años, 2 meses y 2 días después del tí...",
+        "fullContent": "En el último año la industria de los videojuegos registró el lanzamiento de Grand Theft Auto VI, publicado 13 años, 2 meses y 2 días después del título anterior, el 30.º aniversario de la franquicia Pokémon y una re‑edición de The Legend of Zelda: Ocarina of Time.\n\nEn Yorkshire, se han inaugurado dos nuevas salas de arcade retro en Sheffield, lo que indica un repunte del formato de arcade que tuvo su auge en la década de 1980 y que posteriormente se limitó a localidades costeras y boleras.\n\nMatthew Horsfall, curador de tecnologías de juego en el National Science and Media Museum, señaló que este retorno está motivado por la nostalgia y la necesidad de interacción comunitaria, y añadió que, tras la pandemia de Covid, la gente busca oportunidades para jugar en persona con amigos, familiares y nuevos conocidos."
+      }
+    },
+    {
+      "id": "3dd31f478d7c1c053748100248e55daa",
+      "tag": "NEWS",
+      "slug": "se-invita-a-la-comunidad-a-compartir-su-videojuego-de-beisbol-favorito",
+      "url": "https://www.godzgames.com/noticias/se-invita-a-la-comunidad-a-compartir-su-videojuego-de-beisbol-favorito/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798262592120_713.jpg",
+      "link": "https://www.batterypower.com/atlanta-braves-discussion/143437/whats-your-favorite-baseball-video-game",
+      "en": {
+        "title": "Community invited to share favorite baseball video games",
+        "description": "The article notes that the holiday season brings video game gifts and invites readers to discuss their preferred baseball video game titles. The au...",
+        "fullContent": "The article notes that the holiday season brings video game gifts and invites readers to discuss their preferred baseball video game titles. The author mentions starting with series such as MLB: The Show or RBI Baseball for the Nintendo Entertainment System and asks participants to name their favorite and current game.\n\nThe author states that his all‑time favorite is Ken Griffey Jr.’s Slugfest for the Nintendo 64, describing it as easy to pick up, play, and enjoy, and that he spent hundreds of hours on it. He also reports that he is currently playing eBaseball: Pro Spirit 2026, a game licensed by Nippon Professional Baseball that offers season and franchise modes, a live scenario mode based on the 2026 NPB calendar, a Star Player career mode, and a \"Hakkyu no Kiseki\" mode in which players manage a high‑school team. The piece concludes by asking readers whether they regularly play baseball video games or have stopped after earlier consoles."
+      },
+      "es": {
+        "title": "Se invita a la comunidad a compartir su videojuego de béisbol favorito",
+        "description": "El artículo indica que la época navideña trae regalos de videojuegos y solicita a los lectores que comenten cuál es su videojuego de béisbol prefer...",
+        "fullContent": "El artículo indica que la época navideña trae regalos de videojuegos y solicita a los lectores que comenten cuál es su videojuego de béisbol preferido. El autor menciona haber comenzado con series como MLB: The Show o RBI Baseball para la Nintendo Entertainment System y pide a los participantes que nombren su favorito y el juego que están jugando actualmente.\n\nEl autor afirma que su favorito de todos los tiempos es Ken Griffey Jr.’s Slugfest para Nintendo 64, describiéndolo como fácil de aprender, jugar y disfrutar, y señala haberle dedicado cientos de horas. También indica que en la actualidad está jugando eBaseball: Pro Spirit 2026, un juego con licencia de la Nippon Professional Baseball que incluye modos de temporada y franquicia, un modo de escenario en vivo basado en el calendario de la NPB 2026, un modo \"Star Player\" para crear y desarrollar una carrera, y el modo \"Hakkyu no Kiseki\" que permite gestionar un equipo de béisbol de instituto. El artículo finaliza preguntando a los lectores si juegan regularmente a videojuegos de béisbol o si dejaron de hacerlo tras consolas anteriores."
+      }
+    },
+    {
+      "id": "cbdcc518b4e4a777197678b113576ce5",
+      "tag": "NEWS",
+      "slug": "autor-reflexiona-sobre-2026-usando-la-metafora-de-niveles-acuaticos-en-videojuegos",
+      "url": "https://www.godzgames.com/noticias/autor-reflexiona-sobre-2026-usando-la-metafora-de-niveles-acuaticos-en-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798262595322_778.jpg",
+      "link": "https://superjoost.substack.com/p/speedball-economics",
+      "en": {
+        "title": "Author Reflects on 2026 Using Water-Level Metaphor in Video Games",
+        "description": "The author reflects on the year 2026, describing it with a metaphor that compares the past twelve months to water sections commonly found in video ...",
+        "fullContent": "The author reflects on the year 2026, describing it with a metaphor that compares the past twelve months to water sections commonly found in video games. The commentary notes that such sections often appear as obstacles that require players to adapt to new movement mechanics after mastering previous controls.\n\nThe author cites several games that feature submerged zones, including Super Mario Bros. on the NES, Metroid, Ecco the Dolphin, Tomb Raider, The Legend of Zelda, and Grand Theft Auto. These titles are mentioned as examples of the water-level design element.\n\nThe piece concludes with the author's wish for 2027, expressing a hope for broader horizons and new ideas in the upcoming year."
+      },
+      "es": {
+        "title": "Autor Reflexiona sobre 2026 usando la Metáfora de Niveles Acuáticos en Videojuegos",
+        "description": "El autor reflexiona sobre el año 2026 y lo describe mediante una metáfora que compara los últimos doce meses con los niveles bajo el agua que apare...",
+        "fullContent": "El autor reflexiona sobre el año 2026 y lo describe mediante una metáfora que compara los últimos doce meses con los niveles bajo el agua que aparecen frecuentemente en los videojuegos. Señala que dichos niveles suelen funcionar como obstáculos que obligan al jugador a aprender nuevas formas de desplazamiento tras haber dominado los controles anteriores.\n\nMenciona varios títulos que incluyen zonas sumergidas, entre ellos Super Mario Bros. para NES, Metroid, Ecco the Dolphin, Tomb Raider, The Legend of Zelda y Grand Theft Auto, citándolos como ejemplos de este tipo de diseño.\n\nEl texto finaliza con un deseo para 2027, expresando la esperanza de alcanzar un horizonte más amplio y de contar con nuevas ideas en el próximo año."
+      }
+    },
     {
       "id": "61d2ef23da45dbcf68f748f8339cd047",
       "tag": "NEWS",
