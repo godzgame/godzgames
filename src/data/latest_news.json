@@ -1,94 +1,94 @@
 {
-  "updatedAt": 1798348188681,
+  "updatedAt": 1798376151763,
   "articles": [
     {
       "id": "0f6d075975839f035841255a4b00b8dc",
       "tag": "NEWS",
-      "slug": "virtua-fighter-crossroads-anunciado-para-su-lanzamiento-en-2027",
-      "url": "https://www.godzgames.com/noticias/virtua-fighter-crossroads-anunciado-para-su-lanzamiento-en-2027/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798348179538_188.jpg",
+      "slug": "se-presenta-virtua-fighter-crossroads-como-proximo-juego-de-lucha-para-2027",
+      "url": "https://www.godzgames.com/noticias/se-presenta-virtua-fighter-crossroads-como-proximo-juego-de-lucha-para-2027/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798376144157_702.jpg",
       "link": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
       "en": {
-        "title": "Virtua Fighter Crossroads announced for 2027 release",
-        "description": "A preview for the 2027 gaming calendar indicates that Virtua Fighter Crossroads will be released as the next entry in the Virtua Fighter series. Th...",
-        "fullContent": "A preview for the 2027 gaming calendar indicates that Virtua Fighter Crossroads will be released as the next entry in the Virtua Fighter series. The game is being developed by Ryu Ga Gotoku Studio and follows the series' previous releases: the original Virtua Fighter appeared in arcades in 2006 and on consoles in 2007, with subsequent titles Ultimate Showdown in 2021 and REVO in 2025.\n\nAccording to the preview, the development team chose to maintain the core mechanics that define Virtua Fighter rather than adapting the system to match recent titles such as Tekken or Soulcalibur. The announced title also includes a cinematic narrative component integrated into the fighting experience."
+        "title": "Virtua Fighter Crossroads previewed as upcoming 2027 fighting game",
+        "description": "A preview of Virtua Fighter Crossroads, scheduled for release in 2027, describes the title as a new addition to the fighting‑game genre. The articl...",
+        "fullContent": "A preview of Virtua Fighter Crossroads, scheduled for release in 2027, describes the title as a new addition to the fighting‑game genre. The article notes that, historically, Street Fighter 2 and Virtua Fighter have served as reference points for 2D and 3D fighting games respectively, influencing series such as The King of Fighters, Tekken, Soulcalibur and Guilty Gear.\nThe last original Virtua Fighter entry appeared in arcades in 2006 and on consoles in 2007. Since then, the series received two updates, Ultimate Showdown in 2021 and REVO in 2025. The preview mentions that Tekken has become the leading 3D fighter, while Street Fighter 6 is currently the prominent fighting game. According to the source, Ryu Ga Gotoku Studio had two possible development approaches for Crossroads—aligning with recent Bandai Namco titles or emphasizing Virtua Fighter's distinct mechanics—and opted for the latter. The preview also states that the game includes a cinematic narrative component."
       },
       "es": {
-        "title": "Virtua Fighter Crossroads anunciado para su lanzamiento en 2027",
-        "description": "Una vista previa del calendario de videojuegos de 2027 indica que Virtua Fighter Crossroads será el próximo lanzamiento de la serie Virtua Fighter....",
-        "fullContent": "Una vista previa del calendario de videojuegos de 2027 indica que Virtua Fighter Crossroads será el próximo lanzamiento de la serie Virtua Fighter. El juego está siendo desarrollado por Ryu Ga Gotoku Studio y continúa la línea de publicaciones anteriores: el Virtua Fighter original se lanzó en arcades en 2006 y en consolas en 2007, con títulos posteriores como Ultimate Showdown en 2021 y REVO en 2025.\n\nSegún la información disponible, el equipo de desarrollo optó por conservar las mecánicas básicas que caracterizan a Virtua Fighter en lugar de adaptar el sistema a los modelos de títulos recientes como Tekken o Soulcalibur. El nuevo título también incorpora un componente narrativo cinematográfico dentro de la experiencia de combate."
+        "title": "Se presenta Virtua Fighter Crossroads como próximo juego de lucha para 2027",
+        "description": "Una vista previa de Virtua Fighter Crossroads, programado para su lanzamiento en 2027, describe al título como una nueva incorporación al género de...",
+        "fullContent": "Una vista previa de Virtua Fighter Crossroads, programado para su lanzamiento en 2027, describe al título como una nueva incorporación al género de juegos de lucha. El artículo señala que, históricamente, Street Fighter 2 y Virtua Fighter han servido como puntos de referencia para los juegos de lucha en 2D y 3D respectivamente, influyendo en series como The King of Fighters, Tekken, Soulcalibur y Guilty Gear.\nLa última entrega original de Virtua Fighter se lanzó en los arcades en 2006 y en consolas en 2007. Desde entonces, la serie recibió dos actualizaciones, Ultimate Showdown en 2021 y REVO en 2025. La vista previa menciona que Tekken se ha convertido en el referente de los juegos de lucha en 3D, mientras que Street Fighter 6 es el juego de lucha más destacado en la actualidad. Según la fuente, el estudio Ryu Ga Gotoku Studio tenía dos posibles enfoques de desarrollo para Crossroads: alinearse con los títulos recientes de Bandai Namco o enfatizar las mecánicas distintivas de Virtua Fighter, y eligió la segunda opción. La previa también indica que el juego incorpora un componente narrativo cinematográfico."
+      }
+    },
+    {
+      "id": "d68ed20129a8b74eed0ede78bbfb1693",
+      "tag": "NEWS",
+      "slug": "administracion-trump-utiliza-imagenes-de-videojuegos-en-la-comunicacion-sobre-conflicto-con-iran",
+      "url": "https://www.godzgames.com/noticias/administracion-trump-utiliza-imagenes-de-videojuegos-en-la-comunicacion-sobre-conflicto-con-iran/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798376145869_39.jpg",
+      "link": "https://www.independent.co.uk/voices/white-house-gamification-war-video-games-trump-hegseth-b3098311.html",
+      "en": {
+        "title": "Trump administration uses video‑game imagery in messaging about Iran conflict",
+        "description": "The article, originally published on 22 March and republished as part of Independent Voices’s 2026 best‑article roundup, reports that the White Hou...",
+        "fullContent": "The article, originally published on 22 March and republished as part of Independent Voices’s 2026 best‑article roundup, reports that the White House and the Pentagon have employed visual and auditory elements from video games such as Call of Duty and Grand Theft Auto in communications related to the United States and Israel’s operations against Iran. The material includes footage of strikes overlaid with gaming sound effects and graphics, as well as animated characters like SpongeBob SquarePants appearing after a bombing sequence. TikTok videos are said to pair war scenes with captions such as “hole in one” and “slam dunk.”\n\nThe piece cites Pete Hegseth, identified as the secretary of defence – or war – and references the term “lethalitymaxxing” to describe the approach. It also describes a White House video in which President Trump discusses a conversation with an American naval captain about attacking Iranian vessels; the captain is reported to have replied, “Sinking boats is more fun,” which is presented as receiving approval from the president."
+      },
+      "es": {
+        "title": "Administración Trump utiliza imágenes de videojuegos en la comunicación sobre conflicto con Irán",
+        "description": "El artículo, publicado originalmente el 22 de marzo y reeditado como parte de la recopilación de los mejores artículos de 2026 de Independent Voice...",
+        "fullContent": "El artículo, publicado originalmente el 22 de marzo y reeditado como parte de la recopilación de los mejores artículos de 2026 de Independent Voices, indica que la Casa Blanca y el Pentágono han incorporado elementos visuales y sonoros de videojuegos como Call of Duty y Grand Theft Auto en sus mensajes relacionados con las operaciones de Estados Unidos e Israel contra Irán. El material incluye imágenes de ataques con superposiciones de efectos de sonido y gráficos de videojuegos, así como la aparición de personajes animados como SpongeBob SquarePants después de una secuencia de bombardeo. Se menciona que videos en TikTok combinan escenas de guerra con leyendas como “hole in one” y “slam dunk”.\n\nEl texto cita a Pete Hegseth, identificado como secretario de defensa – o guerra – y hace referencia al término “lethalitymaxxing” para describir este enfoque. Además, describe un video de la Casa Blanca en el que el presidente Trump comenta una conversación con un capitán naval estadounidense sobre el ataque a buques iraníes; el capitán habría respondido “Sinking boats is more fun”, lo que se presenta como aprobado por el presidente."
       }
     },
     {
       "id": "e17708749fad5a758afa73051e4b0d4d",
       "tag": "NEWS",
-      "slug": "revista-impresa-de-videojuegos-continue-se-lanza-tras-campana-de-crowdfunding",
-      "url": "https://www.godzgames.com/noticias/revista-impresa-de-videojuegos-continue-se-lanza-tras-campana-de-crowdfunding/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798348181946_802.jpg",
+      "slug": "lanza-la-revista-impresa-continue-tras-recaudar-mas-de-100000-dolares-en-crowdfunding",
+      "url": "https://www.godzgames.com/noticias/lanza-la-revista-impresa-continue-tras-recaudar-mas-de-100000-dolares-en-crowdfunding/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798376147637_266.jpg",
       "link": "https://www.abc.net.au/news/2026-12-27/video-game-journalism-crowd-funded-magazine-online-publications/107503936",
       "en": {
-        "title": "Print-only video game magazine Continue launches after crowdfunding success",
-        "description": "The inaugural issue of Continue Magazine was released in September 2026 following a crowdfunding campaign that raised more than $100,000. The cover...",
-        "fullContent": "The inaugural issue of Continue Magazine was released in September 2026 following a crowdfunding campaign that raised more than $100,000. The cover artwork was created by Jack Kirby Crosby, as reported by ABC News (Floss Adams). Historically, coverage of the video‑game industry was delivered through physical formats such as magazines, guidebooks, and cheat books, but recent reporting has shifted primarily to digital platforms.\n\nMark Serrels, a journalist who reports on technology, culture, consumer affairs and video games, expressed an intention to revisit what he describes as the \"golden age\" of print. He stated, \"We want to create something that's kind of like an artefact, a preserved artefact.\"\n\nIn 2026, Serrels and co‑founder Jackson Ryan—identified as a science journalist focusing on science integrity and research misconduct—launched Continue as an independent, print‑only magazine dedicated to video games."
+        "title": "Print‑only video game magazine Continue launches after successful crowdfunding",
+        "description": "The inaugural issue of Continue Magazine was released in September 2026 following a crowdfunding campaign that collected more than $100,000. The co...",
+        "fullContent": "The inaugural issue of Continue Magazine was released in September 2026 following a crowdfunding campaign that collected more than $100,000. The cover illustration was created by Jack Kirby Crosby, according to ABC News (Floss Adams).\n\nMark Serrels, a journalist who reports on technology, culture, consumer affairs and video games, announced the project as an effort to revive the print format he describes as the \"golden age\" of gaming journalism. Serrels stated that the aim is to produce a \"preserved artefact.\" The magazine was founded together with Jackson Ryan, a science journalist who works on science integrity and research misconduct, and it is distributed exclusively in print."
       },
       "es": {
-        "title": "Revista impresa de videojuegos Continue se lanza tras campaña de crowdfunding",
-        "description": "El primer número de Continue Magazine salió a la venta en septiembre de 2026 después de que una campaña de financiación colectiva recaudara más de ...",
-        "fullContent": "El primer número de Continue Magazine salió a la venta en septiembre de 2026 después de que una campaña de financiación colectiva recaudara más de 100.000 dólares. La ilustración de portada fue realizada por Jack Kirby Crosby, según informa ABC News (Floss Adams). En el pasado, la información sobre la industria de los videojuegos se difundía mediante medios físicos como revistas, guías y libros de trucos, mientras que la actualidad se caracteriza por la mayor presencia de plataformas digitales.\n\nMark Serrels, periodista especializado en tecnología, cultura, asuntos de consumo y videojuegos, manifestó su intención de regresar a lo que denomina la \"edad dorada\" de la imprenta. Declaró: \"Queremos crear algo que sea como un artefacto, un artefacto preservado.\"\n\nEn 2026, Serrels y su cofundador Jackson Ryan—periodista de ciencia centrado en la integridad científica y la mala conducta investigativa—lanzaron Continue como una revista independiente exclusivamente impresa dedicada a los videojuegos."
+        "title": "Lanza la revista impresa Continue tras recaudar más de 100.000 dólares en crowdfunding",
+        "description": "El primer número de Continue Magazine se publicó en septiembre de 2026 después de una campaña de financiamiento colectivo que superó los 100.000 dó...",
+        "fullContent": "El primer número de Continue Magazine se publicó en septiembre de 2026 después de una campaña de financiamiento colectivo que superó los 100.000 dólares. La ilustración de portada fue realizada por Jack Kirby Crosby, según informa ABC News (Floss Adams).\n\nMark Serrels, periodista especializado en tecnología, cultura, asuntos de consumo y videojuegos, presentó el proyecto como una iniciativa para volver al formato impreso que denomina \"la edad dorada\" del periodismo de videojuegos. Serrels indicó que el objetivo es crear un \"artefacto preservado.\" La revista fue fundada junto a Jackson Ryan, periodista de ciencia centrado en la integridad científica y el fraude en la investigación, y se distribuye exclusivamente en formato impreso."
       }
     },
     {
-      "id": "0f077b391fe92eab62e35b7a190a832f",
+      "id": "266e75407fca72d37d9116b7482ee557",
       "tag": "NEWS",
-      "slug": "krillion-publica-respuestas-one-in-a-krillion-para-el-26-de-diciembre-de-2026",
-      "url": "https://www.godzgames.com/noticias/krillion-publica-respuestas-one-in-a-krillion-para-el-26-de-diciembre-de-2026/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798348183332_219.jpg",
-      "link": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-26-2026",
+      "slug": "biblioteca-publica-de-denver-ofrecera-juegos-de-nintendo-switch-a-partir-del-4-de-enero-de-2027",
+      "url": "https://www.godzgames.com/noticias/biblioteca-publica-de-denver-ofrecera-juegos-de-nintendo-switch-a-partir-del-4-de-enero-de-2027/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798376149184_549.jpg",
+      "link": "https://kdvr.com/news/local/denver-public-library-to-begin-lending-video-games-in-2027/",
       "en": {
-        "title": "Krillion releases \"One in a Krillion\" answers for December 26, 2026",
-        "description": "Krillion, a daily online game that asks players to submit the rarest possible response to a series of prompts, has posted the official \"One in a Kr...",
-        "fullContent": "Krillion, a daily online game that asks players to submit the rarest possible response to a series of prompts, has posted the official \"One in a Krillion\" answers for December 26, 2026. The game structures each session as a \"dive,\" where the rarity of each submitted answer determines the depth achieved; players' depths are then compared with those of other participants.\nThe platform also offers alternative modes, including an endless run and a multiplayer version called Puffer Party. Answers are sourced from multiple online databases and are occasionally reviewed manually to confirm their rarity, according to information on the Krillion website.\nThe game’s creator, identified on the site as a 23‑year‑old American computer‑science graduate using the pseudonym \"kp,\" disclosed this detail to address instances of impersonation and to clarify attribution after automated services incorrectly linked a Krillion clone to the original author."
+        "title": "Denver Public Library to lend Nintendo Switch games starting Jan. 4, 2027",
+        "description": "The Denver Public Library will begin offering physical Nintendo Switch and Nintendo Switch 2 video games for checkout on Jan. 4, 2027, as part of i...",
+        "fullContent": "The Denver Public Library will begin offering physical Nintendo Switch and Nintendo Switch 2 video games for checkout on Jan. 4, 2027, as part of its Library of Things program. The service will be available to patrons who hold a permanent Denver Public Library card.\n\nThe inaugural collection comprises 125 titles that span a variety of ages and interests. While the games will be stored at the Central Library, they can be requested by users throughout the library system. Gaming consoles and controllers will remain on the premises and will not be available for borrowing.\n\nAt launch the catalogue is limited to Nintendo Switch and Switch 2 games, but library officials indicated that additional platforms could be added in the future depending on user demand."
       },
       "es": {
-        "title": "Krillion publica respuestas \"One in a Krillion\" para el 26 de diciembre de 2026",
-        "description": "Krillion, juego en línea que propone a los usuarios ofrecer la respuesta más rara posible a una serie de preguntas, ha publicado las respuestas ofi...",
-        "fullContent": "Krillion, juego en línea que propone a los usuarios ofrecer la respuesta más rara posible a una serie de preguntas, ha publicado las respuestas oficiales \"One in a Krillion\" correspondientes al 26 de diciembre de 2026. Cada partida se denomina \"inmersión\" y la rareza de las respuestas determina la profundidad alcanzada; al finalizar, la profundidad de cada jugador se compara con la de los demás participantes.\nEl sitio también incluye variantes, como un modo de juego infinito y una versión multijugador denominada Puffer Party. Las respuestas se extraen de diversas fuentes en línea y, en algunos casos, se revisan manualmente para confirmar su rareza, según indica la página oficial de Krillion.\nEl creador del juego se presenta en la web como un graduado estadounidense de 23 años en ciencias de la computación bajo el seudónimo \"kp\". Compartió estos datos para contrarrestar suplantaciones de identidad y aclarar la autoría después de que servicios automáticos relacionaran erróneamente a un clon del juego con su creador."
+        "title": "Biblioteca Pública de Denver ofrecerá juegos de Nintendo Switch a partir del 4 de enero de 2027",
+        "description": "La Biblioteca Pública de Denver incorporará a su programa Library of Things la posibilidad de prestar juegos físicos para Nintendo Switch y Nintend...",
+        "fullContent": "La Biblioteca Pública de Denver incorporará a su programa Library of Things la posibilidad de prestar juegos físicos para Nintendo Switch y Nintendo Switch 2 a partir del 4 de enero de 2027. El servicio está abierto a los usuarios que posean una credencial permanente de la biblioteca.\n\nLa colección inicial incluye 125 títulos que cubren distintas edades e intereses. Los juegos se almacenarán en la Biblioteca Central, aunque podrán ser solicitados por usuarios de cualquier sucursal del sistema. Las consolas y los mandos permanecerán en la biblioteca y no estarán disponibles para préstamo.\n\nEn la fase de lanzamiento la oferta se limitará a juegos de Nintendo Switch y Switch 2, pero la biblioteca ha señalado que podría ampliar la selección a otras plataformas si la demanda lo justifica."
       }
     },
     {
-      "id": "61d2ef23da45dbcf68f748f8339cd047",
+      "id": "b399a3066df3be14e6650d7397d851cd",
       "tag": "NEWS",
-      "slug": "los-4-minijuegos-jugables-dentro-de-gta-6-clasificados",
-      "url": "https://www.godzgames.com/noticias/los-4-minijuegos-jugables-dentro-de-gta-6-clasificados/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798348185890_37.jpg",
-      "link": "https://www.svg.com/2348985/gta-6-playable-video-games-ranked/",
+      "slug": "2026-registra-numerosos-lanzamientos-de-videojuegos-y-adaptaciones-en-pantalla",
+      "url": "https://www.godzgames.com/noticias/2026-registra-numerosos-lanzamientos-de-videojuegos-y-adaptaciones-en-pantalla/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798376151669_955.jpg",
+      "link": "https://gizmodo.com/2026-is-the-year-video-games-were-the-world-2000853469",
       "en": {
-        "title": "Four Playable Mini‑Games Found Inside GTA 6 Ranked",
-        "description": "Grand Theft Auto 6 contains a series of mini‑games and four distinct video games that can be accessed through in‑game consoles or arcade machines. ...",
-        "fullContent": "Grand Theft Auto 6 contains a series of mini‑games and four distinct video games that can be accessed through in‑game consoles or arcade machines. The first of these appears in the Chapter 1 mission “Feng Shui,” where the characters Cal Hampton and Jason encounter the options while preparing for Lucia’s arrival.\n\nOne of the titles, “Bang For Your Buck,” is presented as an arcade shooting‑gallery cabinet located in venues such as the Rusty Anchor. The game’s mechanics involve shooting deer, receiving monetary rewards for each hit while a continuous monetary drain reduces the total; the session ends when the balance reaches zero and players receive grades based on various criteria.\n\nAnother title, “Street Trash 3: Dezombifier,” is a JoySystem game that Jason and Cal switch to after Jason reports fatigue with “Tenebrae Lux.” It is listed among the four video games embedded within the larger GTA 6 experience."
+        "title": "2026 sees numerous video game releases and screen adaptations",
+        "description": "2026 has been marked by a high volume of video game releases, including the launch of Grand Theft Auto VI by Rockstar Games. Throughout the year, e...",
+        "fullContent": "2026 has been marked by a high volume of video game releases, including the launch of Grand Theft Auto VI by Rockstar Games. Throughout the year, each month has featured at least one video game adaptation for film or television. Adaptations released so far include Mortal Kombat II, Cyberpunk: Edgerunners II, as well as adaptations of the indie titles Iron Lung and The Mortuary Assistant. The Super Mario Galaxy Movie reported the highest box‑office earnings among the releases, while the Resident Evil film directed by Zach Cregger starred Austin Abrams and followed Cregger's 2025 film Weapons.\n\nOn streaming platforms, Cyberpunk: Edgerunners II has been the most prominent series, accompanied by adaptations of Suikoden II and new shows on Paramount+ based on Among Us and Golden Axe. An additional series, Young Ladies Don’t Play Fighting Games, produced by Diomedéa, incorporates Street Fighter 6 and presents a narrative centered on the influence of fighting games on its characters, Aya and Mio."
       },
       "es": {
-        "title": "Los 4 Mini‑juegos Jugables Dentro de GTA 6, Clasificados",
-        "description": "Grand Theft Auto 6 incluye una serie de mini‑juegos y cuatro videojuegos independientes que pueden activarse mediante consolas o máquinas de arcade...",
-        "fullContent": "Grand Theft Auto 6 incluye una serie de mini‑juegos y cuatro videojuegos independientes que pueden activarse mediante consolas o máquinas de arcade dentro del juego. El primer acceso a estos se da en la misión del Capítulo 1 titulada “Feng Shui”, donde los personajes Cal Hampton y Jason los descubren mientras preparan la llegada de Lucía.\n\nUno de los títulos, “Bang For Your Buck”, se presenta como una cabina de arcade de disparos ubicada en lugares como el Rusty Anchor. La mecánica consiste en disparar a ciervos, obtener recompensas monetarias por cada acierto y experimentar una disminución constante del saldo; la partida finaliza cuando el dinero se agota y se otorgan calificaciones basadas en varios criterios.\n\nOtro de los juegos, “Street Trash 3: Dezombifier”, es un título de JoySystem que Jason y Cal seleccionan después de que Jason manifiesta cansancio con “Tenebrae Lux”. Este juego forma parte de los cuatro videojuegos integrados en la experiencia general de GTA 6."
-      }
-    },
-    {
-      "id": "ab821978d06ad448088a7347f10557bd",
-      "tag": "NEWS",
-      "slug": "ars-technica-publica-los-mejores-videojuegos-de-2026",
-      "url": "https://www.godzgames.com/noticias/ars-technica-publica-los-mejores-videojuegos-de-2026/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798348188599_721.jpg",
-      "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "en": {
-        "title": "Ars Technica lists top video games of 2026",
-        "description": "When reflecting on 2026, many will identify the year primarily as the one in which Grand Theft Auto VI was released after a 13‑year interval follow...",
-        "fullContent": "When reflecting on 2026, many will identify the year primarily as the one in which Grand Theft Auto VI was released after a 13‑year interval following its predecessor. The game’s launch, after several public delays, is described as a cultural phenomenon that exceeds the scale of typical industry blockbusters, and its presence on the list was described as virtually inevitable.\n\nThe remainder of the year featured releases across a broad spectrum of budgets and concepts, including big‑budget remakes and sequels, a Souls‑like title, an experimental approach to multiplayer communication, a new entry that mirrors Balatro’s “make the number go up” mechanic, a narrative centered on library research, a match‑three game that extends beyond its genre’s usual limits, and a Star Wars game noted for lacking any lightsabers.\n\nThe article also references ongoing concerns about AI‑generated content, RAM shortages, and the persistence of “forever games,” while observing that the most enjoyed titles demonstrate the industry’s capacity to present fresh concepts and refined executions of established ideas. Ace Combat 8 is highlighted for its focus on aerial combat with fighter jets, extensive missile usage, and a level of simulation deemed appropriate for the series, offering a notable experience for both newcomers and veterans."
-      },
-      "es": {
-        "title": "Ars Technica publica los mejores videojuegos de 2026",
-        "description": "Al mirar atrás en 2026, muchas personas recordarán el año principalmente como aquel en que se lanzó Grand Theft Auto VI tras un intervalo de 13 año...",
-        "fullContent": "Al mirar atrás en 2026, muchas personas recordarán el año principalmente como aquel en que se lanzó Grand Theft Auto VI tras un intervalo de 13 años desde su predecesor. El lanzamiento, después de varios retrasos públicos, se describe como un fenómeno cultural que supera la magnitud de los blockbusters habituales de la industria, y su inclusión en la lista se calificó como prácticamente inevitable.\n\nEl resto del año presentó lanzamientos que abarcaron un amplio rango de presupuestos y conceptos, entre los que se incluyen remakes y secuelas de gran presupuesto, un título estilo Souls, una propuesta experimental de comunicación multijugador, una nueva entrada que recuerda la mecánica de “hacer subir el número” de Balatro, una narrativa centrada en la investigación bibliotecaria, un juego de combinar tres piezas que trasciende los límites típicos del género y un juego de Star Wars señalado por no contener sables de luz.\n\nEl artículo también menciona preocupaciones persistentes sobre contenido generado por IA, escasez de RAM y la continuidad de los “juegos eternos”, al tiempo que observa que los títulos más disfrutados demuestran la capacidad de la industria para presentar conceptos nuevos y ejecuciones refinadas de ideas ya establecidas. Ace Combat 8 se destaca por su enfoque en el combate aéreo con aviones de combate, el uso intensivo de misiles y un nivel de simulación considerado adecuado para la serie, ofreciendo una experiencia notable tanto para nuevos jugadores como para veteranos."
+        "title": "2026 registra numerosos lanzamientos de videojuegos y adaptaciones en pantalla",
+        "description": "2026 ha estado caracterizado por una gran cantidad de lanzamientos de videojuegos, entre los que se destaca Grand Theft Auto VI de Rockstar Games. ...",
+        "fullContent": "2026 ha estado caracterizado por una gran cantidad de lanzamientos de videojuegos, entre los que se destaca Grand Theft Auto VI de Rockstar Games. Desde enero hasta la fecha, cada mes ha contado con al menos una adaptación de videojuego para cine o televisión. Entre las adaptaciones presentadas se encuentran Mortal Kombat II, Cyberpunk: Edgerunners II, así como versiones de los títulos indie Iron Lung y The Mortuary Assistant. La película de Super Mario Galaxy ha registrado la mayor recaudación en taquilla, mientras que la película de Resident Evil, dirigida por Zach Cregger y protagonizada por Austin Abrams, siguió al éxito de 2025 Weapons.\n\nEn plataformas de streaming, Cyberpunk: Edgerunners II ha sido la serie más destacada, acompañada de adaptaciones de Suikoden II y nuevos programas en Paramount+ basados en Among Us y Golden Axe. Además, la serie animada Young Ladies Don’t Play Fighting Games, producida por Diomedéa, utiliza Street Fighter 6 y presenta una narrativa centrada en el impacto de los juegos de lucha en sus personajes, Aya y Mio."
       }
     }
   ]

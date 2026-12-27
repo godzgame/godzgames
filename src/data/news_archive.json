@@ -1,8 +1,26 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-27T05:09:48.676Z",
+  "lastUpdated": "2026-12-27T12:55:51.742Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "0f077b391fe92eab62e35b7a190a832f",
+      "tag": "NEWS",
+      "slug": "krillion-publica-respuestas-one-in-a-krillion-para-el-26-de-diciembre-de-2026",
+      "url": "https://www.godzgames.com/noticias/krillion-publica-respuestas-one-in-a-krillion-para-el-26-de-diciembre-de-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798348183332_219.jpg",
+      "link": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-26-2026",
+      "en": {
+        "title": "Krillion releases \"One in a Krillion\" answers for December 26, 2026",
+        "description": "Krillion, a daily online game that asks players to submit the rarest possible response to a series of prompts, has posted the official \"One in a Kr...",
+        "fullContent": "Krillion, a daily online game that asks players to submit the rarest possible response to a series of prompts, has posted the official \"One in a Krillion\" answers for December 26, 2026. The game structures each session as a \"dive,\" where the rarity of each submitted answer determines the depth achieved; players' depths are then compared with those of other participants.\nThe platform also offers alternative modes, including an endless run and a multiplayer version called Puffer Party. Answers are sourced from multiple online databases and are occasionally reviewed manually to confirm their rarity, according to information on the Krillion website.\nThe game’s creator, identified on the site as a 23‑year‑old American computer‑science graduate using the pseudonym \"kp,\" disclosed this detail to address instances of impersonation and to clarify attribution after automated services incorrectly linked a Krillion clone to the original author."
+      },
+      "es": {
+        "title": "Krillion publica respuestas \"One in a Krillion\" para el 26 de diciembre de 2026",
+        "description": "Krillion, juego en línea que propone a los usuarios ofrecer la respuesta más rara posible a una serie de preguntas, ha publicado las respuestas ofi...",
+        "fullContent": "Krillion, juego en línea que propone a los usuarios ofrecer la respuesta más rara posible a una serie de preguntas, ha publicado las respuestas oficiales \"One in a Krillion\" correspondientes al 26 de diciembre de 2026. Cada partida se denomina \"inmersión\" y la rareza de las respuestas determina la profundidad alcanzada; al finalizar, la profundidad de cada jugador se compara con la de los demás participantes.\nEl sitio también incluye variantes, como un modo de juego infinito y una versión multijugador denominada Puffer Party. Las respuestas se extraen de diversas fuentes en línea y, en algunos casos, se revisan manualmente para confirmar su rareza, según indica la página oficial de Krillion.\nEl creador del juego se presenta en la web como un graduado estadounidense de 23 años en ciencias de la computación bajo el seudónimo \"kp\". Compartió estos datos para contrarrestar suplantaciones de identidad y aclarar la autoría después de que servicios automáticos relacionaran erróneamente a un clon del juego con su creador."
+      }
+    },
     {
       "id": "b399a3066df3be14e6650d7397d851cd",
       "tag": "NEWS",
