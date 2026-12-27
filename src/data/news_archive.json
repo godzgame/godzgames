@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-26T21:35:58.099Z",
+  "lastUpdated": "2026-12-27T05:09:48.676Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "b399a3066df3be14e6650d7397d851cd",
+      "tag": "NEWS",
+      "slug": "2026-registra-aumento-de-lanzamientos-de-videojuegos-y-adaptaciones-en-pantalla",
+      "url": "https://www.godzgames.com/noticias/2026-registra-aumento-de-lanzamientos-de-videojuegos-y-adaptaciones-en-pantalla/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798320949284_684.jpg",
+      "link": "https://gizmodo.com/2026-is-the-year-video-games-were-the-world-2000853469",
+      "en": {
+        "title": "2026 sees surge in video game releases and screen adaptations",
+        "description": "2026 featured several high‑profile video game releases, notably Grand Theft Auto VI from Rockstar Games, which generated significant public interes...",
+        "fullContent": "2026 featured several high‑profile video game releases, notably Grand Theft Auto VI from Rockstar Games, which generated significant public interest. Throughout the year, each month included at least one video game adaptation released for film or television. Adaptations released during the period included Mortal Kombat II, Cyberpunk: Edgerunners II, indie titles such as Iron Lung and The Mortuary Assistant, and a Super Mario Galaxy movie. A Resident Evil film directed by Zach Cregger starred Austin Abrams and followed Cregger’s 2025 film Weapons.\n\nStreaming platforms also launched series based on video games. Cyberpunk: Edgerunners II was among the most watched, while additional series covered Suikoden II and Paramount+ adaptations of Among Us and Golden Axe. The anime Young Ladies Don’t Play Fighting Games, which references Street Fighter 6 and continues from a live‑action Street Fighter V series, focuses on the impact of fighting games on its characters."
+      },
+      "es": {
+        "title": "2026 registra aumento de lanzamientos de videojuegos y adaptaciones en pantalla",
+        "description": "2026 incluyó varios lanzamientos de videojuegos de gran relevancia, entre ellos Grand Theft Auto VI de Rockstar Games, que generó un notable interé...",
+        "fullContent": "2026 incluyó varios lanzamientos de videojuegos de gran relevancia, entre ellos Grand Theft Auto VI de Rockstar Games, que generó un notable interés público. Durante todo el año, cada mes contó con al menos una adaptación de videojuego estrenada en cine o televisión. Entre las adaptaciones se encuentran Mortal Kombat II, Cyberpunk: Edgerunners II, títulos indie como Iron Lung y The Mortuary Assistant, y una película basada en Super Mario Galaxy. Una película de Resident Evil dirigida por Zach Cregger tuvo a Austin Abrams como protagonista y siguió a la película Weapons de 2025.\n\nLas plataformas de streaming también lanzaron series basadas en videojuegos. Cyberpunk: Edgerunners II se ubicó entre las más vistas, mientras que otras series abordaron Suikoden II y adaptaciones de Among Us y Golden Axe en Paramount+. El anime Young Ladies Don’t Play Fighting Games, que hace referencia a Street Fighter 6 y continúa una serie de acción real basada en Street Fighter V, se centra en el impacto de los juegos de lucha sobre sus personajes."
+      }
+    },
+    {
+      "id": "247a1b213734089428b062591d738c86",
+      "tag": "NEWS",
+      "slug": "biblioteca-publica-de-denver-prestara-juegos-de-nintendo-switch-a-partir-del-4-de-enero-de-2027",
+      "url": "https://www.godzgames.com/noticias/biblioteca-publica-de-denver-prestara-juegos-de-nintendo-switch-a-partir-del-4-de-enero-de-2027/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798320953913_966.jpg",
+      "link": "https://www.yahoo.com/news/articles/denver-public-library-begin-lending-191836184.html",
+      "en": {
+        "title": "Denver Public Library to lend Nintendo Switch games starting Jan. 4, 2027",
+        "description": "The Denver Public Library will begin offering physical Nintendo Switch and Nintendo Switch 2 games for loan through its Library of Things program o...",
+        "fullContent": "The Denver Public Library will begin offering physical Nintendo Switch and Nintendo Switch 2 games for loan through its Library of Things program on Jan. 4, 2027. The service will be provided at no cost to patrons who hold a permanent Denver Public Library card.\n\nThe initial collection will comprise 125 titles that span a variety of ages and interests. Cardholders will be able to place holds online and pick up the games at the branch of their choice."
+      },
+      "es": {
+        "title": "Biblioteca Pública de Denver prestará juegos de Nintendo Switch a partir del 4 de enero de 2027",
+        "description": "La Biblioteca Pública de Denver comenzará a ofrecer juegos físicos para Nintendo Switch y Nintendo Switch 2 en préstamo a través de su programa Lib...",
+        "fullContent": "La Biblioteca Pública de Denver comenzará a ofrecer juegos físicos para Nintendo Switch y Nintendo Switch 2 en préstamo a través de su programa Library of Things a partir del 4 de enero de 2027. El servicio será gratuito para los usuarios que cuenten con una credencial permanente de la biblioteca.\n\nLa colección inicial incluirá 125 títulos que cubren diferentes edades e intereses. Los titulares de la credencial podrán reservar los juegos en línea y retirarlos en la sucursal que prefieran."
+      }
+    },
+    {
+      "id": "2176f3a259804fefd1103b4508cae997",
+      "tag": "NEWS",
+      "slug": "nintendo-life-anuncia-los-premios-alternativos-de-juegos-2026-para-switch",
+      "url": "https://www.godzgames.com/noticias/nintendo-life-anuncia-los-premios-alternativos-de-juegos-2026-para-switch/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798320958028_436.jpg",
+      "link": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
+      "en": {
+        "title": "Nintendo Life Announces Alternative Game Awards 2026 for Switch",
+        "description": "Nintendo Life released its Alternative Game Awards 2026, a round‑up of awards for Nintendo Switch titles. The edition is slimmer than previous year...",
+        "fullContent": "Nintendo Life released its Alternative Game Awards 2026, a round‑up of awards for Nintendo Switch titles. The edition is slimmer than previous years and was published on Boxing Day.\n\nThe article states that Mario Tennis Fever is described as a good video game and lists the runner‑up titles as Mario Wonder Unwieldy Title Edition and Bellabel Park. It also mentions competition from other releases, including The Legend of Zelda: Tears of the Kingdom, replays of the 1998 original Ocarina of Time, and the Switch 2 edition of Animal Crossing.\n\nThe piece notes that the year featured a large number of releases, specifically 35 Final Fantasy titles, 72 Resident Evil titles, a Fire Emblem title with 3000 hours of content, an Ocarina of Time, a GTA title, and a Rhythm Heaven title."
+      },
+      "es": {
+        "title": "Nintendo Life anuncia los Premios Alternativos de Juegos 2026 para Switch",
+        "description": "Nintendo Life publicó sus Premios Alternativos de Juegos 2026, un resumen de reconocimientos para títulos de Nintendo Switch. Esta edición es más r...",
+        "fullContent": "Nintendo Life publicó sus Premios Alternativos de Juegos 2026, un resumen de reconocimientos para títulos de Nintendo Switch. Esta edición es más reducida que en años anteriores y se difundió el día de Boxing Day.\n\nEl artículo indica que Mario Tennis Fever se describe como un buen videojuego y enumera como finalistas a Mario Wonder Unwieldy Title Edition y Bellabel Park. También menciona la competencia de otros lanzamientos, entre ellos The Legend of Zelda: Tears of the Kingdom, repeticiones del Ocarina of Time original de 1998 y la edición Switch 2 de Animal Crossing.\n\nSe señala que el año incluyó una gran cantidad de lanzamientos, concretamente 35 títulos de Final Fantasy, 72 de Resident Evil, un título de Fire Emblem con 3000 horas de contenido, un Ocarina of Time, un título de GTA y un título de Rhythm Heaven."
+      }
+    },
     {
       "id": "5bfb461b1f8a128faba863e8a0738d38",
       "tag": "NEWS",
