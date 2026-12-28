@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-28T05:41:39.686Z",
+  "lastUpdated": "2026-12-28T16:00:48.740Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "a3344d0f5f2bcf53e2d70cd61c154698",
+      "tag": "NEWS",
+      "slug": "juegos-similares-a-pokemon-pokopia-de-nintendo-switch",
+      "url": "https://www.godzgames.com/noticias/juegos-similares-a-pokemon-pokopia-de-nintendo-switch/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798436494226_489.jpg",
+      "link": "https://www.svg.com/2352172/best-video-games-like-pokemon-pokopia/",
+      "en": {
+        "title": "Games Similar to Nintendo Switch's Pokémon Pokopia",
+        "description": "Nintendo Switch 2 released a simulation spin‑off titled \"Pokémon Pokopia\" in 2026. The game follows a Ditto that assumes a human form in a post‑apo...",
+        "fullContent": "Nintendo Switch 2 released a simulation spin‑off titled \"Pokémon Pokopia\" in 2026. The game follows a Ditto that assumes a human form in a post‑apocalyptic version of the Kanto region, where it constructs various environments to accommodate returning Pokémon. The title expands the range of gameplay possibilities for the Pokémon franchise by focusing on community building and environment design.\n\nOne title with comparable mechanics is \"Dragon Quest Builders 2,\" launched in 2018. Set after the events of \"Dragon Quest II\" (1987), the game blends action‑RPG elements with base‑building and includes both a single‑player mode and a four‑player online cooperative mode that allows players to visit each other's realms. The 2018 release refines crafting and building systems introduced in its 2016 predecessor and incorporates the series' creature roster.\n\nBoth games involve players designing and renovating in‑game communities populated by stylized characters, providing experiences that combine construction, exploration, and interaction with a diverse bestiary."
+      },
+      "es": {
+        "title": "Juegos similares a Pokémon Pokopia de Nintendo Switch",
+        "description": "Nintendo Switch 2 lanzó en 2026 el spin‑off de simulación \"Pokémon Pokopia\". En él, un Ditto adopta forma humana en una versión post‑apocalíptica d...",
+        "fullContent": "Nintendo Switch 2 lanzó en 2026 el spin‑off de simulación \"Pokémon Pokopia\". En él, un Ditto adopta forma humana en una versión post‑apocalíptica de la región de Kanto y construye distintos entornos para que los Pokémon regresen al área. El título amplía las posibilidades de juego de la franquicia Pokémon al centrarse en la construcción de comunidades y el diseño de ambientes.\n\nUn juego con mecánicas comparables es \"Dragon Quest Builders 2\", publicado en 2018. Ambientado después de los sucesos de \"Dragon Quest II\" (1987), combina elementos de acción‑RPG con la construcción de bases y ofrece un modo para un jugador y un modo cooperativo en línea para hasta cuatro personas, que permite visitar los reinos de otros jugadores. La entrega de 2018 mejora los sistemas de elaboración y construcción introducidos en su predecesor de 2016 e incluye la variedad de criaturas de la serie.\n\nAmbos títulos presentan a los jugadores la tarea de diseñar y renovar comunidades dentro del juego, pobladas por personajes de estilo caricaturesco, ofreciendo experiencias que integran construcción, exploración e interacción con una amplia gama de criaturas."
+      }
+    },
+    {
+      "id": "aa5d3f83b551e32876d7919e45c27c7f",
+      "tag": "NEWS",
+      "slug": "michael-jai-white-declara-que-no-ha-jugado-gta-6-ni-marvels-midnight-suns-pese-a-prestar-su-voz",
+      "url": "https://www.godzgames.com/noticias/michael-jai-white-declara-que-no-ha-jugado-gta-6-ni-marvels-midnight-suns-pese-a-prestar-su-voz/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798436499627_734.jpg",
+      "link": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/michael-jai-white-gta-6",
+      "en": {
+        "title": "Michael Jai White Says He Has Not Played GTA 6 or Marvel’s Midnight Suns Despite Voicing Characters",
+        "description": "Actor Michael Jai White, who spent more than three years providing the voice for Kordell Grant in Rockstar Games' upcoming Grand Theft Auto VI, tol...",
+        "fullContent": "Actor Michael Jai White, who spent more than three years providing the voice for Kordell Grant in Rockstar Games' upcoming Grand Theft Auto VI, told VladTV on December 18 that he has not played a minute of the finished game. He described his lack of interest in playing video games as an adult, stating that gaming is not something he feels drawn to.\n\nWhite also mentioned his work on Marvel's Midnight Suns, where he voiced the character Blade and spent over two years on the project without playing the final product. He explained that, for him, playing video games feels like a waste of time because he has other priorities, and he clarified that he is not passing judgment on other gamers, noting that he does not see a personal benefit in playing."
+      },
+      "es": {
+        "title": "Michael Jai White declara que no ha jugado GTA 6 ni Marvel’s Midnight Suns pese a prestar su voz",
+        "description": "El actor Michael Jai White, quien dedicó más de tres años a la interpretación de voz del personaje Kordell Grant en Grand Theft Auto VI de Rockstar...",
+        "fullContent": "El actor Michael Jai White, quien dedicó más de tres años a la interpretación de voz del personaje Kordell Grant en Grand Theft Auto VI de Rockstar Games, comentó en una entrevista con VladTV el 18 de diciembre que no ha jugado ni un minuto del juego finalizado. Señaló que no siente interés por los videojuegos como adulto y que no forma parte de sus actividades.\n\nWhite también habló sobre su participación en Marvel's Midnight Suns, donde dio voz al personaje Blade y trabajó durante más de dos años en el proyecto sin probar el producto terminado. Explicó que, para él, jugar videojuegos representa una pérdida de tiempo porque tiene otras ocupaciones, y aclaró que no está juzgando a los jugadores, simplemente no percibe un beneficio personal al jugar."
+      }
+    },
     {
       "id": "a0f11ec6aa7ea2ca71ad68939b04139d",
       "tag": "NEWS",

@@ -1,40 +1,76 @@
 {
-  "updatedAt": 1798436499691,
+  "updatedAt": 1798473648754,
   "articles": [
     {
-      "id": "e17708749fad5a758afa73051e4b0d4d",
+      "id": "8606d957cd8a836f18f19776ea4217a8",
       "tag": "NEWS",
-      "slug": "revista-impresa-de-videojuegos-continue-publica-su-primer-numero-tras-recaudar-100000-en-crowdfunding",
-      "url": "https://www.godzgames.com/noticias/revista-impresa-de-videojuegos-continue-publica-su-primer-numero-tras-recaudar-100000-en-crowdfunding/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798436484032_426.jpg",
-      "link": "https://www.abc.net.au/news/2026-12-27/video-game-journalism-crowd-funded-magazine-online-publications/107503936",
+      "slug": "el-actor-michael-jai-white-dice-que-no-juega-videojuegos-y-los-considera-tiempo-perdido",
+      "url": "https://www.godzgames.com/noticias/el-actor-michael-jai-white-dice-que-no-juega-videojuegos-y-los-considera-tiempo-perdido/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798473637092_865.jpg",
+      "link": "https://kotaku.com/grand-theft-auto-6-gta6-kordell-voice-actor-michael-jai-white-2001014165",
       "en": {
-        "title": "Print-only video game magazine Continue launches first issue after $100,000 crowdfunding",
-        "description": "The inaugural issue of Continue Magazine was released in September 2026 following a crowdfunding campaign that collected more than $100,000. The co...",
-        "fullContent": "The inaugural issue of Continue Magazine was released in September 2026 following a crowdfunding campaign that collected more than $100,000. The cover artwork was created by Jack Kirby Crosby, as reported by ABC News.\n\nMark Serrels, a journalist who covers technology, culture, consumer affairs and video games, stated that the project aims to produce a \"preserved artefact.\" Together with co‑founder Jackson Ryan, a science journalist who focuses on science integrity and research misconduct, Serrels launched the print‑only independent video game magazine Continue in 2026."
+        "title": "Actor Michael Jai White says he does not play video games, calls them wasted time",
+        "description": "Michael Jai White, who is credited with the role of Kordell in Grand Theft Auto VI, spoke with Vlad TV about his participation in the project. Whit...",
+        "fullContent": "Michael Jai White, who is credited with the role of Kordell in Grand Theft Auto VI, spoke with Vlad TV about his participation in the project. White is known for his performances in films such as Spawn and The Dark Knight, and he also provides the voice for the character Blade in Marvel’s Midnight Suns.\n\nDuring the interview, White was asked whether he had played Grand Theft Auto VI. He responded that he has no interest in playing video games and described the activity as “wasted time” for him as an adult. He also stated that he has not played Marvel’s Midnight Suns, despite his involvement in the title, and clarified that his comments were not intended to judge other people’s habits."
       },
       "es": {
-        "title": "Revista impresa de videojuegos Continue publica su primer número tras recaudar $100,000 en crowdfunding",
-        "description": "El primer número de Continue Magazine salió a la venta en septiembre de 2026 después de que una campaña de crowdfunding recaudara más de $100,000. ...",
-        "fullContent": "El primer número de Continue Magazine salió a la venta en septiembre de 2026 después de que una campaña de crowdfunding recaudara más de $100,000. La ilustración de portada fue realizada por Jack Kirby Crosby, según informó ABC News.\n\nMark Serrels, periodista especializado en tecnología, cultura, asuntos de consumo y videojuegos, explicó que el proyecto busca crear un \"artefacto preservado\". En 2026, Serrels y su cofundador Jackson Ryan, periodista científico centrado en la integridad de la ciencia y la mala conducta investigativa, lanzaron la revista independiente de videojuegos en formato exclusivamente impreso titulada Continue."
+        "title": "El actor Michael Jai White dice que no juega videojuegos y los considera tiempo perdido",
+        "description": "Michael Jai White, quien interpreta a Kordell en Grand Theft Auto VI, habló con Vlad TV sobre su participación en el proyecto. White es conocido po...",
+        "fullContent": "Michael Jai White, quien interpreta a Kordell en Grand Theft Auto VI, habló con Vlad TV sobre su participación en el proyecto. White es conocido por sus papeles en películas como Spawn y The Dark Knight, y también presta su voz al personaje Blade en Marvel’s Midnight Suns.\n\nEn la entrevista, cuando le preguntaron si había jugado Grand Theft Auto VI, respondió que no tiene interés en jugar videojuegos y describió esa actividad como \"tiempo perdido\" para él como adulto. Añadió que tampoco ha jugado a Marvel’s Midnight Suns, a pesar de su participación en el título, y señaló que sus comentarios no pretenden juzgar los hábitos de otras personas."
       }
     },
     {
       "id": "b399a3066df3be14e6650d7397d851cd",
       "tag": "NEWS",
-      "slug": "2026-registra-un-aumento-de-lanzamientos-y-adaptaciones-de-videojuegos",
-      "url": "https://www.godzgames.com/noticias/2026-registra-un-aumento-de-lanzamientos-y-adaptaciones-de-videojuegos/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798436489958_887.jpg",
+      "slug": "2026-presenta-gran-numero-de-videojuegos-y-multiples-adaptaciones-en-pantalla",
+      "url": "https://www.godzgames.com/noticias/2026-presenta-gran-numero-de-videojuegos-y-multiples-adaptaciones-en-pantalla/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798473639321_104.jpg",
       "link": "https://gizmodo.com/2026-is-the-year-video-games-were-the-world-2000853469",
       "en": {
-        "title": "2026 Marks a Surge in Video Game Releases and Adaptations",
-        "description": "The year 2026 has seen a high volume of notable video game releases, including the launch of Grand Theft Auto VI by Rockstar Games, which has been ...",
-        "fullContent": "The year 2026 has seen a high volume of notable video game releases, including the launch of Grand Theft Auto VI by Rockstar Games, which has been a focal point of industry discussion. In addition to major titles, several other games have achieved significant commercial and critical attention throughout the year.\n\nFrom January to the present, every month has featured at least one video game adaptation released on film or television. Adaptations based on established franchises include Mortal Kombat II and Cyberpunk: Edgerunners II, while indie titles such as Iron Lung and The Mortuary Assistant have also been adapted. The Super Mario Galaxy Movie recorded the highest box‑office earnings among the adaptations, and a Resident Evil film directed by Zach Cregger, starring Austin Abrams, followed the 2025 release Weapons.\n\nStreaming platforms have also produced series related to video games. Cyberpunk: Edgerunners II has been the most prominent series, complemented by adaptations of Suikoden II, Among Us, and Golden Axe on Paramount+. An anime titled Young Ladies Don’t Play Fighting Games, produced by Diomedéa, incorporates elements from Street Fighter 6 and continues the storyline established in the live‑action Street Fighter V series."
+        "title": "2026 sees extensive video game releases and numerous screen adaptations",
+        "description": "The year 2026 has been marked by a high volume of video game releases, highlighted by the launch of Grand Theft Auto VI from Rockstar. Throughout t...",
+        "fullContent": "The year 2026 has been marked by a high volume of video game releases, highlighted by the launch of Grand Theft Auto VI from Rockstar. Throughout the year, each month featured at least one adaptation of a video game for film or television. Adaptations based on well‑known titles included Mortal Kombat II and Cyberpunk: Edgerunners II, while indie games such as Iron Lung and The Mortuary Assistant also received screen versions. The Super Mario Galaxy Movie reported the highest box‑office earnings among the adaptations, and a Resident Evil film directed by Zach Cregger starred Austin Abrams, building on the 2025 release Weapons.\n\nOn streaming platforms, several series continued the trend of game‑based content. Cyberpunk: Edgerunners II was the most prominent, accompanied by adaptations of Suikoden II, and new shows on Paramount+ based on Among Us and Golden Axe. An anime titled Young Ladies Don’t Play Fighting Games, produced by Diomedéa, incorporated Street Fighter 6 and referenced a previous live‑action series that used Street Fighter V. The series portrayed the influence of fighting games on its characters, Aya and Mio, and addressed themes related to player experience. The article also references Grand Theft Auto without further detail."
       },
       "es": {
-        "title": "2026 registra un aumento de lanzamientos y adaptaciones de videojuegos",
-        "description": "El año 2026 ha presentado un elevado número de lanzamientos de videojuegos destacados, entre los que se incluye Grand Theft Auto VI de Rockstar Gam...",
-        "fullContent": "El año 2026 ha presentado un elevado número de lanzamientos de videojuegos destacados, entre los que se incluye Grand Theft Auto VI de Rockstar Games, que ha sido objeto de amplio debate en la industria. Además de los títulos principales, varios juegos han obtenido una notable atención comercial y crítica a lo largo del año.\n\nDesde enero hasta la fecha, cada mes ha contado con al menos una adaptación de videojuego en cine o televisión. Entre las adaptaciones de franquicias consolidadas se encuentran Mortal Kombat II y Cyberpunk: Edgerunners II, mientras que títulos indie como Iron Lung y The Mortuary Assistant también han sido adaptados. La película de Super Mario Galaxy registró los mayores ingresos de taquilla entre las adaptaciones, y una película de Resident Evil dirigida por Zach Cregger, con Austin Abrams como protagonista, siguió al estreno de Weapons en 2025.\n\nLas plataformas de streaming también han difundido series vinculadas a videojuegos. Cyberpunk: Edgerunners II ha sido la serie más destacada, acompañada de adaptaciones de Suikoden II, Among Us y Golden Axe en Paramount+. Un anime titulado Young Ladies Don’t Play Fighting Games, producido por Diomedéa, incorpora elementos de Street Fighter 6 y continúa la historia iniciada en la serie de acción en vivo de Street Fighter V."
+        "title": "2026 presenta gran número de videojuegos y múltiples adaptaciones en pantalla",
+        "description": "El año 2026 se ha caracterizado por una elevada cantidad de lanzamientos de videojuegos, entre los que destaca Grand Theft Auto VI de Rockstar. Des...",
+        "fullContent": "El año 2026 se ha caracterizado por una elevada cantidad de lanzamientos de videojuegos, entre los que destaca Grand Theft Auto VI de Rockstar. Desde enero hasta la fecha, cada mes contó con al menos una adaptación de un videojuego para cine o televisión. Entre las adaptaciones basadas en títulos conocidos se encuentran Mortal Kombat II y Cyberpunk: Edgerunners II, mientras que juegos indie como Iron Lung y The Mortuary Assistant también fueron llevados a la pantalla. La película de Super Mario Galaxy fue la que obtuvo mayores ingresos de taquilla, y una película de Resident Evil dirigida por Zach Cregger contó con la actuación de Austin Abrams, continuando la historia iniciada en Weapons (2025).\n\nEn plataformas de streaming, varias series siguieron la tendencia de contenido basado en videojuegos. Cyberpunk: Edgerunners II fue la más destacada, acompañada de adaptaciones de Suikoden II y nuevos programas en Paramount+ basados en Among Us y Golden Axe. Un anime titulado Young Ladies Don’t Play Fighting Games, producido por Diomedéa, incorporó Street Fighter 6 y hace referencia a una serie live‑action previa que utilizó Street Fighter V. La serie muestra la influencia de los juegos de lucha en sus personajes, Aya y Mio, y aborda aspectos relacionados con la experiencia del jugador. El texto también menciona a Grand Theft Auto sin proporcionar información adicional."
+      }
+    },
+    {
+      "id": "d7029a3635d176008d779fef1e1a17ad",
+      "tag": "NEWS",
+      "slug": "seis-videojuegos-con-elementos-de-cambio-climatico",
+      "url": "https://www.godzgames.com/noticias/seis-videojuegos-con-elementos-de-cambio-climatico/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798473641671_591.jpg",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/six-video-games-that-let-you-play-through-a-changing-climate",
+      "en": {
+        "title": "Six Video Games Featuring Climate Change Elements",
+        "description": "The article highlights six video games that incorporate climate‑related themes, beginning with the remastered version of The Legend of Zelda: Ocari...",
+        "fullContent": "The article highlights six video games that incorporate climate‑related themes, beginning with the remastered version of The Legend of Zelda: Ocarina of Time, which presents magical landscapes shrouded in mist. It notes that video games have traditionally offered an escape from everyday life, but recent titles increasingly portray environmental crises and extreme weather events.\n\nExamples cited include Grand Theft Auto VI, where a player can assume the role of a muscular criminal, and the game Future? No Thanks!, which features a grumpy elder in a utopian setting. In both cases, the changing climate serves as more than a visual backdrop.\n\nThe piece also points out that advances in computer graphics and weather simulation allow developers to render extreme weather with greater realism and to embed environmental topics such as conservation and plastic pollution into both narrative and gameplay."
+      },
+      "es": {
+        "title": "Seis Videojuegos con Elementos de Cambio Climático",
+        "description": "El artículo menciona seis videojuegos que incluyen temáticas relacionadas con el clima, comenzando por la versión remasterizada de The Legend of Ze...",
+        "fullContent": "El artículo menciona seis videojuegos que incluyen temáticas relacionadas con el clima, comenzando por la versión remasterizada de The Legend of Zelda: Ocarina of Time, la cual muestra paisajes mágicos cubiertos de niebla. Señala que los videojuegos han ofrecido tradicionalmente una forma de escape de la vida cotidiana, pero que títulos recientes representan cada vez más crisis medioambientales y fenómenos meteorológicos extremos.\n\nSe citan como ejemplos Grand Theft Auto VI, donde el jugador controla a un criminal musculoso, y Future? No Thanks!, que presenta a un anciano gruñón en un entorno utópico. En ambos casos, el clima cambiante funciona como algo más que un simple telón de fondo.\n\nEl texto también indica que los avances en gráficos por computadora y simulación meteorológica permiten a los desarrolladores reproducir eventos climáticos extremos con mayor realismo, e integrar temáticas medioambientales como la conservación y la contaminación por plástico en la narrativa y la jugabilidad."
+      }
+    },
+    {
+      "id": "9daf45f74fda5a028e56a0ad9f91e4fe",
+      "tag": "NEWS",
+      "slug": "estudiantes-de-byu-investigan-la-relacion-entre-fe-y-diseno-de-videojuegos",
+      "url": "https://www.godzgames.com/noticias/estudiantes-de-byu-investigan-la-relacion-entre-fe-y-diseno-de-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798473645577_166.jpg",
+      "link": "https://www.sltrib.com/religion/2026/12/27/how-do-faith-video-games-connect/",
+      "en": {
+        "title": "BYU students explore connection between faith and video game design",
+        "description": "Game-design student Duncan Lewis at Brigham Young University reports that playing video games is part of his coursework, alongside reading scriptur...",
+        "fullContent": "Game-design student Duncan Lewis at Brigham Young University reports that playing video games is part of his coursework, alongside reading scriptures at the university affiliated with The Church of Jesus Christ of Latter-day Saints. Lewis is enrolled in BYU’s Center for Animation program, where he studies the technical and artistic aspects of game creation.\n\nLewis said he values the creativity and world‑building elements found in many games, describing the experience as one that allows players to feel part of the created environment. He is currently developing his own games and notes that the resources at BYU enable him to incorporate his religious perspective into his digital projects."
+      },
+      "es": {
+        "title": "Estudiantes de BYU investigan la relación entre fe y diseño de videojuegos",
+        "description": "El estudiante de diseño de videojuegos Duncan Lewis, de la Universidad Brigham Young, indica que jugar videojuegos forma parte de sus tareas académ...",
+        "fullContent": "El estudiante de diseño de videojuegos Duncan Lewis, de la Universidad Brigham Young, indica que jugar videojuegos forma parte de sus tareas académicas, al igual que la lectura de escrituras en la institución vinculada a La Iglesia de Jesucristo de los Santos de los Últimos Días. Lewis está inscrito en el Centro de Animación de BYU, donde estudia los aspectos técnicos y artísticos de la creación de juegos.\n\nLewis comentó que aprecia la creatividad y la construcción de mundos presentes en muchos juegos, describiendo la experiencia como una que permite a los jugadores sentirse parte del entorno creado. Actualmente está desarrollando sus propios juegos y señala que los recursos de BYU le permiten integrar su perspectiva religiosa en sus proyectos digitales."
       }
     },
     {
@@ -42,53 +78,17 @@
       "tag": "NEWS",
       "slug": "ars-technica-presenta-los-mejores-videojuegos-de-2026",
       "url": "https://www.godzgames.com/noticias/ars-technica-presenta-los-mejores-videojuegos-de-2026/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798436492429_794.jpg",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798473648663_932.jpg",
       "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
       "en": {
-        "title": "Ars Technica lists top video games of 2026",
-        "description": "Ars Technica published a list of the most notable video games released in 2026. The list includes Grand Theft Auto VI, which arrived after a 13‑yea...",
-        "fullContent": "Ars Technica published a list of the most notable video games released in 2026. The list includes Grand Theft Auto VI, which arrived after a 13‑year interval from its predecessor and after several publicly announced delays. The release is described as a cultural phenomenon and was expected to be part of the selection.\n\nThe remaining entries span a wide range of budgets and genres, featuring big‑budget remakes and sequels, a title that follows the Souls‑like formula, an experiment in multiplayer communication, a game built around numerical progression, a narrative focused on library research, a match‑three title that expands its genre conventions, and a Star Wars‑themed game that does not include lightsabers. The article notes concerns within the industry regarding AI‑generated content, memory shortages, and the persistence of long‑term games, while observing that the chosen titles illustrate new concepts and adaptations of established ideas.\n\nAce Combat 8 is highlighted as a continuation of the series, centered on aerial combat with fighter jets, missiles and bombs. The game combines arcade‑style action with a measured level of flight simulation, and it is presented as accessible to both series veterans and new players."
+        "title": "Ars Technica Lists Top Video Games of 2026",
+        "description": "Grand Theft Auto VI was released in 2026 after a 13‑year interval since its predecessor, following several public delays and a release schedule tha...",
+        "fullContent": "Grand Theft Auto VI was released in 2026 after a 13‑year interval since its predecessor, following several public delays and a release schedule that coincided with other major titles. Its launch generated significant attention and secured a place on the publication’s list of the year’s top games.\n\nThe remainder of the list includes a variety of titles spanning different development budgets and design approaches, such as big‑budget remakes and sequels, a game described as a Souls‑like, a project exploring multiplayer communication, a title comparable to Balatro’s number‑increment mechanic, a narrative focused on library research, a match‑three game noted for extending its genre conventions, and a Star Wars‑themed game that does not feature lightsabers.\n\nThe article also references ongoing industry concerns about artificial‑intelligence generated content, memory limitations, and the persistence of “forever games,” while noting that the games highlighted demonstrate ongoing innovation. Ace Combat 8 is presented as a combat flight game featuring fighter jets, missiles, and bombs, with a level of simulation intended to be accessible to new players."
       },
       "es": {
         "title": "Ars Technica presenta los mejores videojuegos de 2026",
-        "description": "Ars Technica publicó una lista de los videojuegos más destacados del 2026. En ella se incluye Grand Theft Auto VI, que salió tras un intervalo de 1...",
-        "fullContent": "Ars Technica publicó una lista de los videojuegos más destacados del 2026. En ella se incluye Grand Theft Auto VI, que salió tras un intervalo de 13 años desde su predecesor y después de varios retrasos anunciados públicamente. El lanzamiento se describe como un fenómeno cultural y se consideró una inclusión previsible.\n\nEl resto de los títulos abarca una amplia variedad de presupuestos y géneros, con remakes y secuelas de gran presupuesto, un juego que sigue la fórmula Souls‑like, una propuesta centrada en la comunicación multijugador, un título basado en la progresión numérica, una historia enfocada en la investigación en una biblioteca, un juego de emparejar tres piezas que amplía las convenciones de su género y un juego ambientado en el universo de Star Wars que no incluye sables de luz. El artículo menciona preocupaciones en la industria relacionadas con contenido generado por IA, escasez de memoria y la persistencia de juegos de larga duración, al tiempo que señala que los juegos seleccionados demuestran conceptos nuevos y adaptaciones de ideas ya establecidas.\n\nAce Combat 8 se destaca como una continuación de la serie, centrada en combates aéreos con aviones de combate, misiles y bombas. El juego combina acción estilo arcade con un nivel moderado de simulación de vuelo, y se presenta como accesible tanto para jugadores veteranos de la saga como para nuevos usuarios."
-      }
-    },
-    {
-      "id": "a3344d0f5f2bcf53e2d70cd61c154698",
-      "tag": "NEWS",
-      "slug": "juegos-similares-a-pokemon-pokopia-de-nintendo-switch",
-      "url": "https://www.godzgames.com/noticias/juegos-similares-a-pokemon-pokopia-de-nintendo-switch/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798436494226_489.jpg",
-      "link": "https://www.svg.com/2352172/best-video-games-like-pokemon-pokopia/",
-      "en": {
-        "title": "Games Similar to Nintendo Switch's Pokémon Pokopia",
-        "description": "Nintendo Switch 2 released a simulation spin‑off titled \"Pokémon Pokopia\" in 2026. The game follows a Ditto that assumes a human form in a post‑apo...",
-        "fullContent": "Nintendo Switch 2 released a simulation spin‑off titled \"Pokémon Pokopia\" in 2026. The game follows a Ditto that assumes a human form in a post‑apocalyptic version of the Kanto region, where it constructs various environments to accommodate returning Pokémon. The title expands the range of gameplay possibilities for the Pokémon franchise by focusing on community building and environment design.\n\nOne title with comparable mechanics is \"Dragon Quest Builders 2,\" launched in 2018. Set after the events of \"Dragon Quest II\" (1987), the game blends action‑RPG elements with base‑building and includes both a single‑player mode and a four‑player online cooperative mode that allows players to visit each other's realms. The 2018 release refines crafting and building systems introduced in its 2016 predecessor and incorporates the series' creature roster.\n\nBoth games involve players designing and renovating in‑game communities populated by stylized characters, providing experiences that combine construction, exploration, and interaction with a diverse bestiary."
-      },
-      "es": {
-        "title": "Juegos similares a Pokémon Pokopia de Nintendo Switch",
-        "description": "Nintendo Switch 2 lanzó en 2026 el spin‑off de simulación \"Pokémon Pokopia\". En él, un Ditto adopta forma humana en una versión post‑apocalíptica d...",
-        "fullContent": "Nintendo Switch 2 lanzó en 2026 el spin‑off de simulación \"Pokémon Pokopia\". En él, un Ditto adopta forma humana en una versión post‑apocalíptica de la región de Kanto y construye distintos entornos para que los Pokémon regresen al área. El título amplía las posibilidades de juego de la franquicia Pokémon al centrarse en la construcción de comunidades y el diseño de ambientes.\n\nUn juego con mecánicas comparables es \"Dragon Quest Builders 2\", publicado en 2018. Ambientado después de los sucesos de \"Dragon Quest II\" (1987), combina elementos de acción‑RPG con la construcción de bases y ofrece un modo para un jugador y un modo cooperativo en línea para hasta cuatro personas, que permite visitar los reinos de otros jugadores. La entrega de 2018 mejora los sistemas de elaboración y construcción introducidos en su predecesor de 2016 e incluye la variedad de criaturas de la serie.\n\nAmbos títulos presentan a los jugadores la tarea de diseñar y renovar comunidades dentro del juego, pobladas por personajes de estilo caricaturesco, ofreciendo experiencias que integran construcción, exploración e interacción con una amplia gama de criaturas."
-      }
-    },
-    {
-      "id": "aa5d3f83b551e32876d7919e45c27c7f",
-      "tag": "NEWS",
-      "slug": "michael-jai-white-declara-que-no-ha-jugado-gta-6-ni-marvels-midnight-suns-pese-a-prestar-su-voz",
-      "url": "https://www.godzgames.com/noticias/michael-jai-white-declara-que-no-ha-jugado-gta-6-ni-marvels-midnight-suns-pese-a-prestar-su-voz/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798436499627_734.jpg",
-      "link": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/michael-jai-white-gta-6",
-      "en": {
-        "title": "Michael Jai White Says He Has Not Played GTA 6 or Marvel’s Midnight Suns Despite Voicing Characters",
-        "description": "Actor Michael Jai White, who spent more than three years providing the voice for Kordell Grant in Rockstar Games' upcoming Grand Theft Auto VI, tol...",
-        "fullContent": "Actor Michael Jai White, who spent more than three years providing the voice for Kordell Grant in Rockstar Games' upcoming Grand Theft Auto VI, told VladTV on December 18 that he has not played a minute of the finished game. He described his lack of interest in playing video games as an adult, stating that gaming is not something he feels drawn to.\n\nWhite also mentioned his work on Marvel's Midnight Suns, where he voiced the character Blade and spent over two years on the project without playing the final product. He explained that, for him, playing video games feels like a waste of time because he has other priorities, and he clarified that he is not passing judgment on other gamers, noting that he does not see a personal benefit in playing."
-      },
-      "es": {
-        "title": "Michael Jai White declara que no ha jugado GTA 6 ni Marvel’s Midnight Suns pese a prestar su voz",
-        "description": "El actor Michael Jai White, quien dedicó más de tres años a la interpretación de voz del personaje Kordell Grant en Grand Theft Auto VI de Rockstar...",
-        "fullContent": "El actor Michael Jai White, quien dedicó más de tres años a la interpretación de voz del personaje Kordell Grant en Grand Theft Auto VI de Rockstar Games, comentó en una entrevista con VladTV el 18 de diciembre que no ha jugado ni un minuto del juego finalizado. Señaló que no siente interés por los videojuegos como adulto y que no forma parte de sus actividades.\n\nWhite también habló sobre su participación en Marvel's Midnight Suns, donde dio voz al personaje Blade y trabajó durante más de dos años en el proyecto sin probar el producto terminado. Explicó que, para él, jugar videojuegos representa una pérdida de tiempo porque tiene otras ocupaciones, y aclaró que no está juzgando a los jugadores, simplemente no percibe un beneficio personal al jugar."
+        "description": "Grand Theft Auto VI se lanzó en 2026 después de un intervalo de 13 años desde su predecesor, tras varios retrasos públicos y una fecha de salida qu...",
+        "fullContent": "Grand Theft Auto VI se lanzó en 2026 después de un intervalo de 13 años desde su predecesor, tras varios retrasos públicos y una fecha de salida que coincidió con otros títulos importantes. Su lanzamiento recibió una amplia atención y aseguró su inclusión en la lista de los mejores juegos del año de la publicación.\n\nEl resto de la lista incluye una variedad de títulos que abarcan diferentes presupuestos de desarrollo y enfoques de diseño, como remakes y secuelas de gran presupuesto, un juego calificado como Souls‑like, un proyecto que explora la comunicación multijugador, un título comparable al mecanismo de incremento numérico de Balatro, una narrativa centrada en la investigación bibliotecaria, un juego de combinación de tres piezas que amplía las convenciones de su género y un juego ambientado en Star Wars que no incluye sables de luz.\n\nEl artículo también menciona preocupaciones actuales de la industria respecto al contenido generado por inteligencia artificial, limitaciones de memoria y la persistencia de los \"juegos eternos\", al tiempo que señala que los juegos destacados demuestran una continua capacidad de innovación. Ace Combat 8 se describe como un juego de combate aéreo con aviones de combate, misiles y bombas, con un nivel de simulación diseñado para ser accesible a los jugadores nuevos."
       }
     }
   ]
