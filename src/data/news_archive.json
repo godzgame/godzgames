@@ -1,8 +1,26 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-28T16:00:48.740Z",
+  "lastUpdated": "2026-12-29T01:39:42.309Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "d7029a3635d176008d779fef1e1a17ad",
+      "tag": "NEWS",
+      "slug": "seis-videojuegos-con-elementos-de-cambio-climatico",
+      "url": "https://www.godzgames.com/noticias/seis-videojuegos-con-elementos-de-cambio-climatico/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798473641671_591.jpg",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/six-video-games-that-let-you-play-through-a-changing-climate",
+      "en": {
+        "title": "Six Video Games Featuring Climate Change Elements",
+        "description": "The article highlights six video games that incorporate climate‑related themes, beginning with the remastered version of The Legend of Zelda: Ocari...",
+        "fullContent": "The article highlights six video games that incorporate climate‑related themes, beginning with the remastered version of The Legend of Zelda: Ocarina of Time, which presents magical landscapes shrouded in mist. It notes that video games have traditionally offered an escape from everyday life, but recent titles increasingly portray environmental crises and extreme weather events.\n\nExamples cited include Grand Theft Auto VI, where a player can assume the role of a muscular criminal, and the game Future? No Thanks!, which features a grumpy elder in a utopian setting. In both cases, the changing climate serves as more than a visual backdrop.\n\nThe piece also points out that advances in computer graphics and weather simulation allow developers to render extreme weather with greater realism and to embed environmental topics such as conservation and plastic pollution into both narrative and gameplay."
+      },
+      "es": {
+        "title": "Seis Videojuegos con Elementos de Cambio Climático",
+        "description": "El artículo menciona seis videojuegos que incluyen temáticas relacionadas con el clima, comenzando por la versión remasterizada de The Legend of Ze...",
+        "fullContent": "El artículo menciona seis videojuegos que incluyen temáticas relacionadas con el clima, comenzando por la versión remasterizada de The Legend of Zelda: Ocarina of Time, la cual muestra paisajes mágicos cubiertos de niebla. Señala que los videojuegos han ofrecido tradicionalmente una forma de escape de la vida cotidiana, pero que títulos recientes representan cada vez más crisis medioambientales y fenómenos meteorológicos extremos.\n\nSe citan como ejemplos Grand Theft Auto VI, donde el jugador controla a un criminal musculoso, y Future? No Thanks!, que presenta a un anciano gruñón en un entorno utópico. En ambos casos, el clima cambiante funciona como algo más que un simple telón de fondo.\n\nEl texto también indica que los avances en gráficos por computadora y simulación meteorológica permiten a los desarrolladores reproducir eventos climáticos extremos con mayor realismo, e integrar temáticas medioambientales como la conservación y la contaminación por plástico en la narrativa y la jugabilidad."
+      }
+    },
     {
       "id": "a3344d0f5f2bcf53e2d70cd61c154698",
       "tag": "NEWS",
