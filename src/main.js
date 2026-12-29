@@ -2530,6 +2530,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   };
 
   const setupAffiliatesTab = () => {
+    if (import.meta.env.DEV) import('./admin-mas-vendidos.js');
     const btn = document.getElementById('admin-generate-affiliates-btn');
     if (!btn) return;
     

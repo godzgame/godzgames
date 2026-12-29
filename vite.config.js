@@ -1,4 +1,5 @@
 import { defineConfig } from 'vite';
+import { herramientasAdminDev } from './vite.admin-dev.js';
 
 // Quita del index.html compilado el contenido del panel de administracion.
 // Solo aplica al compilar; con npm run dev el panel sigue completo.
@@ -26,7 +27,7 @@ const quitarPanelAdmin = () => ({
 });
 
 export default defineConfig({
-  plugins: [quitarPanelAdmin()],
+  plugins: [quitarPanelAdmin(), herramientasAdminDev()],
   build: {
     rollupOptions: {
       output: {
