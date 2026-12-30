@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-30T13:56:03.220Z",
+  "lastUpdated": "2026-12-30T23:27:05.032Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "9e24909eba6ec7e8ef766671f8e6112c",
+      "tag": "NEWS",
+      "slug": "se-analiza-el-papel-de-la-ia-generativa-en-el-desarrollo-de-videojuegos",
+      "url": "https://www.godzgames.com/noticias/se-analiza-el-papel-de-la-ia-generativa-en-el-desarrollo-de-videojuegos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798638958889_866.jpg",
+      "link": "https://www.gamesradar.com/games/this-is-f-king-insane-what-does-generative-ai-mean-for-video-game-development/",
+      "en": {
+        "title": "Generative AI's Role in Video Game Development Explored",
+        "description": "The article notes that when readers purchase through links on the site, an affiliate commission may be earned. It outlines the central question of ...",
+        "fullContent": "The article notes that when readers purchase through links on the site, an affiliate commission may be earned. It outlines the central question of whether a machine can create artwork, animation, code, or other creative components required for a video game more effectively than a person, while acknowledging additional factors such as the environmental impact of AI usage and the legal implications of training models with copyrighted material. The piece raises the question of what constitutes \"better\" and points out that discussions about generative AI often expand to include philosophy, ethics, morality, and commercial considerations.\nThe article reports that opinions are divided: some individuals view the idea of machines replacing humans in parts of the video game industry as unacceptable, while others are open to using generative AI within defined limits. It includes a definition from Dr. Mike Cook, senior lecturer in the Department of Informatics at King's College London, who describes generative AI as a large machine‑learning system and notes his research focus on the intersection of AI, creativity, and game design, as well as his recent book titled \"Nex\"."
+      },
+      "es": {
+        "title": "Se Analiza el Papel de la IA Generativa en el Desarrollo de Videojuegos",
+        "description": "El artículo indica que, al comprar a través de los enlaces del sitio, se puede generar una comisión de afiliado. Señala la pregunta central de si u...",
+        "fullContent": "El artículo indica que, al comprar a través de los enlaces del sitio, se puede generar una comisión de afiliado. Señala la pregunta central de si una máquina puede producir arte, animación, código u otros componentes creativos necesarios para un videojuego de manera más eficaz que una persona, al tiempo que menciona factores adicionales como el impacto ambiental del uso de IA y las implicaciones legales de entrenar herramientas con material protegido por derechos de autor. El texto plantea la cuestión de qué se entiende por \"mejor\" y señala que las discusiones sobre IA generativa suelen ampliarse a temas de filosofía, ética, moral y comercio.\nEl artículo informa que existen opiniones divididas: algunas personas consideran inaceptable que las máquinas sustituyan a los humanos en partes de la industria de los videojuegos, mientras que otras están dispuestas a utilizar la IA generativa dentro de límites definidos. Incluye una definición del Dr. Mike Cook, profesor titular del Departamento de Informática en King's College London, quien describe la IA generativa como un sistema de aprendizaje automático de gran escala y menciona su investigación en la intersección de IA, creatividad y diseño de juegos, así como su reciente libro titulado \"Nex\"."
+      }
+    },
+    {
+      "id": "1ca643750dbe54a9b34ac55536815160",
+      "tag": "NEWS",
+      "slug": "sunsoft-alcanzo-un-millon-de-copias-vendidas-de-festers-quest-tras-iniciativa-interna",
+      "url": "https://www.godzgames.com/noticias/sunsoft-alcanzo-un-millon-de-copias-vendidas-de-festers-quest-tras-iniciativa-interna/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798638961259_651.jpg",
+      "link": "https://kotaku.com/sunsoft-had-no-choice-but-to-sell-a-million-copies-of-a-terrible-nes-game-heres-how-they-pulled-it-off-2001013113",
+      "en": {
+        "title": "Sunsoft Reached One Million Sales of Fester's Quest After Internal Initiative",
+        "description": "The narrative that the Atari 2600 title E.T. caused the early 1980s industry downturn has been challenged by recent analysis, which points to inven...",
+        "fullContent": "The narrative that the Atari 2600 title E.T. caused the early 1980s industry downturn has been challenged by recent analysis, which points to inventory management issues and reduced consumer confidence as primary factors. In the early 1990s, Sunsoft of America reported lower sales for several NES titles, including Blaster Master and Batman, and held a surplus of an NES game based on a 1960s television sitcom. Documentation donated to the Video Game History Foundation indicates that the company implemented a series of actions that resulted in the game, later known as Fester's Quest, reaching one million copies sold, a result described by company personnel as the only viable option at the time.\n\nPhil Salvador, director of the Video Game History Foundation library, identified Rita Zimmerer as the executive responsible for the turnaround. He noted that Zimmerer, who previously worked at Tonka, joined Sunsoft in 1989 and was tasked with stabilizing operations. In an interview, Salvador recalled Zimmerer’s distinctive personal style, including references to photographs from a trade show where she wore a purple velour suit.\n\nAfter joining Sunsoft, Zimmerer oversaw the use of the company’s Looney Tunes license to develop Looney Tunes B-Ball for the Super Nintendo Entertainment System, followed a year later by Road Runner Basketball, a title that received attention in connection with the extended advertising campaign that later led to the film Space Jam. The period also saw increased interest among publishers in adapting classic television properties, reflecting broader trends in syndicated TV programming and the popularity of Nick at Nite."
+      },
+      "es": {
+        "title": "Sunsoft Alcanzó Un Millón de Copias Vendidas de Fester's Quest Tras Iniciativa Interna",
+        "description": "El relato que atribuye al juego de Atari 2600 E.T. la caída de la industria a principios de los años 80 ha sido cuestionado por análisis recientes,...",
+        "fullContent": "El relato que atribuye al juego de Atari 2600 E.T. la caída de la industria a principios de los años 80 ha sido cuestionado por análisis recientes, que señalan problemas de gestión de inventario y una disminución de la confianza del consumidor como factores principales. A principios de la década de 1990, Sunsoft of America informó ventas reducidas para varios títulos de NES, entre ellos Blaster Master y Batman, y mantuvo un excedente de un juego de NES basado en una serie de televisión de los años 60. Documentos donados a la Video Game History Foundation indican que la compañía implementó una serie de acciones que llevaron al juego, conocido como Fester's Quest, a alcanzar la venta de un millón de copias, resultado descrito por el personal de la empresa como la única opción viable en ese momento.\n\nPhil Salvador, director de la biblioteca de la Video Game History Foundation, señaló a Rita Zimmerer como la ejecutiva responsable de la recuperación. Comentó que Zimmerer, quien previamente trabajó en Tonka, se incorporó a Sunsoft en 1989 con la tarea de estabilizar las operaciones. En una entrevista, Salvador recordó el estilo personal distintivo de Zimmerer, incluyendo referencias a fotografías de una feria comercial donde ella vestía un traje de terciopelo morado.\n\nTras su incorporación, Zimmerer supervisó el uso de la licencia de Looney Tunes de la compañía para desarrollar Looney Tunes B-Ball para la Super Nintendo Entertainment System, y un año después lanzó Road Runner Basketball, un título que recibió atención en relación con la campaña publicitaria extendida que posteriormente condujo a la película Space Jam. El periodo también mostró un creciente interés de los editores por adaptar propiedades televisivas clásicas, reflejando tendencias más amplias en la programación sindicada y la popularidad de Nick at Nite."
+      }
+    },
     {
       "id": "7ea33437cd66e742b4913af7edcfb5a2",
       "tag": "NEWS",
