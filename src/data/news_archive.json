@@ -1,8 +1,80 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-30T05:46:00.102Z",
+  "lastUpdated": "2026-12-30T13:56:03.220Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "7ea33437cd66e742b4913af7edcfb5a2",
+      "tag": "NEWS",
+      "slug": "rusia-declara-a-4a-games-como-organizacion-indeseable-antes-del-lanzamiento-de-metro-2039",
+      "url": "https://www.godzgames.com/noticias/rusia-declara-a-4a-games-como-organizacion-indeseable-antes-del-lanzamiento-de-metro-2039/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798609551878_521.jpg",
+      "link": "https://novayagazeta.eu/en/articles/2026/12/29/russia-bans-developer-of-metro-video-game-series-as-undesirable-weeks-before-new-release-en-news",
+      "en": {
+        "title": "Russia designates 4A Games as undesirable organization ahead of Metro 2039 release",
+        "description": "Russia’s Prosecutor General’s Office added 4A Games, the developer of the Metro video‑game series, to its list of “undesirable” organisations on 17...",
+        "fullContent": "Russia’s Prosecutor General’s Office added 4A Games, the developer of the Metro video‑game series, to its list of “undesirable” organisations on 17 December, and the Justice Ministry subsequently entered the company in its register of such groups, according to the independent outlet Mediazona. The reason for the designation has not been disclosed.\n\nThe studio’s next title, Metro 2039, is scheduled for release on 4 February 2027. The game was announced in April 2026 and involves author Dmitry Glukhovsky, whose novel Metro 2033 inspired the series. In August 2023, a Russian court sentenced Glukhovsky in absentia to eight years in prison for disseminating “fake news” about the Russian army.\n\n4A Games stated that the Russian invasion of Ukraine influenced the narrative of Metro 2039, describing its central themes as the cost of silence, the horrors of tyranny and the price of freedom. The game is set after a nuclear conflict, with the Moscow Metro controlled by a faction called the Novoreich led by a figure named Hunter. In November, the title was removed from the online store of telecom operator Rostelecom after pro‑war bloggers complained about the developers’ support for Ukraine and the absence of a Russian‑language version."
+      },
+      "es": {
+        "title": "Rusia declara a 4A Games como organización indeseable antes del lanzamiento de Metro 2039",
+        "description": "La Oficina del Fiscal General de Rusia incluyó a 4A Games, el estudio responsable de la serie de videojuegos Metro, en su lista de organizaciones “...",
+        "fullContent": "La Oficina del Fiscal General de Rusia incluyó a 4A Games, el estudio responsable de la serie de videojuegos Metro, en su lista de organizaciones “indeseables” el 17 de diciembre, y el Ministerio de Justicia añadió a la compañía a su registro de dichos grupos, según informó el medio independiente Mediazona. No se ha comunicado el motivo de la designación.\n\nEl próximo título del estudio, Metro 2039, tiene previsto su lanzamiento el 4 de febrero de 2027. El juego se anunció en abril de 2026 y cuenta con la participación del autor Dmitry Glukhovsky, cuyo libro Metro 2033 sirvió de inspiración para la serie. En agosto de 2023, un tribunal ruso condenó a Glukhovsky, en ausencia, a ocho años de prisión por difundir “noticias falsas” sobre el ejército ruso.\n\n4A Games señaló que la invasión a gran escala de Ucrania por parte de Rusia influyó en la historia de Metro 2039, describiendo los temas centrales del juego como el costo del silencio, los horrores de la tiranía y el precio de la libertad. El juego se sitúa tras una guerra nuclear, con el Metro de Moscú bajo el control de la facción Novoreich, liderada por un “Führer” llamado Hunter. En noviembre, el título desapareció de la tienda online del operador de telecomunicaciones Rostelecom después de que blogueros pro‑guerra expresaran su descontento por el apoyo de los desarrolladores a Ucrania y la falta de una versión en ruso."
+      }
+    },
+    {
+      "id": "495a85c0505870b052146dd396b0701d",
+      "tag": "NEWS",
+      "slug": "grand-theft-auto-vi-alcanza-654-millones-de-copias-vendidas-y-genera-5700-millones-en-ingresos",
+      "url": "https://www.godzgames.com/noticias/grand-theft-auto-vi-alcanza-654-millones-de-copias-vendidas-y-genera-5700-millones-en-ingresos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798609556508_474.jpg",
+      "link": "https://wccftech.com/grand-theft-auto-vi-sold-65-4-million-copies-outselling-3-6x-combined/",
+      "en": {
+        "title": "Grand Theft Auto VI reaches 65.4 million units sold, generating $5.7 billion in revenue",
+        "description": "Grand Theft Auto VI has sold 65.4 million copies worldwide and generated approximately $5.7 billion in total revenue, according to third‑party data...",
+        "fullContent": "Grand Theft Auto VI has sold 65.4 million copies worldwide and generated approximately $5.7 billion in total revenue, according to third‑party data from Alinea Analytics. The figures include sales of 2.5 million copies between December 22 and December 28, 2026, which produced $203.9 million in revenue. Alinea Analytics reported that this weekly revenue is 3.6 times higher than the combined revenue of the four other holiday releases on PlayStation 5 and Xbox Series X|S, and represents a 67 percent increase over the previous week.\n\nBoxing Day, December 26, recorded the highest sales for the game during that week, with $61.7 million in revenue from 751,000 copies, which is 2.5 times the revenue recorded on Christmas Day ($24.3 million). The same period showed an average of 17.4 million daily active users for Grand Theft Auto VI, nearly double the 9.2 million daily users reported for Fortnite. The other titles listed among the top six daily active users were Roblox, EA Sports FC 27, Rocket League, and the Call of Duty games available through the HQ app. An online mode for Grand Theft Auto VI is expected to enter beta testing in the summer of 2027 at the earliest."
+      },
+      "es": {
+        "title": "Grand Theft Auto VI alcanza 65,4 millones de copias vendidas y genera $5.700 millones en ingresos",
+        "description": "Grand Theft Auto VI ha vendido 65,4 millones de copias a nivel mundial y ha generado aproximadamente $5.700 millones en ingresos totales, según dat...",
+        "fullContent": "Grand Theft Auto VI ha vendido 65,4 millones de copias a nivel mundial y ha generado aproximadamente $5.700 millones en ingresos totales, según datos de terceros proporcionados por Alinea Analytics. Las cifras incluyen la venta de 2,5 millones de copias entre el 22 y el 28 de diciembre de 2026, lo que produjo $203,9 millones en ingresos. Alinea Analytics informó que los ingresos de esa semana son 3,6 veces superiores a la suma de los ingresos de los cuatro demás lanzamientos navideños en PlayStation 5 y Xbox Series X|S, y representan un aumento del 67 por ciento respecto a la semana anterior.\n\nEl día de Boxing Day, 26 de diciembre, registró la mayor venta del juego durante esa semana, con $61,7 millones en ingresos provenientes de 751 000 copias, cifra 2,5 veces mayor que los $24,3 millones obtenidos el día de Navidad. En el mismo periodo, el juego mostró un promedio de 17,4 millones de usuarios activos diarios, casi el doble de los 9,2 millones de usuarios diarios reportados para Fortnite. Los otros títulos que aparecen entre los seis juegos con mayor número de usuarios activos diarios fueron Roblox, EA Sports FC 27, Rocket League y los juegos de Call of Duty accesibles a través de la aplicación HQ. Se espera que un modo online para Grand Theft Auto VI entre en fase beta en el verano de 2027, como fecha más temprana prevista."
+      }
+    },
+    {
+      "id": "7b862c4fc6e36760ee1413d47259aa5b",
+      "tag": "NEWS",
+      "slug": "autor-crea-tradicion-navidena-de-jugar-videojuegos-antiguos",
+      "url": "https://www.godzgames.com/noticias/autor-crea-tradicion-navidena-de-jugar-videojuegos-antiguos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798609558597_409.jpg",
+      "link": "https://gameinformer.com/opinion/2026/12/29/the-holidays-are-the-perfect-time-to-return-to-an-old-game",
+      "en": {
+        "title": "Author Sets Holiday Tradition of Playing Older Video Games",
+        "description": "The author explains that the large number of new video game releases makes it challenging to keep up, and that this can leave a backlog of older ti...",
+        "fullContent": "The author explains that the large number of new video game releases makes it challenging to keep up, and that this can leave a backlog of older titles. To address this, the author established a personal tradition of spending part of the holiday period each year playing games that were not released in the current year.\n\nDuring one holiday break the author played Super Metroid, noting that the session closed a previously unfilled gap in personal gaming history. The author later completed the first chapter of Trails in the Sky in 2025, referencing a prior article about the Trails remake and a contribution by Hayes Madsen concerning the sequel."
+      },
+      "es": {
+        "title": "Autor crea tradición navideña de jugar videojuegos antiguos",
+        "description": "El autor indica que la gran cantidad de lanzamientos de videojuegos recientes dificulta mantenerse al día, lo que puede generar una lista de título...",
+        "fullContent": "El autor indica que la gran cantidad de lanzamientos de videojuegos recientes dificulta mantenerse al día, lo que puede generar una lista de títulos antiguos pendientes. Para contrarrestar esta situación, el autor estableció una tradición personal de dedicar parte de las vacaciones de fin de año a jugar juegos que no correspondan al año en curso.\n\nEn una de esas vacaciones, el autor jugó Super Metroid, señalando que la experiencia permitió cubrir un vacío previo en su historia personal de juegos. Posteriormente, el autor completó el primer capítulo de Trails in the Sky en 2025, haciendo referencia a un artículo anterior sobre la remake de Trails y a la pieza de Hayes Madsen sobre la secuela."
+      }
+    },
+    {
+      "id": "b96ea6dac0a3698557da8eaaf28eb956",
+      "tag": "NEWS",
+      "slug": "cinco-juegos-de-nintendo-64-clasificados-por-valor-de-rejugabilidad",
+      "url": "https://www.godzgames.com/noticias/cinco-juegos-de-nintendo-64-clasificados-por-valor-de-rejugabilidad/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798609560040_728.jpg",
+      "link": "https://www.svg.com/2355006/nintendo-64-games-most-replay-value-ranked/",
+      "en": {
+        "title": "Five Nintendo 64 Games Ranked by Replay Value",
+        "description": "The Nintendo 64, released in 1996, is referenced as a console whose titles continue to be accessible through modern platforms such as Nintendo Swit...",
+        "fullContent": "The Nintendo 64, released in 1996, is referenced as a console whose titles continue to be accessible through modern platforms such as Nintendo Switch Online. An article ranks five games from the system based on the amount of replay value they provide, covering both multiplayer and single‑player experiences.\n\nOne of the games highlighted is \"GoldenEye 007,\" launched for the console in 1997 as an adaptation of the 1995 James Bond film. The title includes a single‑player campaign of 20 levels, with additional secret levels unlocked by completing the game on higher difficulties. Each level contains a time‑based cheat code, and the game offers adjustable difficulty settings. The multiplayer mode is also noted, and the presence of unlockable content encourages repeated playthroughs.\n"
+      },
+      "es": {
+        "title": "Cinco juegos de Nintendo 64 clasificados por valor de rejugabilidad",
+        "description": "La Nintendo 64, lanzada en 1996, se menciona como una consola cuyas obras siguen estando disponibles en plataformas actuales como Nintendo Switch O...",
+        "fullContent": "La Nintendo 64, lanzada en 1996, se menciona como una consola cuyas obras siguen estando disponibles en plataformas actuales como Nintendo Switch Online. Un artículo clasifica cinco juegos del sistema según el valor de rejugabilidad que ofrecen, abarcando tanto modos multijugador como experiencias de un solo jugador.\n\nEntre los títulos señalados se encuentra \"GoldenEye 007\", presentado en 1997 como una adaptación de la película de James Bond de 1995. El juego cuenta con una campaña para un jugador compuesta por 20 niveles, con niveles secretos adicionales que se desbloquean al completar el juego en dificultades superiores. Cada nivel incluye un código de trucos basado en el tiempo y permite ajustar la dificultad. También se menciona el modo multijugador y la existencia de contenido desbloqueable que fomenta la repetición de partidas."
+      }
+    },
     {
       "id": "8e64b8fe3d0d8d956486f8b6374525db",
       "tag": "NEWS",
