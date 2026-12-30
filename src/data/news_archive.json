@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-29T23:18:59.521Z",
+  "lastUpdated": "2026-12-30T05:46:00.102Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "8e64b8fe3d0d8d956486f8b6374525db",
+      "tag": "NEWS",
+      "slug": "15-sorpresas-destacadas-del-mundo-de-los-videojuegos-en-2026",
+      "url": "https://www.godzgames.com/noticias/15-sorpresas-destacadas-del-mundo-de-los-videojuegos-en-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798586329657_338.jpg",
+      "link": "https://kotaku.com/the-15-best-gaming-surprises-in-2026-2001013086",
+      "en": {
+        "title": "15 Notable Gaming Surprises of 2026",
+        "description": "The author observes that 2026 presented challenges for playing, developing, selling, and reporting on video games, yet identifies fifteen moments f...",
+        "fullContent": "The author observes that 2026 presented challenges for playing, developing, selling, and reporting on video games, yet identifies fifteen moments from the year that were highlighted as positive developments. The list follows the format used in previous years, including the 2025 edition, and is presented as a collection of notable surprises, cool moments, or news items.\n\nOne of the entries focuses on the release of Grand Theft Auto VI. The author, a long‑time follower of the series, notes that the title generated widespread attention, with many individuals playing the game or watching related content. The game is described as featuring a setting in Vice City with protagonists named Jason and Lucia, and it incorporates a love‑story narrative alongside life‑simulation mechanics, which the author cites as an example of franchise evolution.\n\nThe article also references recent improvements to The Game Awards, mentioning a shift from earlier presentations that included specific mascots."
+      },
+      "es": {
+        "title": "15 Sorpresas Destacadas del Mundo de los Videojuegos en 2026",
+        "description": "El autor señala que 2026 presentó dificultades para jugar, crear, vender y escribir sobre videojuegos, pero identifica quince momentos del año que ...",
+        "fullContent": "El autor señala que 2026 presentó dificultades para jugar, crear, vender y escribir sobre videojuegos, pero identifica quince momentos del año que se describen como noticias positivas. La lista sigue el mismo formato utilizado en años anteriores, incluida la edición de 2025, y se presenta como una recopilación de sorpresas, momentos interesantes o noticias relevantes.\n\nUno de los puntos destacados es el lanzamiento de Grand Theft Auto VI. El autor, aficionado de larga data a la saga, indica que el título generó una amplia atención, con muchas personas jugando o viendo contenido relacionado. El juego se sitúa en Vice City y presenta a los personajes Jason y Lucia, incorporando una narrativa centrada en una historia de amor y mecánicas de simulación de vida, lo que el autor menciona como un ejemplo de evolución de la franquicia.\n\nEl artículo también menciona mejoras recientes en The Game Awards, aludiendo a un cambio respecto a presentaciones anteriores que incluían ciertos mascotes."
+      }
+    },
+    {
+      "id": "8fe272d2e2653fc3be6cfe13011672f5",
+      "tag": "NEWS",
+      "slug": "aparcen-puertos-no-oficiales-de-gta-6-para-pc-y-el-mod-gtamari-despues-del-lanzamiento",
+      "url": "https://www.godzgames.com/noticias/aparcen-puertos-no-oficiales-de-gta-6-para-pc-y-el-mod-gtamari-despues-del-lanzamiento/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798586334061_647.jpg",
+      "link": "https://mashable.com/entertainment/unofficial-gta-6-pc-port-mods-katamari-ai",
+      "en": {
+        "title": "Unofficial GTA 6 PC ports and GTAmari mod appear shortly after game launch",
+        "description": "Grand Theft Auto VI remains exclusive to PlayStation and Xbox consoles, with no official PC version announced. Despite this, modders have released ...",
+        "fullContent": "Grand Theft Auto VI remains exclusive to PlayStation and Xbox consoles, with no official PC version announced. Despite this, modders have released unofficial PC builds of the game. One of these builds includes a modification called \"GTAmari,\" created by a user known as StackOwOFlow. The mod emulates the mechanics of the PlayStation 2 title Katamari Damacy, allowing players to roll a ball that gathers objects, gradually increasing in size to collect larger items such as vehicles and buildings.\n\nThe unofficial PC ports have been released since the game launched in late November, and Take‑Two Interactive has not been able to fully remove them. According to comments from StackOwOFlow on a YouTube video, a local artificial‑intelligence model was used in part of the development process. The ports are not authorized by Take‑Two or Rockstar, and no guidance is provided on how to obtain them. An official PC version is anticipated in the future, with a possible release in 2027. Mashable offers a daily newsletter and push alerts for technology and digital culture news."
+      },
+      "es": {
+        "title": "Aparcen puertos no oficiales de GTA 6 para PC y el mod GTAmari después del lanzamiento",
+        "description": "Grand Theft Auto VI sigue siendo exclusivo de consolas PlayStation y Xbox, sin un lanzamiento oficial para PC anunciado. A pesar de ello, la comuni...",
+        "fullContent": "Grand Theft Auto VI sigue siendo exclusivo de consolas PlayStation y Xbox, sin un lanzamiento oficial para PC anunciado. A pesar de ello, la comunidad de modders ha publicado versiones no oficiales del juego para PC. Entre ellas se encuentra el mod \"GTAmari\", creado por el usuario StackOwOFlow, que reproduce la mecánica del título de PlayStation 2 Katamari Damacy, permitiendo que el jugador haga rodar una bola que recoge objetos y, al crecer, pueda acumular elementos más grandes como vehículos y edificios.\n\nLos puertos no oficiales para PC se han distribuido desde el lanzamiento del juego a finales de noviembre, y Take‑Two Interactive no ha logrado eliminarlos completamente. En los comentarios de un video de YouTube, StackOwOFlow indicó que utilizó un modelo de inteligencia artificial local en parte del proceso de desarrollo. Estos puertos no cuentan con la autorización de Take‑Two ni de Rockstar, y no se ofrece orientación sobre cómo acceder a ellos. Se espera una versión oficial para PC en el futuro, con una posible fecha de lanzamiento en 2027. Mashable invita a suscribirse a su boletín diario y a activar alertas push para recibir noticias de tecnología y cultura digital."
+      }
+    },
+    {
+      "id": "87a420b078c475b3b6fe14889e6180b4",
+      "tag": "NEWS",
+      "slug": "game-informer-analiza-la-definicion-de-los-juegos-cozy",
+      "url": "https://www.godzgames.com/noticias/game-informer-analiza-la-definicion-de-los-juegos-cozy/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798586336368_889.jpg",
+      "link": "https://gameinformer.com/feature/2026/12/28/this-is-not-a-cozy-game",
+      "en": {
+        "title": "Game Informer Examines the Definition of “Cozy” Games",
+        "description": "The feature, first published in issue 370 of Game Informer, notes that the term “cozy game” lacks a universally accepted definition. The article ob...",
+        "fullContent": "The feature, first published in issue 370 of Game Informer, notes that the term “cozy game” lacks a universally accepted definition. The article observes that few titles are unanimously classified under the label and that some creators and players choose not to associate with it. It also mentions that the concept evolves as new generations introduce additional trends and discussions, influencing how the term is understood.\n\nThe piece highlights the role of cozy games within the broader industry, describing them as a sub‑movement that diverges from prevailing conventions and creates a space for players who may feel less represented elsewhere. In an interview, developer Greg Lobanov explains that, although he does not personally identify with the label, he interprets “cozy” games as titles that tend to be less challenging, more relaxing, and focused on themes of kindness and community."
+      },
+      "es": {
+        "title": "Game Informer Analiza la Definición de los Juegos “Cozy”",
+        "description": "El artículo, que apareció originalmente en la edición 370 de Game Informer, indica que el término “juego cozy” no cuenta con una definición aceptad...",
+        "fullContent": "El artículo, que apareció originalmente en la edición 370 de Game Informer, indica que el término “juego cozy” no cuenta con una definición aceptada de manera universal. Señala que pocos juegos son catalogados de forma unánime bajo esa etiqueta y que algunos creadores y jugadores prefieren no asociarse con ella. Además, menciona que el concepto evoluciona a medida que nuevas generaciones introducen tendencias y debates que modifican su comprensión.\n\nEl texto también subraya la presencia de los juegos cozy dentro de la industria, describiéndolos como un sub‑movimiento que se aparta de las convenciones predominantes y que brinda un espacio a jugadores que pueden sentirse menos representados en otros contextos. En una entrevista, el desarrollador Greg Lobanov comenta que, aunque él no se identifica personalmente con la etiqueta, entiende que los juegos cozy tienden a ser menos desafiantes, más relajantes y centrados en temáticas de amabilidad y comunidad."
+      }
+    },
     {
       "id": "966ea2a0359502ced27554800f9484e3",
       "tag": "NEWS",
