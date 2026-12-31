@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-30T23:27:05.032Z",
+  "lastUpdated": "2026-12-31T05:47:43.793Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "4eeb2c9754244a507affe34362758430",
+      "tag": "NEWS",
+      "slug": "empleados-de-npr-comparten-sus-videojuegos-independientes-favoritos-de-2026",
+      "url": "https://www.godzgames.com/noticias/empleados-de-npr-comparten-sus-videojuegos-independientes-favoritos-de-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798673220234_491.jpg",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6070849/npr-staffers-share-their-favorite-independent-video-games-of-2026",
+      "en": {
+        "title": "NPR staffers list their favorite independent video games of 2026",
+        "description": "Employees of NPR have compiled a selection of independent video games released in 2026 that they consider among their personal favorites. The list ...",
+        "fullContent": "Employees of NPR have compiled a selection of independent video games released in 2026 that they consider among their personal favorites. The list represents the individual choices of the staff members and does not constitute an official endorsement.\n\nNPR notes that it does not provide or accept payment for coverage or interviews. Any offer or request for such compensation is not made by an NPR employee and does not represent the organization."
+      },
+      "es": {
+        "title": "Empleados de NPR comparten sus videojuegos independientes favoritos de 2026",
+        "description": "Los empleados de NPR han reunido una selección de videojuegos independientes publicados en 2026 que consideran entre sus favoritos personales. La l...",
+        "fullContent": "Los empleados de NPR han reunido una selección de videojuegos independientes publicados en 2026 que consideran entre sus favoritos personales. La lista refleja las preferencias individuales del personal y no constituye un respaldo oficial.\n\nNPR indica que no ofrece ni acepta pagos por cobertura o entrevistas. Cualquier oferta o solicitud de dicho pago no proviene de un empleado de NPR y no representa a la organización."
+      }
+    },
+    {
+      "id": "1d7836544c3076b56c7feb79132db215",
+      "tag": "NEWS",
+      "slug": "el-actor-michael-jai-white-dice-que-jugar-videojuegos-es-tiempo-perdido-pese-a-su-papel-en-gta-6",
+      "url": "https://www.godzgames.com/noticias/el-actor-michael-jai-white-dice-que-jugar-videojuegos-es-tiempo-perdido-pese-a-su-papel-en-gta-6/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798673224960_34.jpg",
+      "link": "https://www.gamingbible.com/news/gta-6-star-playing-video-games-grown-man-wasted-time-259203-20261228",
+      "en": {
+        "title": "Actor Michael Jai White says playing video games is \"wasted time\" despite role in GTA 6",
+        "description": "Michael Jai White, who provides the voice for the antagonist Kordell Grant in Grand Theft Auto VI, stated that playing video games as an adult is \"...",
+        "fullContent": "Michael Jai White, who provides the voice for the antagonist Kordell Grant in Grand Theft Auto VI, stated that playing video games as an adult is \"wasted time.\" White made the comment while acknowledging that he has been involved in the development of the Rockstar Games title for more than three years.\n\nThe character Kordell Grant does not appear until Chapter 4 of GTA VI, and according to players who have progressed that far, he is positioned as an adversary within the game's narrative."
+      },
+      "es": {
+        "title": "El actor Michael Jai White dice que jugar videojuegos es \"tiempo perdido\" pese a su papel en GTA 6",
+        "description": "Michael Jai White, quien da voz al antagonista Kordell Grant en Grand Theft Auto VI, declaró que jugar videojuegos como adulto es \"tiempo perdido\"....",
+        "fullContent": "Michael Jai White, quien da voz al antagonista Kordell Grant en Grand Theft Auto VI, declaró que jugar videojuegos como adulto es \"tiempo perdido\". White realizó la afirmación reconociendo que ha participado en el desarrollo del título de Rockstar Games durante más de tres años.\n\nEl personaje Kordell Grant no aparece hasta el Capítulo 4 de GTA VI, y según los jugadores que han avanzado hasta esa parte, se le presenta como un adversario dentro de la narrativa del juego."
+      }
+    },
     {
       "id": "9e24909eba6ec7e8ef766671f8e6112c",
       "tag": "NEWS",
