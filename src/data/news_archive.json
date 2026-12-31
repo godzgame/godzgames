@@ -1,8 +1,44 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-31T05:47:43.793Z",
+  "lastUpdated": "2026-12-31T23:20:00.206Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "fbb6cbf31333d35068d08275fcaba53d",
+      "tag": "NEWS",
+      "slug": "ceo-de-epic-games-afirma-que-los-juegos-de-baja-calidad-generados-por-ia-no-se-convertiran-en-estandar-de-la-industria",
+      "url": "https://www.godzgames.com/noticias/ceo-de-epic-games-afirma-que-los-juegos-de-baja-calidad-generados-por-ia-no-se-convertiran-en-estandar-de-la-industria/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798726241672_179.jpg",
+      "link": "https://www.businessinsider.com/epic-ceo-tim-sweeney-ai-vibe-coded-games-not-threat-2026-12",
+      "en": {
+        "title": "Epic Games CEO says low-quality AI-generated games unlikely to become industry standard",
+        "description": "Tim Sweeney, chief executive of Epic Games, posted on X on Wednesday that he does not anticipate the surge of low‑quality, AI‑generated \"vibe‑coded...",
+        "fullContent": "Tim Sweeney, chief executive of Epic Games, posted on X on Wednesday that he does not anticipate the surge of low‑quality, AI‑generated \"vibe‑coded\" games to become a new norm for the industry.\n\nHe observed that, despite increasing the amount of content visible on digital storefronts and social media, these games have not attracted a sizable, sustained audience when measured against higher‑profile titles, and that overall playtime remains concentrated on games with large, engaged player bases. He also noted that novelty trends tend to be temporary.\n\nSweeney added that AI tools enabling vibe coding are expected to be commonplace within a year and are intended to help developers produce higher‑quality games more quickly. He indicated that studios achieving productivity gains of ten times or more while delivering strong games are likely to outcompete both traditional developers and the wave of lower‑quality releases as the novelty fades."
+      },
+      "es": {
+        "title": "CEO de Epic Games afirma que los juegos de baja calidad generados por IA no se convertirán en estándar de la industria",
+        "description": "Tim Sweeney, director ejecutivo de Epic Games, publicó en X el miércoles que no espera que el aumento de juegos de baja calidad generados por IA, d...",
+        "fullContent": "Tim Sweeney, director ejecutivo de Epic Games, publicó en X el miércoles que no espera que el aumento de juegos de baja calidad generados por IA, denominados \"vibe‑coded\", establezca una nueva norma en la industria.\n\nSeñaló que, aunque estos juegos incrementan la cantidad de contenido visible en tiendas digitales y redes sociales, no han conseguido una audiencia considerable y sostenida en comparación con títulos de mayor perfil, y que el tiempo total de juego sigue concentrado en juegos con grandes bases de jugadores comprometidos. También indicó que las tendencias de novedad tienden a ser temporales.\n\nSweeney comentó que se prevé que las herramientas de IA que permiten el \"vibe coding\" sean comunes dentro de un año y que su objetivo es ayudar a los desarrolladores a crear juegos de mayor calidad de forma más rápida. Añadió que los estudios que logren aumentos de productividad de diez veces o más mientras entregan juegos sólidos probablemente superen tanto a los desarrolladores que siguen métodos tradicionales como a la oleada de lanzamientos de menor calidad a medida que la novedad disminuya."
+      }
+    },
+    {
+      "id": "0cdbbfda09d57552ee2081d549698012",
+      "tag": "NEWS",
+      "slug": "juegos-con-mayor-tiempo-de-juego-en-2026-excluyendo-los-mayores-exitos",
+      "url": "https://www.godzgames.com/noticias/juegos-con-mayor-tiempo-de-juego-en-2026-excluyendo-los-mayores-exitos/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798726243462_90.jpg",
+      "link": "https://www.techradar.com/gaming/the-games-we-actually-played-the-most-in-2026-excluding-the-very-biggest-hits-of-the-year",
+      "en": {
+        "title": "Games with the Highest Playtime in 2026 Excluding Major Hits",
+        "description": "When readers purchase through links on the site, the organization may receive an affiliate commission, as explained in the site's disclosure. Each ...",
+        "fullContent": "When readers purchase through links on the site, the organization may receive an affiliate commission, as explained in the site's disclosure. Each year brings a large number of new video‑game releases that require player time. In 2026, Grand Theft Auto VI was released in November and quickly became a focus of player activity.\n\nThe editorial team compiled data on the titles in which they personally spent the most hours during the year, intentionally omitting the year’s biggest commercial successes. The resulting list showed a varied distribution of playtime across the platforms used by the contributors. One contributor noted completing three playthroughs of The Witcher III, revisiting the same narrative choices, including the romance option with Yennefer."
+      },
+      "es": {
+        "title": "Juegos con mayor tiempo de juego en 2026 excluyendo los mayores éxitos",
+        "description": "Cuando los lectores adquieren productos a través de los enlaces del sitio, la organización puede percibir una comisión de afiliado, según la políti...",
+        "fullContent": "Cuando los lectores adquieren productos a través de los enlaces del sitio, la organización puede percibir una comisión de afiliado, según la política de divulgación del portal. Cada año se lanzan numerosos videojuegos que demandan tiempo de los jugadores. En 2026, Grand Theft Auto VI se lanzó en noviembre y se convirtió rápidamente en un punto de concentración de actividad.\n\nEl equipo editorial recopiló datos sobre los títulos en los que cada uno de sus miembros dedicó más horas durante el año, excluyendo intencionalmente los mayores éxitos comerciales del año. La lista resultante mostró una distribución variada del tiempo de juego entre las diferentes plataformas utilizadas por los colaboradores. Un colaborador señaló haber completado tres partidas de The Witcher III, repitiendo las mismas decisiones narrativas, incluida la opción de romance con Yennefer."
+      }
+    },
     {
       "id": "4eeb2c9754244a507affe34362758430",
       "tag": "NEWS",
