@@ -1,94 +1,94 @@
 {
-  "updatedAt": 1798783734499,
+  "updatedAt": 1798832385174,
   "articles": [
-    {
-      "id": "c8486dbe024cd69c89c6ad1c4cdec693",
-      "tag": "NEWS",
-      "slug": "los-videojuegos-previstos-para-2027-incluyen-resident-evil-y-fable",
-      "url": "https://www.godzgames.com/noticias/los-videojuegos-previstos-para-2027-incluyen-resident-evil-y-fable/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798783724286_706.jpg",
-      "link": "https://www.bbc.com/news/articles/c920x27re746o",
-      "en": {
-        "title": "Upcoming 2027 video games include Resident Evil and Fable",
-        "description": "The video game industry is reflecting on 2026, noting the launch of a title that set sales records and acknowledging ongoing layoffs, economic unce...",
-        "fullContent": "The video game industry is reflecting on 2026, noting the launch of a title that set sales records and acknowledging ongoing layoffs, economic uncertainty, and a growing discussion about the use of generative AI in development. Despite these conditions, the number of titles slated for release continues to increase.\n\nLooking ahead to 2027, several major releases are planned, among them new entries in the Resident Evil and Fable franchises. Additionally, there are indications that information about Grand Theft Auto VI may emerge before the year ends."
-      },
-      "es": {
-        "title": "Los videojuegos previstos para 2027 incluyen Resident Evil y Fable",
-        "description": "La industria de los videojuegos está revisando 2026, destacando el lanzamiento de un título que alcanzó récords de ventas y reconociendo los despid...",
-        "fullContent": "La industria de los videojuegos está revisando 2026, destacando el lanzamiento de un título que alcanzó récords de ventas y reconociendo los despidos continuos, la incertidumbre económica y el debate creciente sobre el uso de IA generativa en el desarrollo. A pesar de estas condiciones, la cantidad de títulos programados para su lanzamiento sigue en aumento.\n\nDe cara a 2027, se esperan varios lanzamientos importantes, entre ellos nuevas entregas de las franquicias Resident Evil y Fable. Asimismo, se sugiere que podrían aparecer novedades relacionadas con Grand Theft Auto VI antes de que finalice el año."
-      }
-    },
-    {
-      "id": "098d44e4df4e969bc870579658ecd61c",
-      "tag": "NEWS",
-      "slug": "juego-gratuito-en-navegador-oh-my-heck-ofrece-alternativa-basada-en-provo-tras-lanzamiento-de-gta-vi",
-      "url": "https://www.godzgames.com/noticias/juego-gratuito-en-navegador-oh-my-heck-ofrece-alternativa-basada-en-provo-tras-lanzamiento-de-gta-vi/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798783727989_492.jpg",
-      "link": "https://www.sltrib.com/news/2026/12/30/oh-my-heck-its-family-safe-grand/",
-      "en": {
-        "title": "Free browser game 'Oh My Heck!' provides a Provo-based alternative after GTA VI launch",
-        "description": "The November release of Grand Theft Auto VI recorded the largest debut in entertainment history, while some audiences noted the game's violent and ...",
-        "fullContent": "The November release of Grand Theft Auto VI recorded the largest debut in entertainment history, while some audiences noted the game's violent and sexual content. In response, a new browser‑based title called Oh My Heck! has been made available to the public.\n\nOh My Heck! allows players to navigate a digital recreation of Provo, Utah, using walking, driving, or flying mechanics. The environment includes recognizable locations such as the Provo Latter‑day Saint Temple, the historic Utah County Courthouse, the Provo airport, and Brigham Young University, among other city landmarks.\n\nThe game launched last week as a free, online experience and has attracted thousands of players in Utah during the holiday period, with some users referring to it on social media as \"GTA Provo.\""
-      },
-      "es": {
-        "title": "Juego gratuito en navegador 'Oh My Heck!' ofrece alternativa basada en Provo tras lanzamiento de GTA VI",
-        "description": "El lanzamiento de Grand Theft Auto VI en noviembre marcó el debut más grande en la historia del entretenimiento, mientras que algunos públicos seña...",
-        "fullContent": "El lanzamiento de Grand Theft Auto VI en noviembre marcó el debut más grande en la historia del entretenimiento, mientras que algunos públicos señalaron el contenido violento y sexual del juego. En ese contexto, se ha puesto a disposición del público un nuevo título para navegador llamado Oh My Heck!.\n\nOh My Heck! permite a los jugadores desplazarse por una recreación digital de Provo, Utah, mediante caminatas, conducción o vuelo. El entorno incluye lugares reconocibles como el Templo SUD de Provo, el histórico Tribunal del Condado de Utah, el aeropuerto de Provo y la Universidad Brigham Young, entre otros hitos de la ciudad.\n\nEl juego se lanzó la semana pasada como una experiencia gratuita en línea y ha atraído a miles de jugadores en Utah durante el periodo navideño, con algunos usuarios describiéndolo en redes sociales como \"GTA Provo\"."
-      }
-    },
     {
       "id": "be1398a51a4a28dbe33ab1481f954eb7",
       "tag": "NEWS",
-      "slug": "nueve-videojuegos-destacados-en-la-resena-de-2026",
-      "url": "https://www.godzgames.com/noticias/nueve-videojuegos-destacados-en-la-resena-de-2026/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798783729833_245.jpg",
+      "slug": "nueve-videojuegos-destacados-en-la-revision-de-2026",
+      "url": "https://www.godzgames.com/noticias/nueve-videojuegos-destacados-en-la-revision-de-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798832375344_85.jpg",
       "link": "https://deadline.com/2026/12/video-games-that-impressed-in-2026-mixtape-onimusha-way-of-the-sword-marvels-wolverine-final-fantasy-resonance-end-of-year-list-1237260129/",
       "en": {
-        "title": "Nine Video Games Featured in 2026 Review",
-        "description": "The author noted the range of experiences available to players in 2026 and explained that the selection presented does not constitute a definitive ...",
-        "fullContent": "The author noted the range of experiences available to players in 2026 and explained that the selection presented does not constitute a definitive ranking. The list, presented without a specific order, includes Barbie Rewind, Crisol: Theater of Idols, Dreadline Express, End of Abyss, Final Fantasy Resonance, Grand Theft Auto VI, Mixtape, Onimusha: Way of the Sword, and Marvel’s Wolverine.\n\nDeadline conducted interviews with directors, developers, producers and artists from several of the mentioned titles to discuss creative processes, design philosophies and development challenges. The article also references Barbie Rewind, a retro‑gaming compilation released by Digital Eclipse and Atari that contains 19 titles originally released between 1991 and 2007, including entries from the Barbie Horse Adventures series."
+        "title": "Nine Video Games Highlighted in 2026 Review",
+        "description": "The author noted a wide range of experiences available in 2026 and selected nine titles for further discussion: Barbie Rewind, Crisol: Theater of I...",
+        "fullContent": "The author noted a wide range of experiences available in 2026 and selected nine titles for further discussion: Barbie Rewind, Crisol: Theater of Idols, Dreadline Express, End of Abyss, Final Fantasy Resonance, Grand Theft Auto VI, Mixtape, Onimusha: Way of the Sword and Marvel’s Wolverine. The selection was presented without a formal ranking and was intended to illustrate different aspects such as narrative, design, combat mechanics and artistic direction.\n\nDeadline conducted interviews with directors, developers, producers and artists associated with the listed games to describe their creative processes, design philosophies and development challenges. The article also mentions that Barbie Rewind, a retro‑gaming compilation by Digital Eclipse and Atari, contains 19 titles originally released between 1991 and 2007, referencing earlier releases such as Barbie Horse Adventures: Blue Ribbon Race."
       },
       "es": {
-        "title": "Nueve videojuegos destacados en la reseña de 2026",
-        "description": "El autor señaló la variedad de experiencias disponibles para los jugadores en 2026 y explicó que la selección presentada no constituye una clasific...",
-        "fullContent": "El autor señaló la variedad de experiencias disponibles para los jugadores en 2026 y explicó que la selección presentada no constituye una clasificación definitiva. La lista, sin orden específico, incluye Barbie Rewind, Crisol: Theater of Idols, Dreadline Express, End of Abyss, Final Fantasy Resonance, Grand Theft Auto VI, Mixtape, Onimusha: Way of the Sword y Marvel’s Wolverine.\n\nDeadline realizó entrevistas con directores, desarrolladores, productores y artistas de varios de los títulos mencionados para abordar los procesos creativos, las filosofías de diseño y los retos de desarrollo. El artículo también menciona Barbie Rewind, una recopilación retro lanzada por Digital Eclipse y Atari que contiene 19 juegos originalmente publicados entre 1991 y 2007, entre los que se encuentran títulos de la serie Barbie Horse Adventures."
-      }
-    },
-    {
-      "id": "7ea33437cd66e742b4913af7edcfb5a2",
-      "tag": "NEWS",
-      "slug": "rusia-declara-a-4a-games-desarrollador-de-la-serie-metro-como-organizacion-indeseable-antes-del-lanzamiento-de-metro-2039",
-      "url": "https://www.godzgames.com/noticias/rusia-declara-a-4a-games-desarrollador-de-la-serie-metro-como-organizacion-indeseable-antes-del-lanzamiento-de-metro-2039/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798783732465_371.jpg",
-      "link": "https://novayagazeta.eu/en/articles/2026/12/29/russia-bans-developer-of-metro-video-game-series-as-undesirable-weeks-before-new-release-en-news",
-      "en": {
-        "title": "Russia designates Metro series developer 4A Games as “undesirable” organization ahead of Metro 2039 launch",
-        "description": "Russia’s Prosecutor General’s Office added 4A Games, the studio behind the Metro video‑game series, to its list of “undesirable” organisations on 1...",
-        "fullContent": "Russia’s Prosecutor General’s Office added 4A Games, the studio behind the Metro video‑game series, to its list of “undesirable” organisations on 17 December. The Justice Ministry subsequently entered 4A Games Limited into its register of such groups, according to the independent outlet Mediazona. No official reason for the designation has been disclosed.\n\nThe studio’s next title, Metro 2039, is scheduled for release on 4 February 2027. The game, announced in April 2026, involves author Dmitry Glukhovsky, whose novel Metro 2033 inspired the series; Glukhovsky was sentenced in absentia to eight years in prison in August 2023 for disseminating “fake news” about the Russian army. 4A Games said the Russian invasion of Ukraine shaped the game’s narrative, describing its central themes as the cost of silence, the horrors of tyranny and the price of freedom. In November, Metro 2039 was removed from the online store of Russian telecom company Rostelecom after complaints from pro‑war bloggers regarding the developers’ support for Ukraine and the absence of a Russian‑language version."
-      },
-      "es": {
-        "title": "Rusia declara a 4A Games, desarrollador de la serie Metro, como organización “indeseable” antes del lanzamiento de Metro 2039",
-        "description": "La Oficina del Fiscal General de Rusia incluyó a 4A Games, estudio responsable de la serie de videojuegos Metro, en su lista de organizaciones “ind...",
-        "fullContent": "La Oficina del Fiscal General de Rusia incluyó a 4A Games, estudio responsable de la serie de videojuegos Metro, en su lista de organizaciones “indeseables” el 17 de diciembre. El Ministerio de Justicia incorporó posteriormente a 4A Games Limited a su registro de dichos grupos, según informó el medio independiente Mediazona. Hasta el momento no se ha comunicado una razón oficial para la designación.\n\nEl próximo título del estudio, Metro 2039, tiene prevista su salida el 4 de febrero de 2027. El juego, anunciado en abril de 2026, cuenta con la participación del autor Dmitry Glukhovsky, cuya novela Metro 2033 inspiró la serie; Glukhovsky fue condenado en ausencia a ocho años de prisión en agosto de 2023 por difundir “noticias falsas” sobre el ejército ruso. 4A Games indicó que la invasión rusa a Ucrania influyó en la narrativa del juego, describiendo sus temas centrales como el costo del silencio, los horrores de la tiranía y el precio de la libertad. En noviembre, Metro 2039 desapareció de la tienda online de la empresa de telecomunicaciones rusa Rostelecom tras que blogueros pro‑guerra expresaran su descontento por el apoyo de los desarrolladores a Ucrania y la falta de una versión en ruso."
+        "title": "Nueve videojuegos destacados en la revisión de 2026",
+        "description": "El autor señaló la gran variedad de experiencias disponibles en 2026 y seleccionó nueve títulos para su análisis: Barbie Rewind, Crisol: Theater of...",
+        "fullContent": "El autor señaló la gran variedad de experiencias disponibles en 2026 y seleccionó nueve títulos para su análisis: Barbie Rewind, Crisol: Theater of Idols, Dreadline Express, End of Abyss, Final Fantasy Resonance, Grand Theft Auto VI, Mixtape, Onimusha: Way of the Sword y Marvel’s Wolverine. La lista se presentó sin un orden de clasificación y buscó ilustrar distintos aspectos como la narrativa, el diseño, la mecánica de combate y la dirección artística.\n\nDeadline entrevistó a directores, desarrolladores, productores y artistas vinculados a los juegos mencionados para describir sus procesos creativos, filosofías de diseño y los retos enfrentados durante el desarrollo. Asimismo, se indica que Barbie Rewind, una recopilación retro de Digital Eclipse y Atari, incluye 19 juegos lanzados entre 1991 y 2007, entre los que se encuentra el título Barbie Horse Adventures: Blue Ribbon Race."
       }
     },
     {
       "id": "70a7a6418e1e266d50df23eab3a5ebf2",
       "tag": "NEWS",
-      "slug": "especialista-del-hospital-infantil-methodist-utiliza-videojuegos-para-interactuar-con-pacientes-pediatricos",
-      "url": "https://www.godzgames.com/noticias/especialista-del-hospital-infantil-methodist-utiliza-videojuegos-para-interactuar-con-pacientes-pediatricos/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798783734457_170.jpg",
+      "slug": "especialista-en-videojuegos-ayuda-a-ninos-del-hospital-infantil-methodist-jugando",
+      "url": "https://www.godzgames.com/noticias/especialista-en-videojuegos-ayuda-a-ninos-del-hospital-infantil-methodist-jugando/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798832377902_398.jpg",
       "link": "https://www.ksat.com/news/local/2026/12/31/meet-the-specialist-whos-paid-to-help-kids-at-methodist-childrens-hospital-by-playing-video-games/",
       "en": {
-        "title": "Specialist at Methodist Children’s Hospital uses video games to engage pediatric patients",
-        "description": "Raul Valdez works in patient rooms at Methodist Children’s Hospital in San Antonio as a patient gaming technology specialist. He describes his role...",
-        "fullContent": "Raul Valdez works in patient rooms at Methodist Children’s Hospital in San Antonio as a patient gaming technology specialist. He describes his role as primarily playing video games with children who are receiving treatment. Valdez, a former video game developer, said he was unaware that such a position existed a year ago.\n\nIn collaboration with child life specialists, Valdez helps convert hospital rooms into gaming spaces. According to him, the purpose of the activity is to provide distraction for patients during procedures such as IV insertions and other treatments, and to offer companionship while they are in care."
+        "title": "Patient gaming specialist assists children at Methodist Children’s Hospital by playing video games",
+        "description": "Raul Valdez works at Methodist Children’s Hospital in San Antonio as a patient gaming technology specialist. He spends his workdays in patient room...",
+        "fullContent": "Raul Valdez works at Methodist Children’s Hospital in San Antonio as a patient gaming technology specialist. He spends his workdays in patient rooms, using a game controller instead of a stethoscope. Valdez, a former video game developer, said he was unaware that such a position existed a year ago.\n\nIn his role, Valdez collaborates with child life specialists to convert hospital rooms into gaming spaces for patients receiving treatment. He explained that the purpose of the activity is to distract children from medical procedures such as IV insertions, and that the position involves providing companionship and, as he put it, \"bringing joy to children who need it most.\""
       },
       "es": {
-        "title": "Especialista del Hospital Infantil Methodist utiliza videojuegos para interactuar con pacientes pediátricos",
-        "description": "Raul Valdez pasa sus jornadas laborales en las habitaciones de pacientes del Hospital Infantil Methodist en San Antonio, desempeñándose como especi...",
-        "fullContent": "Raul Valdez pasa sus jornadas laborales en las habitaciones de pacientes del Hospital Infantil Methodist en San Antonio, desempeñándose como especialista en tecnología de videojuegos para pacientes. Él indica que su labor consiste principalmente en jugar videojuegos con los niños que están bajo tratamiento. Valdez, que anteriormente trabajó como desarrollador de videojuegos, comentó que hace un año desconocía la existencia de este puesto.\n\nEn conjunto con los especialistas en vida infantil, Valdez transforma las habitaciones hospitalarias en espacios de juego. Según sus palabras, la actividad busca distraer a los pacientes de los procedimientos, como la colocación de una vía intravenosa, y proporcionar compañía mientras se encuentran bajo cuidado."
+        "title": "Especialista en videojuegos ayuda a niños del Hospital Infantil Methodist jugando",
+        "description": "Raul Valdez trabaja en el Hospital Infantil Methodist de San Antonio como especialista en tecnología de videojuegos para pacientes. Pasa sus jornad...",
+        "fullContent": "Raul Valdez trabaja en el Hospital Infantil Methodist de San Antonio como especialista en tecnología de videojuegos para pacientes. Pasa sus jornadas laborales en las habitaciones de los pacientes, utilizando un controlador de videojuegos en lugar de un estetoscopio. Valdez, que anteriormente trabajó como desarrollador de videojuegos, comentó que hace un año desconocía la existencia de este puesto.\n\nEn su función, Valdez colabora con los especialistas en vida infantil para convertir las habitaciones del hospital en espacios de juego para los niños que están recibiendo tratamiento. Según explicó, la actividad busca distraer a los niños de los procedimientos médicos, como la inserción de una vía intravenosa, y el rol implica ofrecer compañía y, como él dijo, \"traer alegría a los niños que más lo necesitan\"."
+      }
+    },
+    {
+      "id": "c8486dbe024cd69c89c6ad1c4cdec693",
+      "tag": "NEWS",
+      "slug": "lanzamientos-de-videojuegos-en-2027-incluyen-resident-evil-fable-y-posibles-novedades-de-grand-theft-auto-vi",
+      "url": "https://www.godzgames.com/noticias/lanzamientos-de-videojuegos-en-2027-incluyen-resident-evil-fable-y-posibles-novedades-de-grand-theft-auto-vi/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798832379923_248.jpg",
+      "link": "https://www.bbc.com/news/articles/c920x27re746o",
+      "en": {
+        "title": "2027 video game releases include Resident Evil, Fable and possible Grand Theft Auto VI updates",
+        "description": "The video game industry is expected to remain a focus of discussion throughout 2026, driven in part by the launch of a title described as record‑br...",
+        "fullContent": "The video game industry is expected to remain a focus of discussion throughout 2026, driven in part by the launch of a title described as record‑breaking. In addition, the sector continues to experience layoffs, economic uncertainty, and an expanding debate over the use of generative AI in development.\n\nDespite these challenges, the number of scheduled releases is increasing, and the 2027 calendar lists several high‑profile titles. Among the games highlighted for the upcoming year are new entries in the Resident Evil and Fable franchises, as well as the possibility of further information regarding Grand Theft Auto VI.\n\nA guide outlining the most notable releases planned for 2027 has been compiled to inform readers about the anticipated lineup."
+      },
+      "es": {
+        "title": "Lanzamientos de videojuegos en 2027 incluyen Resident Evil, Fable y posibles novedades de Grand Theft Auto VI",
+        "description": "Se prevé que la industria de los videojuegos siga siendo objeto de análisis durante 2026, en parte por el lanzamiento de un título calificado como ...",
+        "fullContent": "Se prevé que la industria de los videojuegos siga siendo objeto de análisis durante 2026, en parte por el lanzamiento de un título calificado como récord. Además, el sector continúa enfrentando despidos, incertidumbre económica y un debate creciente sobre el uso de IA generativa en el desarrollo.\n\nA pesar de esas circunstancias, el número de lanzamientos programados está en aumento, y el calendario de 2027 incluye varios títulos de gran relevancia. Entre los juegos destacados para el próximo año se encuentran nuevas entregas de las franquicias Resident Evil y Fable, así como la posibilidad de nuevas informaciones sobre Grand Theft Auto VI.\n\nSe ha elaborado una guía que recopila los lanzamientos más relevantes previstos para 2027, con el objetivo de informar a los lectores sobre la programación anticipada."
+      }
+    },
+    {
+      "id": "098d44e4df4e969bc870579658ecd61c",
+      "tag": "NEWS",
+      "slug": "lanzan-juego-gratuito-en-navegador-oh-my-heck-con-ambientacion-en-provo-como-alternativa-a-grand-theft-auto-vi",
+      "url": "https://www.godzgames.com/noticias/lanzan-juego-gratuito-en-navegador-oh-my-heck-con-ambientacion-en-provo-como-alternativa-a-grand-theft-auto-vi/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798832382027_222.jpg",
+      "link": "https://www.sltrib.com/news/2026/12/30/oh-my-heck-its-family-safe-grand/",
+      "en": {
+        "title": "New Free Browser Game ‘Oh My Heck!’ Offers Provo-Based Alternative to Grand Theft Auto VI",
+        "description": "The November launch of Grand Theft Auto VI recorded the largest opening in entertainment history, and its content has been noted as a factor for so...",
+        "fullContent": "The November launch of Grand Theft Auto VI recorded the largest opening in entertainment history, and its content has been noted as a factor for some audiences. In response, a free, browser‑based game called “Oh My Heck!” was released last week. The title is described as a family‑friendly simulation that lets players walk, drive or fly through a digital recreation of Provo, Utah.\n\nThe virtual city includes recognizable sites such as the original Provo Latter‑day Saint Temple, the historic Utah County Courthouse, Provo Airport and Brigham Young University, among others. During the holiday period, thousands of Utah residents accessed the game, and several users on social media referred to it as “GTA Provo.”"
+      },
+      "es": {
+        "title": "Lanzan juego gratuito en navegador ‘Oh My Heck!’ con ambientación en Provo como alternativa a Grand Theft Auto VI",
+        "description": "El lanzamiento de Grand Theft Auto VI en noviembre se registró como la apertura más grande en la historia del entretenimiento, y su contenido ha si...",
+        "fullContent": "El lanzamiento de Grand Theft Auto VI en noviembre se registró como la apertura más grande en la historia del entretenimiento, y su contenido ha sido señalado como motivo de rechazo para algunos públicos. En respuesta, la semana pasada se puso a disposición un juego gratuito basado en navegador llamado “Oh My Heck!”. Según la información disponible, se trata de una simulación familiar que permite a los jugadores caminar, conducir o volar dentro de una recreación digital de Provo, Utah.\n\nEl entorno virtual incluye lugares reconocibles como el Templo Original de los Santos de los Últimos Días de Provo, el histórico Palacio de Justicia del Condado de Utah, el Aeropuerto de Provo y la Universidad Brigham Young, entre otros. Durante el periodo navideño, miles de residentes de Utah accedieron al juego, y varios usuarios en redes sociales lo describieron como “GTA Provo”."
+      }
+    },
+    {
+      "id": "ebeccb570d47a7252c27a300c817609e",
+      "tag": "NEWS",
+      "slug": "momentos-destacados-de-videojuegos-en-2026",
+      "url": "https://www.godzgames.com/noticias/momentos-destacados-de-videojuegos-en-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798832385046_105.jpg",
+      "link": "https://kotaku.com/the-best-video-game-moments-of-2026-2001014918",
+      "en": {
+        "title": "Highlights of Video Game Moments in 2026",
+        "description": "The article \"The Best Video Game Moments Of 2026\" presents a selection of moments that the author considers notable from games released during the ...",
+        "fullContent": "The article \"The Best Video Game Moments Of 2026\" presents a selection of moments that the author considers notable from games released during the year and invites readers to contribute their own examples. It notes that some experiences are left undescribed to avoid spoilers.\n\nThe piece references the game Big Walk, describing two distinct endings. The first ending follows a lengthy sequence designed to assess the player’s communication abilities alongside companions and includes a series of celebratory and reflective segments. The second ending is described as shorter and more personal, concluding the collaborative experience. The author mentions an interview with the developers, who indicated that the endings are shaped by the actions of the player and their friends.\n\nThe article also mentions Titanium Court, stating that the game repeatedly warns players about potential outcomes, offers several opportunities to alter the situation, and notes that the dialogue of successive characters can become repetitive."
+      },
+      "es": {
+        "title": "Momentos destacados de videojuegos en 2026",
+        "description": "El artículo \"The Best Video Game Moments Of 2026\" presenta una selección de momentos que el autor considera notables de los videojuegos lanzados du...",
+        "fullContent": "El artículo \"The Best Video Game Moments Of 2026\" presenta una selección de momentos que el autor considera notables de los videojuegos lanzados durante el año y solicita a los lectores que aporten sus propios ejemplos. Señala que algunas experiencias se dejan sin describir para evitar spoilers.\n\nEl texto menciona el juego Big Walk y describe dos finales diferentes. El primer final sigue a una larga secuencia diseñada para evaluar las habilidades de comunicación del jugador junto a sus compañeros e incluye una serie de segmentos de celebración y reflexión. El segundo final se describe como más breve y personal, concluyendo la experiencia colaborativa. El autor indica que entrevistó a los desarrolladores, quienes comentaron que los finales están determinados por las acciones del jugador y sus amigos.\n\nTambién se menciona Titanium Court, indicando que el juego advierte repetidamente a los jugadores sobre posibles consecuencias, ofrece varias oportunidades para cambiar la situación y señala que el diálogo de los personajes sucesivos puede volverse repetitivo."
       }
     }
   ]
