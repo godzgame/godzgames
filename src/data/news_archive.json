@@ -1,8 +1,62 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-31T23:20:00.206Z",
+  "lastUpdated": "2027-01-01T06:08:54.493Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "b3b3d47c5dbe69ad09e3eb7c9aeeb214",
+      "tag": "NEWS",
+      "slug": "nuevas-adaptaciones-de-videojuegos-programadas-para-2027-y-2028",
+      "url": "https://www.godzgames.com/noticias/nuevas-adaptaciones-de-videojuegos-programadas-para-2027-y-2028/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798759194692_638.jpg",
+      "link": "https://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/",
+      "en": {
+        "title": "Upcoming Video Game Adaptations Scheduled for Release Between 2027 and 2028",
+        "description": "Studios are expanding their portfolios of video‑game‑based productions following the recent theatrical and streaming successes of titles such as Ma...",
+        "fullContent": "Studios are expanding their portfolios of video‑game‑based productions following the recent theatrical and streaming successes of titles such as Mario, Luigi, Sonic, Street Fighter, Mortal Kombat and Resident Evil. After the positive reception of adaptations like Fallout, The Last of Us and Arcane, several new projects received green lights in 2026.\n\nThe next installment of the Sonic the Hedgehog franchise is slated for a spring 2027 theatrical debut, continuing a series that has generated over $1 billion worldwide. Sony and Nintendo are co‑producing a live‑action adaptation of The Legend of Zelda, with Bo Bragason cast as Zelda and Benjamin Evan Ainsworth as Link; a trailer has been released and the film is scheduled for April 30, 2027. Warner Bros. and Legendary are developing a sequel to the Minecraft film, titled Minecraft: Squared, featuring Jason Momoa, Jack Black, Danielle Brooks, Matt Berry, Jennifer Coolidge and Kirsten Dunst, set for July 23, 2027.\n\nIn the action‑shooter genre, Justin Lin’s adaptation of Helldivers is planned for a June 9, 2028 theatrical release. The project has confirmed the departure of Jason Momoa and reports that Alan Ritchson is in negotiations to assume a leading role."
+      },
+      "es": {
+        "title": "Nuevas Adaptaciones de Videojuegos Programadas para 2027 y 2028",
+        "description": "Los estudios están ampliando sus catálogos de producciones basadas en videojuegos tras los recientes éxitos cinematográficos y en plataformas de st...",
+        "fullContent": "Los estudios están ampliando sus catálogos de producciones basadas en videojuegos tras los recientes éxitos cinematográficos y en plataformas de streaming de títulos como Mario, Luigi, Sonic, Street Fighter, Mortal Kombat y Resident Evil. Tras la aceptación de adaptaciones como Fallout, The Last of Us y Arcane, varios proyectos recibieron la aprobación en 2026.\n\nLa cuarta película de Sonic the Hedgehog está prevista para su estreno en cines en la primavera de 2027, continuando una saga que ha superado los 1 mil millones de dólares en la taquilla mundial. Sony y Nintendo co‑producen una adaptación en acción real de The Legend of Zelda, con Bo Bragason como Zelda y Benjamin Evan Ainsworth como Link; se ha publicado un tráiler y el estreno está fijado para el 30 de abril de 2027. Warner Bros. y Legendary están trabajando en la secuela de la película de Minecraft, titulada Minecraft: Squared, que contará con Jason Momoa, Jack Black, Danielle Brooks, Matt Berry, Jennifer Coolidge y Kirsten Dunst, y tiene fecha de lanzamiento el 23 de julio de 2027.\n\nEn el género de disparos cooperativos, la adaptación de Helldivers dirigida por Justin Lin tiene previsto su estreno en cines el 9 de junio de 2028. El proyecto ha confirmado la salida de Jason Momoa y ha informado que Alan Ritchson está en negociaciones para ocupar un papel principal."
+      }
+    },
+    {
+      "id": "13b1abf5a28635a3b1e0abd1ac08d0ba",
+      "tag": "NEWS",
+      "slug": "lectores-de-pure-xbox-votan-los-20-juegos-mas-esperados-para-xbox-en-2027",
+      "url": "https://www.godzgames.com/noticias/lectores-de-pure-xbox-votan-los-20-juegos-mas-esperados-para-xbox-en-2027/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798759196589_911.jpg",
+      "link": "https://www.purexbox.com/features/game-of-the-year-pure-xbox-readers-20-most-anticipated-xbox-games-of-2027",
+      "en": {
+        "title": "Pure Xbox Readers Vote Top 20 Most Anticipated Xbox Games of 2027",
+        "description": "Pure Xbox conducted a poll to identify the most anticipated Xbox titles for 2027. The poll received 2,955 votes, and the results were compiled into...",
+        "fullContent": "Pure Xbox conducted a poll to identify the most anticipated Xbox titles for 2027. The poll received 2,955 votes, and the results were compiled into a list of the twenty games with the highest vote counts.\n\nThe ranking begins with Injustice 3 at 40 votes (1.35%) in the 20th position and ends with Final Fantasy 7 Revelation at 125 votes (4.23%) in the 6th position. The full list is as follows:\n20. Injustice 3 – 40 votes (1.35%)\n19. He-Man and the Masters of the Universe: Dragon Pearl of Destruction – 43 votes (1.46%)\n18. Armored Core: Prisoner's Vigil – 45 votes (1.52%)\n17. Persona 4 Revival – 60 votes (2.03%)\n16. State of Decay 3 – 63 votes (2.13%)\n15. Kingdom Hearts 4 – 66 votes (2.23%)\n14. Stranger Than Heaven – 74 votes (2.50%)\n13. The Expanse: Osiris Reborn – 75 votes (2.54%)\n12. Crazy Taxi: World Tour – 84 votes (2.84%)\n11. Marvel's Iron Man – 85 votes (2.88%)\n10. Judas – 98 votes (3.32%)\n9. Metro 2039 – 101 votes (3.42%)\n8. Spyro: A Realm Beyond – 107 votes (3.62%)\n7. Exodus – 119 votes (4.03%)\n6. Final Fantasy 7 Revelation – 125 votes (4.23%)."
+      },
+      "es": {
+        "title": "Lectores de Pure Xbox votan los 20 juegos más esperados para Xbox en 2027",
+        "description": "Pure Xbox realizó una encuesta para determinar los títulos de Xbox más esperados para 2027. La encuesta recibió 2.955 votos y los resultados se org...",
+        "fullContent": "Pure Xbox realizó una encuesta para determinar los títulos de Xbox más esperados para 2027. La encuesta recibió 2.955 votos y los resultados se organizaron en una lista de los veinte juegos con mayor número de votos.\n\nLa clasificación comienza con Injustice 3 en la posición 20 con 40 votos (1,35 %) y finaliza con Final Fantasy 7 Revelation en la posición 6 con 125 votos (4,23 %). La lista completa es la siguiente:\n20. Injustice 3 – 40 votos (1,35 %)\n19. He‑Man and the Masters of the Universe: Dragon Pearl of Destruction – 43 votos (1,46 %)\n18. Armored Core: Prisoner's Vigil – 45 votos (1,52 %)\n17. Persona 4 Revival – 60 votos (2,03 %)\n16. State of Decay 3 – 63 votos (2,13 %)\n15. Kingdom Hearts 4 – 66 votos (2,23 %)\n14. Stranger Than Heaven – 74 votos (2,50 %)\n13. The Expanse: Osiris Reborn – 75 votos (2,54 %)\n12. Crazy Taxi: World Tour – 84 votos (2,84 %)\n11. Marvel's Iron Man – 85 votos (2,88 %)\n10. Judas – 98 votos (3,32 %)\n9. Metro 2039 – 101 votos (3,42 %)\n8. Spyro: A Realm Beyond – 107 votos (3,62 %)\n7. Exodus – 119 votos (4,03 %)\n6. Final Fantasy 7 Revelation – 125 votos (4,23 %)."
+      }
+    },
+    {
+      "id": "c1c04bf1ca63200676abd169890399d4",
+      "tag": "NEWS",
+      "slug": "actor-demanda-a-rockstar-por-supuesta-semejanza-con-personaje-de-gta-vi-boobie-ike",
+      "url": "https://www.godzgames.com/noticias/actor-demanda-a-rockstar-por-supuesta-semejanza-con-personaje-de-gta-vi-boobie-ike/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798759200144_153.jpg",
+      "link": "https://www.bbc.com/news/articles/cj3vv9nvnk5go",
+      "en": {
+        "title": "Actor suits Rockstar over alleged likeness of GTA VI character Boobie Ike",
+        "description": "George Anthony Richardson has filed a lawsuit against Rockstar Games, its parent company Take‑Two Interactive and the subsidiary Take 2 Productions...",
+        "fullContent": "George Anthony Richardson has filed a lawsuit against Rockstar Games, its parent company Take‑Two Interactive and the subsidiary Take 2 Productions, asserting that visual elements of the Grand Theft Auto VI character Boobie Ike closely match his own facial, physical and performance characteristics. Richardson states that he participated in motion‑capture scanning and recording for the game and that the imagery used for Boobie Ike depicts identifiable traits that correspond to him.\n\nRockstar Games has responded that the role of Boobie Ike is credited to a different actor and that the company denies any unauthorized use of Richardson's likeness. The lawsuit also notes that Richardson is listed in the game's credits among more than a thousand contributors identified as \"the local population.\"\n\nActor Mike Forbs, who is credited with portraying Boobie Ike, posted on the social platform X that he is \"the real Boobie Ike\" in response to the legal action."
+      },
+      "es": {
+        "title": "Actor demanda a Rockstar por supuesta semejanza con personaje de GTA VI, Boobie Ike",
+        "description": "George Anthony Richardson ha presentado una demanda contra Rockstar Games, su empresa matriz Take‑Two Interactive y la subsidiaria Take 2 Productio...",
+        "fullContent": "George Anthony Richardson ha presentado una demanda contra Rockstar Games, su empresa matriz Take‑Two Interactive y la subsidiaria Take 2 Productions, alegando que los elementos visuales del personaje Boobie Ike de Grand Theft Auto VI coinciden de manera sustancial con sus rasgos faciales, físicos y de interpretación. Richardson indica que participó en la captura de movimiento y escaneo para el juego, y que la imaginería utilizada para Boobie Ike muestra características identificables que le corresponden.\n\nRockstar Games ha declarado que el papel de Boobie Ike está acreditado a otro actor y que niega el uso no autorizado de la imagen de Richardson. La demanda también señala que Richardson aparece en los créditos del juego entre más de mil personas listadas como \"la población local\".\n\nEl actor Mike Forbs, acreditado como el intérprete de Boobie Ike, respondió en la plataforma X afirmando que él es \"el verdadero Boobie Ike\" tras la interposición de la demanda."
+      }
+    },
     {
       "id": "fbb6cbf31333d35068d08275fcaba53d",
       "tag": "NEWS",
