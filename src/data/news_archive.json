@@ -1,8 +1,26 @@
 {
   "version": "1.0",
-  "lastUpdated": "2027-01-02T05:38:26.166Z",
+  "lastUpdated": "2027-01-02T13:21:07.329Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "43a4987905f6d81cead8ad7fac105d64",
+      "tag": "NEWS",
+      "slug": "seis-videojuegos-que-dejaron-de-estar-disponibles-en-2026",
+      "url": "https://www.godzgames.com/noticias/seis-videojuegos-que-dejaron-de-estar-disponibles-en-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798868297902_343.jpg",
+      "link": "https://www.techradar.com/gaming/gone-but-not-forgotten-6-video-games-we-lost-in-2026",
+      "en": {
+        "title": "Six video games discontinued in 2026",
+        "description": "When users click purchase links on the site, an affiliate commission may be earned, as explained in the disclaimer. The article notes that owning a...",
+        "fullContent": "When users click purchase links on the site, an affiliate commission may be earned, as explained in the disclaimer. The article notes that owning a physical copy does not guarantee perpetual playability; if a publisher disables servers, the game may become unresponsive, affecting both single‑player and multiplayer titles.\n\nIn 2026, a number of games were discontinued, covering a range from large‑scale releases to titles that were available for a brief period. One of the games had been in existence for about ten years, while another launched in January and was offline before the Easter holiday.\n\nOne of the games mentioned is Highguard. The final reveal took place at The Game Awards in December 2025. Developed by a team that previously worked on Apex Legends, the free‑to‑play shooter was released on January 26. By March 12, the service had been terminated, resulting in a period of availability comparable to the time it spent in development."
+      },
+      "es": {
+        "title": "Seis videojuegos que dejaron de estar disponibles en 2026",
+        "description": "Cuando los usuarios adquieren productos a través de los enlaces del sitio, se puede generar una comisión de afiliado, según indica el aviso. El art...",
+        "fullContent": "Cuando los usuarios adquieren productos a través de los enlaces del sitio, se puede generar una comisión de afiliado, según indica el aviso. El artículo señala que poseer una copia física no garantiza la posibilidad de jugar indefinidamente; si el editor desactiva los servidores, el juego puede dejar de responder, tanto en modos de un solo jugador como multijugador.\n\nEn 2026 se produjeron varias bajas de videojuegos, abarcando desde lanzamientos de gran escala hasta títulos que estuvieron disponibles solo por un corto periodo. Uno de los juegos había existido durante aproximadamente una década, mientras que otro se lanzó en enero y dejó de estar activo antes de la festividad de Pascua.\n\nUno de los juegos citados es Highguard. La presentación final tuvo lugar en The Game Awards en diciembre de 2025. Desarrollado por un equipo que previamente trabajó en Apex Legends, el shooter gratuito se lanzó el 26 de enero. Para el 12 de marzo el servicio había sido cerrado, lo que hizo que el tiempo de disponibilidad fuera comparable al tiempo que pasó en fase de desarrollo."
+      }
+    },
     {
       "id": "098d44e4df4e969bc870579658ecd61c",
       "tag": "NEWS",
