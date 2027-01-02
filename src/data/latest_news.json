@@ -1,76 +1,40 @@
 {
-  "updatedAt": 1798832385174,
+  "updatedAt": 1798868306173,
   "articles": [
     {
       "id": "be1398a51a4a28dbe33ab1481f954eb7",
       "tag": "NEWS",
-      "slug": "nueve-videojuegos-destacados-en-la-revision-de-2026",
-      "url": "https://www.godzgames.com/noticias/nueve-videojuegos-destacados-en-la-revision-de-2026/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798832375344_85.jpg",
+      "slug": "nueve-videojuegos-destacados-como-lanzamientos-notables-en-2026",
+      "url": "https://www.godzgames.com/noticias/nueve-videojuegos-destacados-como-lanzamientos-notables-en-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798868295469_43.jpg",
       "link": "https://deadline.com/2026/12/video-games-that-impressed-in-2026-mixtape-onimusha-way-of-the-sword-marvels-wolverine-final-fantasy-resonance-end-of-year-list-1237260129/",
       "en": {
-        "title": "Nine Video Games Highlighted in 2026 Review",
-        "description": "The author noted a wide range of experiences available in 2026 and selected nine titles for further discussion: Barbie Rewind, Crisol: Theater of I...",
-        "fullContent": "The author noted a wide range of experiences available in 2026 and selected nine titles for further discussion: Barbie Rewind, Crisol: Theater of Idols, Dreadline Express, End of Abyss, Final Fantasy Resonance, Grand Theft Auto VI, Mixtape, Onimusha: Way of the Sword and Marvel’s Wolverine. The selection was presented without a formal ranking and was intended to illustrate different aspects such as narrative, design, combat mechanics and artistic direction.\n\nDeadline conducted interviews with directors, developers, producers and artists associated with the listed games to describe their creative processes, design philosophies and development challenges. The article also mentions that Barbie Rewind, a retro‑gaming compilation by Digital Eclipse and Atari, contains 19 titles originally released between 1991 and 2007, referencing earlier releases such as Barbie Horse Adventures: Blue Ribbon Race."
+        "title": "Nine video games highlighted as notable releases in 2026",
+        "description": "In 2026 the author observed a wide range of gaming experiences, from nostalgic titles to new releases. The article presents a selection of nine gam...",
+        "fullContent": "In 2026 the author observed a wide range of gaming experiences, from nostalgic titles to new releases. The article presents a selection of nine games without assigning a ranking. The titles mentioned are Barbie Rewind, Crisol: Theater of Idols, Dreadline Express, End of Abyss, Final Fantasy Resonance, Grand Theft Auto VI, Mixtape, Onimusha: Way of the Sword and Marvel’s Wolverine.\n\nDeadline interviewed directors, developers, producers and artists from several of the listed games to discuss their creative processes, design philosophies and development challenges. The piece also notes that Barbie Rewind, a retro‑gaming collection from Digital Eclipse and Atari, includes 19 games originally released between 1991 and 2007."
       },
       "es": {
-        "title": "Nueve videojuegos destacados en la revisión de 2026",
-        "description": "El autor señaló la gran variedad de experiencias disponibles en 2026 y seleccionó nueve títulos para su análisis: Barbie Rewind, Crisol: Theater of...",
-        "fullContent": "El autor señaló la gran variedad de experiencias disponibles en 2026 y seleccionó nueve títulos para su análisis: Barbie Rewind, Crisol: Theater of Idols, Dreadline Express, End of Abyss, Final Fantasy Resonance, Grand Theft Auto VI, Mixtape, Onimusha: Way of the Sword y Marvel’s Wolverine. La lista se presentó sin un orden de clasificación y buscó ilustrar distintos aspectos como la narrativa, el diseño, la mecánica de combate y la dirección artística.\n\nDeadline entrevistó a directores, desarrolladores, productores y artistas vinculados a los juegos mencionados para describir sus procesos creativos, filosofías de diseño y los retos enfrentados durante el desarrollo. Asimismo, se indica que Barbie Rewind, una recopilación retro de Digital Eclipse y Atari, incluye 19 juegos lanzados entre 1991 y 2007, entre los que se encuentra el título Barbie Horse Adventures: Blue Ribbon Race."
+        "title": "Nueve videojuegos destacados como lanzamientos notables en 2026",
+        "description": "En 2026 el autor observó una amplia variedad de experiencias de juego, desde títulos nostálgicos hasta novedades. El artículo presenta una selecció...",
+        "fullContent": "En 2026 el autor observó una amplia variedad de experiencias de juego, desde títulos nostálgicos hasta novedades. El artículo presenta una selección de nueve juegos sin asignar una clasificación. Los títulos mencionados son Barbie Rewind, Crisol: Theater of Idols, Dreadline Express, End of Abyss, Final Fantasy Resonance, Grand Theft Auto VI, Mixtape, Onimusha: Way of the Sword y Marvel’s Wolverine.\n\nDeadline entrevistó a directores, desarrolladores, productores y artistas de varios de los juegos listados para abordar sus procesos creativos, filosofías de diseño y desafíos de desarrollo. El texto también indica que Barbie Rewind, una recopilación retro de Digital Eclipse y Atari, contiene 19 juegos lanzados originalmente entre 1991 y 2007."
       }
     },
     {
-      "id": "70a7a6418e1e266d50df23eab3a5ebf2",
+      "id": "43a4987905f6d81cead8ad7fac105d64",
       "tag": "NEWS",
-      "slug": "especialista-en-videojuegos-ayuda-a-ninos-del-hospital-infantil-methodist-jugando",
-      "url": "https://www.godzgames.com/noticias/especialista-en-videojuegos-ayuda-a-ninos-del-hospital-infantil-methodist-jugando/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798832377902_398.jpg",
-      "link": "https://www.ksat.com/news/local/2026/12/31/meet-the-specialist-whos-paid-to-help-kids-at-methodist-childrens-hospital-by-playing-video-games/",
+      "slug": "seis-videojuegos-que-dejaron-de-estar-disponibles-en-2026",
+      "url": "https://www.godzgames.com/noticias/seis-videojuegos-que-dejaron-de-estar-disponibles-en-2026/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798868297902_343.jpg",
+      "link": "https://www.techradar.com/gaming/gone-but-not-forgotten-6-video-games-we-lost-in-2026",
       "en": {
-        "title": "Patient gaming specialist assists children at Methodist Children’s Hospital by playing video games",
-        "description": "Raul Valdez works at Methodist Children’s Hospital in San Antonio as a patient gaming technology specialist. He spends his workdays in patient room...",
-        "fullContent": "Raul Valdez works at Methodist Children’s Hospital in San Antonio as a patient gaming technology specialist. He spends his workdays in patient rooms, using a game controller instead of a stethoscope. Valdez, a former video game developer, said he was unaware that such a position existed a year ago.\n\nIn his role, Valdez collaborates with child life specialists to convert hospital rooms into gaming spaces for patients receiving treatment. He explained that the purpose of the activity is to distract children from medical procedures such as IV insertions, and that the position involves providing companionship and, as he put it, \"bringing joy to children who need it most.\""
+        "title": "Six video games discontinued in 2026",
+        "description": "When users click purchase links on the site, an affiliate commission may be earned, as explained in the disclaimer. The article notes that owning a...",
+        "fullContent": "When users click purchase links on the site, an affiliate commission may be earned, as explained in the disclaimer. The article notes that owning a physical copy does not guarantee perpetual playability; if a publisher disables servers, the game may become unresponsive, affecting both single‑player and multiplayer titles.\n\nIn 2026, a number of games were discontinued, covering a range from large‑scale releases to titles that were available for a brief period. One of the games had been in existence for about ten years, while another launched in January and was offline before the Easter holiday.\n\nOne of the games mentioned is Highguard. The final reveal took place at The Game Awards in December 2025. Developed by a team that previously worked on Apex Legends, the free‑to‑play shooter was released on January 26. By March 12, the service had been terminated, resulting in a period of availability comparable to the time it spent in development."
       },
       "es": {
-        "title": "Especialista en videojuegos ayuda a niños del Hospital Infantil Methodist jugando",
-        "description": "Raul Valdez trabaja en el Hospital Infantil Methodist de San Antonio como especialista en tecnología de videojuegos para pacientes. Pasa sus jornad...",
-        "fullContent": "Raul Valdez trabaja en el Hospital Infantil Methodist de San Antonio como especialista en tecnología de videojuegos para pacientes. Pasa sus jornadas laborales en las habitaciones de los pacientes, utilizando un controlador de videojuegos en lugar de un estetoscopio. Valdez, que anteriormente trabajó como desarrollador de videojuegos, comentó que hace un año desconocía la existencia de este puesto.\n\nEn su función, Valdez colabora con los especialistas en vida infantil para convertir las habitaciones del hospital en espacios de juego para los niños que están recibiendo tratamiento. Según explicó, la actividad busca distraer a los niños de los procedimientos médicos, como la inserción de una vía intravenosa, y el rol implica ofrecer compañía y, como él dijo, \"traer alegría a los niños que más lo necesitan\"."
-      }
-    },
-    {
-      "id": "c8486dbe024cd69c89c6ad1c4cdec693",
-      "tag": "NEWS",
-      "slug": "lanzamientos-de-videojuegos-en-2027-incluyen-resident-evil-fable-y-posibles-novedades-de-grand-theft-auto-vi",
-      "url": "https://www.godzgames.com/noticias/lanzamientos-de-videojuegos-en-2027-incluyen-resident-evil-fable-y-posibles-novedades-de-grand-theft-auto-vi/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798832379923_248.jpg",
-      "link": "https://www.bbc.com/news/articles/c920x27re746o",
-      "en": {
-        "title": "2027 video game releases include Resident Evil, Fable and possible Grand Theft Auto VI updates",
-        "description": "The video game industry is expected to remain a focus of discussion throughout 2026, driven in part by the launch of a title described as record‑br...",
-        "fullContent": "The video game industry is expected to remain a focus of discussion throughout 2026, driven in part by the launch of a title described as record‑breaking. In addition, the sector continues to experience layoffs, economic uncertainty, and an expanding debate over the use of generative AI in development.\n\nDespite these challenges, the number of scheduled releases is increasing, and the 2027 calendar lists several high‑profile titles. Among the games highlighted for the upcoming year are new entries in the Resident Evil and Fable franchises, as well as the possibility of further information regarding Grand Theft Auto VI.\n\nA guide outlining the most notable releases planned for 2027 has been compiled to inform readers about the anticipated lineup."
-      },
-      "es": {
-        "title": "Lanzamientos de videojuegos en 2027 incluyen Resident Evil, Fable y posibles novedades de Grand Theft Auto VI",
-        "description": "Se prevé que la industria de los videojuegos siga siendo objeto de análisis durante 2026, en parte por el lanzamiento de un título calificado como ...",
-        "fullContent": "Se prevé que la industria de los videojuegos siga siendo objeto de análisis durante 2026, en parte por el lanzamiento de un título calificado como récord. Además, el sector continúa enfrentando despidos, incertidumbre económica y un debate creciente sobre el uso de IA generativa en el desarrollo.\n\nA pesar de esas circunstancias, el número de lanzamientos programados está en aumento, y el calendario de 2027 incluye varios títulos de gran relevancia. Entre los juegos destacados para el próximo año se encuentran nuevas entregas de las franquicias Resident Evil y Fable, así como la posibilidad de nuevas informaciones sobre Grand Theft Auto VI.\n\nSe ha elaborado una guía que recopila los lanzamientos más relevantes previstos para 2027, con el objetivo de informar a los lectores sobre la programación anticipada."
-      }
-    },
-    {
-      "id": "098d44e4df4e969bc870579658ecd61c",
-      "tag": "NEWS",
-      "slug": "lanzan-juego-gratuito-en-navegador-oh-my-heck-con-ambientacion-en-provo-como-alternativa-a-grand-theft-auto-vi",
-      "url": "https://www.godzgames.com/noticias/lanzan-juego-gratuito-en-navegador-oh-my-heck-con-ambientacion-en-provo-como-alternativa-a-grand-theft-auto-vi/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798832382027_222.jpg",
-      "link": "https://www.sltrib.com/news/2026/12/30/oh-my-heck-its-family-safe-grand/",
-      "en": {
-        "title": "New Free Browser Game ‘Oh My Heck!’ Offers Provo-Based Alternative to Grand Theft Auto VI",
-        "description": "The November launch of Grand Theft Auto VI recorded the largest opening in entertainment history, and its content has been noted as a factor for so...",
-        "fullContent": "The November launch of Grand Theft Auto VI recorded the largest opening in entertainment history, and its content has been noted as a factor for some audiences. In response, a free, browser‑based game called “Oh My Heck!” was released last week. The title is described as a family‑friendly simulation that lets players walk, drive or fly through a digital recreation of Provo, Utah.\n\nThe virtual city includes recognizable sites such as the original Provo Latter‑day Saint Temple, the historic Utah County Courthouse, Provo Airport and Brigham Young University, among others. During the holiday period, thousands of Utah residents accessed the game, and several users on social media referred to it as “GTA Provo.”"
-      },
-      "es": {
-        "title": "Lanzan juego gratuito en navegador ‘Oh My Heck!’ con ambientación en Provo como alternativa a Grand Theft Auto VI",
-        "description": "El lanzamiento de Grand Theft Auto VI en noviembre se registró como la apertura más grande en la historia del entretenimiento, y su contenido ha si...",
-        "fullContent": "El lanzamiento de Grand Theft Auto VI en noviembre se registró como la apertura más grande en la historia del entretenimiento, y su contenido ha sido señalado como motivo de rechazo para algunos públicos. En respuesta, la semana pasada se puso a disposición un juego gratuito basado en navegador llamado “Oh My Heck!”. Según la información disponible, se trata de una simulación familiar que permite a los jugadores caminar, conducir o volar dentro de una recreación digital de Provo, Utah.\n\nEl entorno virtual incluye lugares reconocibles como el Templo Original de los Santos de los Últimos Días de Provo, el histórico Palacio de Justicia del Condado de Utah, el Aeropuerto de Provo y la Universidad Brigham Young, entre otros. Durante el periodo navideño, miles de residentes de Utah accedieron al juego, y varios usuarios en redes sociales lo describieron como “GTA Provo”."
+        "title": "Seis videojuegos que dejaron de estar disponibles en 2026",
+        "description": "Cuando los usuarios adquieren productos a través de los enlaces del sitio, se puede generar una comisión de afiliado, según indica el aviso. El art...",
+        "fullContent": "Cuando los usuarios adquieren productos a través de los enlaces del sitio, se puede generar una comisión de afiliado, según indica el aviso. El artículo señala que poseer una copia física no garantiza la posibilidad de jugar indefinidamente; si el editor desactiva los servidores, el juego puede dejar de responder, tanto en modos de un solo jugador como multijugador.\n\nEn 2026 se produjeron varias bajas de videojuegos, abarcando desde lanzamientos de gran escala hasta títulos que estuvieron disponibles solo por un corto periodo. Uno de los juegos había existido durante aproximadamente una década, mientras que otro se lanzó en enero y dejó de estar activo antes de la festividad de Pascua.\n\nUno de los juegos citados es Highguard. La presentación final tuvo lugar en The Game Awards en diciembre de 2025. Desarrollado por un equipo que previamente trabajó en Apex Legends, el shooter gratuito se lanzó el 26 de enero. Para el 12 de marzo el servicio había sido cerrado, lo que hizo que el tiempo de disponibilidad fuera comparable al tiempo que pasó en fase de desarrollo."
       }
     },
     {
@@ -78,17 +42,53 @@
       "tag": "NEWS",
       "slug": "momentos-destacados-de-videojuegos-en-2026",
       "url": "https://www.godzgames.com/noticias/momentos-destacados-de-videojuegos-en-2026/",
-      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798832385046_105.jpg",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798868300128_909.jpg",
       "link": "https://kotaku.com/the-best-video-game-moments-of-2026-2001014918",
       "en": {
-        "title": "Highlights of Video Game Moments in 2026",
-        "description": "The article \"The Best Video Game Moments Of 2026\" presents a selection of moments that the author considers notable from games released during the ...",
-        "fullContent": "The article \"The Best Video Game Moments Of 2026\" presents a selection of moments that the author considers notable from games released during the year and invites readers to contribute their own examples. It notes that some experiences are left undescribed to avoid spoilers.\n\nThe piece references the game Big Walk, describing two distinct endings. The first ending follows a lengthy sequence designed to assess the player’s communication abilities alongside companions and includes a series of celebratory and reflective segments. The second ending is described as shorter and more personal, concluding the collaborative experience. The author mentions an interview with the developers, who indicated that the endings are shaped by the actions of the player and their friends.\n\nThe article also mentions Titanium Court, stating that the game repeatedly warns players about potential outcomes, offers several opportunities to alter the situation, and notes that the dialogue of successive characters can become repetitive."
+        "title": "Best Video Game Moments of 2026 Highlighted",
+        "description": "The article titled “The Best Video Game Moments Of 2026” explains that each December the outlet publishes a list of the most notable experiences fr...",
+        "fullContent": "The article titled “The Best Video Game Moments Of 2026” explains that each December the outlet publishes a list of the most notable experiences from the past twelve months. It states that beyond broad selections, the piece aims to highlight specific plot revelations, missions, or mechanical instances that define each game. The authors invite readers to share their own moments in the comments.\n\nThe author describes two endings in the game Big Walk. The first ending follows a lengthy gauntlet designed to test the player’s communication skills with companions, and includes scenes of celebration, awe, and a final reflective period that caused the author to become emotional. The second ending is described as smaller, more personal and direct, and is said to bring together the actions of the player and friends. The author notes an interview with the developers in which they explained that the significance of the endings derives from the player and their friends.\n\nThe article also mentions the game Titanium Court, which repeatedly warns the player about the consequences of continued play and offers multiple chances to change the outcome. It adds that the dialogue of successive courtiers becomes repetitive and exhausted."
       },
       "es": {
-        "title": "Momentos destacados de videojuegos en 2026",
-        "description": "El artículo \"The Best Video Game Moments Of 2026\" presenta una selección de momentos que el autor considera notables de los videojuegos lanzados du...",
-        "fullContent": "El artículo \"The Best Video Game Moments Of 2026\" presenta una selección de momentos que el autor considera notables de los videojuegos lanzados durante el año y solicita a los lectores que aporten sus propios ejemplos. Señala que algunas experiencias se dejan sin describir para evitar spoilers.\n\nEl texto menciona el juego Big Walk y describe dos finales diferentes. El primer final sigue a una larga secuencia diseñada para evaluar las habilidades de comunicación del jugador junto a sus compañeros e incluye una serie de segmentos de celebración y reflexión. El segundo final se describe como más breve y personal, concluyendo la experiencia colaborativa. El autor indica que entrevistó a los desarrolladores, quienes comentaron que los finales están determinados por las acciones del jugador y sus amigos.\n\nTambién se menciona Titanium Court, indicando que el juego advierte repetidamente a los jugadores sobre posibles consecuencias, ofrece varias oportunidades para cambiar la situación y señala que el diálogo de los personajes sucesivos puede volverse repetitivo."
+        "title": "Momentos Destacados de Videojuegos en 2026",
+        "description": "El artículo titulado “The Best Video Game Moments Of 2026” indica que cada diciembre la publicación elabora una lista de las experiencias más notab...",
+        "fullContent": "El artículo titulado “The Best Video Game Moments Of 2026” indica que cada diciembre la publicación elabora una lista de las experiencias más notables de los últimos doce meses. Señala que, además de las selecciones generales, el texto busca resaltar revelaciones de trama, misiones o momentos mecánicos que definen a cada juego, e invita a los lectores a compartir sus propios momentos en los comentarios.\n\nEl autor describe dos finales del juego Big Walk. El primer final ocurre tras una larga prueba diseñada para evaluar las habilidades de comunicación del jugador con sus compañeros, e incluye escenas de celebración, asombro y un periodo final de reflexión que provocó una reacción emocional en el autor. El segundo final se describe como más pequeño, personal y directo, y se indica que reúne las acciones del jugador y sus amigos. Se menciona una entrevista con los desarrolladores, quienes explicaron que la relevancia de los finales proviene del jugador y sus amigos.\n\nEl artículo también menciona el juego Titanium Court, el cual advierte repetidamente al jugador sobre las consecuencias de seguir jugando y brinda múltiples oportunidades para modificar el desenlace. Además, indica que el diálogo de los cortesanos sucesivos se vuelve repetitivo y agotado."
+      }
+    },
+    {
+      "id": "70a7a6418e1e266d50df23eab3a5ebf2",
+      "tag": "NEWS",
+      "slug": "especialista-en-tecnologia-de-videojuegos-atiende-a-ninos-en-el-hospital-infantil-methodist",
+      "url": "https://www.godzgames.com/noticias/especialista-en-tecnologia-de-videojuegos-atiende-a-ninos-en-el-hospital-infantil-methodist/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798868303351_28.jpg",
+      "link": "https://www.ksat.com/news/local/2026/12/31/meet-the-specialist-whos-paid-to-help-kids-at-methodist-childrens-hospital-by-playing-video-games/",
+      "en": {
+        "title": "Patient gaming technology specialist works with children at Methodist Children’s Hospital",
+        "description": "Raul Valdez, a former video‑game developer, is employed by Methodist Children’s Hospital in San Antonio as a patient gaming technology specialist. ...",
+        "fullContent": "Raul Valdez, a former video‑game developer, is employed by Methodist Children’s Hospital in San Antonio as a patient gaming technology specialist. In this position he spends his working hours in patient rooms, where he replaces a stethoscope with a game controller.\n\nAccording to Valdez, his primary responsibility is to play video games with pediatric patients. He works alongside child‑life specialists to set up gaming stations in the rooms and to provide distraction during treatments such as intravenous therapy."
+      },
+      "es": {
+        "title": "Especialista en tecnología de videojuegos atiende a niños en el Hospital Infantil Methodist",
+        "description": "Raul Valdez, quien anteriormente trabajó como desarrollador de videojuegos, ocupa el cargo de especialista en tecnología de videojuegos para pacien...",
+        "fullContent": "Raul Valdez, quien anteriormente trabajó como desarrollador de videojuegos, ocupa el cargo de especialista en tecnología de videojuegos para pacientes en el Hospital Infantil Methodist de San Antonio. En su jornada laboral se desplaza a las habitaciones de los pacientes y utiliza un controlador de videojuegos en lugar de un estetoscopio.\n\nValdez indica que su función principal consiste en jugar videojuegos con los niños hospitalizados. Colabora con los especialistas en vida infantil para instalar estaciones de juego en las habitaciones y ofrecer distracción durante procedimientos médicos, como la administración de vía intravenosa."
+      }
+    },
+    {
+      "id": "c8486dbe024cd69c89c6ad1c4cdec693",
+      "tag": "NEWS",
+      "slug": "videojuegos-2027-resident-evil-y-fable-entre-los-titulos-a-seguir",
+      "url": "https://www.godzgames.com/noticias/videojuegos-2027-resident-evil-y-fable-entre-los-titulos-a-seguir/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798868306092_595.jpg",
+      "link": "https://www.bbc.com/news/articles/c920x27re746o",
+      "en": {
+        "title": "2027 video games: Resident Evil and Fable among titles to watch",
+        "description": "The video‑game industry of 2026 is expected to remain a topic of discussion for an extended period, largely because of the launch of a title that s...",
+        "fullContent": "The video‑game industry of 2026 is expected to remain a topic of discussion for an extended period, largely because of the launch of a title that set a new sales record, according to industry reports. In the same year, companies continued to experience layoffs and faced economic uncertainty, while the conversation around the use of generative AI in game development intensified.\n\nDespite these challenges, the volume of game releases increased, and the schedule for 2027 includes several high‑profile projects. Among the announced titles are new installments in the Resident Evil and Fable franchises, and there are indications that information about Grand Theft Auto VI may emerge before the year ends."
+      },
+      "es": {
+        "title": "Videojuegos 2027: Resident Evil y Fable entre los títulos a seguir",
+        "description": "Se prevé que la industria de los videojuegos de 2026 siga siendo objeto de análisis durante un período prolongado, principalmente debido al lanzami...",
+        "fullContent": "Se prevé que la industria de los videojuegos de 2026 siga siendo objeto de análisis durante un período prolongado, principalmente debido al lanzamiento de un título que alcanzó un récord de ventas, según los informes del sector. En el mismo año, las empresas continuaron con despidos y enfrentaron incertidumbre económica, mientras que el debate sobre el uso de la IA generativa en el desarrollo de juegos se intensificó.\n\nA pesar de estos retos, el número de lanzamientos de juegos aumentó, y el calendario de 2027 incluye varios proyectos de gran relevancia. Entre los títulos anunciados se encuentran nuevas entregas de las franquicias Resident Evil y Fable, y se ha señalado que podrían aparecer novedades sobre Grand Theft Auto VI antes de que finalice el año."
       }
     }
   ]

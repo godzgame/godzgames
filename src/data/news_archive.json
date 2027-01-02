@@ -1,8 +1,26 @@
 {
   "version": "1.0",
-  "lastUpdated": "2027-01-01T06:08:54.493Z",
+  "lastUpdated": "2027-01-02T05:38:26.166Z",
   "description": "Historical archive of all GodZGames news articles",
   "articles": [
+    {
+      "id": "098d44e4df4e969bc870579658ecd61c",
+      "tag": "NEWS",
+      "slug": "lanzan-juego-gratuito-en-navegador-oh-my-heck-con-ambientacion-en-provo-como-alternativa-a-grand-theft-auto-vi",
+      "url": "https://www.godzgames.com/noticias/lanzan-juego-gratuito-en-navegador-oh-my-heck-con-ambientacion-en-provo-como-alternativa-a-grand-theft-auto-vi/",
+      "image": "https://raw.githubusercontent.com/godzgame/godzgames/main/public/uploads/news_1798832382027_222.jpg",
+      "link": "https://www.sltrib.com/news/2026/12/30/oh-my-heck-its-family-safe-grand/",
+      "en": {
+        "title": "New Free Browser Game ‘Oh My Heck!’ Offers Provo-Based Alternative to Grand Theft Auto VI",
+        "description": "The November launch of Grand Theft Auto VI recorded the largest opening in entertainment history, and its content has been noted as a factor for so...",
+        "fullContent": "The November launch of Grand Theft Auto VI recorded the largest opening in entertainment history, and its content has been noted as a factor for some audiences. In response, a free, browser‑based game called “Oh My Heck!” was released last week. The title is described as a family‑friendly simulation that lets players walk, drive or fly through a digital recreation of Provo, Utah.\n\nThe virtual city includes recognizable sites such as the original Provo Latter‑day Saint Temple, the historic Utah County Courthouse, Provo Airport and Brigham Young University, among others. During the holiday period, thousands of Utah residents accessed the game, and several users on social media referred to it as “GTA Provo.”"
+      },
+      "es": {
+        "title": "Lanzan juego gratuito en navegador ‘Oh My Heck!’ con ambientación en Provo como alternativa a Grand Theft Auto VI",
+        "description": "El lanzamiento de Grand Theft Auto VI en noviembre se registró como la apertura más grande en la historia del entretenimiento, y su contenido ha si...",
+        "fullContent": "El lanzamiento de Grand Theft Auto VI en noviembre se registró como la apertura más grande en la historia del entretenimiento, y su contenido ha sido señalado como motivo de rechazo para algunos públicos. En respuesta, la semana pasada se puso a disposición un juego gratuito basado en navegador llamado “Oh My Heck!”. Según la información disponible, se trata de una simulación familiar que permite a los jugadores caminar, conducir o volar dentro de una recreación digital de Provo, Utah.\n\nEl entorno virtual incluye lugares reconocibles como el Templo Original de los Santos de los Últimos Días de Provo, el histórico Palacio de Justicia del Condado de Utah, el Aeropuerto de Provo y la Universidad Brigham Young, entre otros. Durante el periodo navideño, miles de residentes de Utah accedieron al juego, y varios usuarios en redes sociales lo describieron como “GTA Provo”."
+      }
+    },
     {
       "id": "b3b3d47c5dbe69ad09e3eb7c9aeeb214",
       "tag": "NEWS",
